@@ -32,6 +32,14 @@ updated: 2026-06-06
 - **目录结构**: raw/（articles, reports, data, assets）+ wiki/（12 个子目录）
 - **说明**: 按 CLAUDE.md 中定义的三层架构初始化知识库
 
+## [2026-06-06] deploy | GitHub 仓库推送
+
+- **操作**: 知识库初始化 git → push 至 weizhu786/zaruatu
+- **仓库地址**: https://github.com/weizhu786/zaruatu
+- **分支**: main
+- **认证**: SSH (ed25519)
+- **说明**: 排除二进制文件（pptx/docx/doc），保留所有 md 和 png 文件
+
 ## [2026-06-06] ingest | 派对节日选品法（新打法）入库
 
 - **操作**: 5 份培训资料（开发初阶版 + 0328/0425/0516/6.1后培训）Ingest → Wiki
