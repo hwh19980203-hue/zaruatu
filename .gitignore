@@ -1,0 +1,17 @@
+# Claude internal
+.claude/
+.claudian/
+
+# Obsidian workspace (user-specific)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/hotkeys.json
+
+# Temp/conversion files
+raw/assets/*.jpg
+convert.ps1
+storeflow*.jpg
+
+# OS files
+.DS_Store
+Thumbs.db

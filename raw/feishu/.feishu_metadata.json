@@ -1,0 +1,18 @@
+{
+  "source": "feishu",
+  "last_sync": "2026-06-06T17:30:00+08:00",
+  "synced_spaces": [
+    {
+      "name": "黑伞内部产品开发知识库",
+      "space_id": "7268953931110219780",
+      "space_type": "team",
+      "visibility": "private",
+      "node_count": 27,
+      "doc_count": 14,
+      "file_count": 11,
+      "sheet_count": 2
+    }
+  ],
+  "sync_method": "lark-cli",
+  "cli_version": "1.0.48"
+}
