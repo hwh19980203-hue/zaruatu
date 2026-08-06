@@ -1,0 +1,309 @@
+{
+  "summary": [
+    {
+      "input_brands": 143,
+      "successful_brands": 85,
+      "coverage_rate": 0.5944055944055944,
+      "rate_limited": 33,
+      "unauthorized": 25,
+      "successful_total_records_median": 478.0,
+      "successful_total_records_p90": 840.6000000000003,
+      "sample_n": 85,
+      "median_price": 32.99,
+      "p25_price": 18.45,
+      "p75_price": 51.99,
+      "share_in_15.90_29.90": 0.25882352941176473,
+      "median_rating": 4.6,
+      "median_age_years": 1.9876796714579055,
+      "fba_share": 0.9647058823529412
+    }
+  ],
+  "top_brands": [
+    {
+      "brand": "Jetec",
+      "total": 1737.0,
+      "sellerName": "Flyerskyhan",
+      "asin": "B0F6T3ZNHT",
+      "title": "Jetec 240 Pieces Compact Mirrors Bulk, Mini Folding Pocket Mirrors for Purse, Small Portable Makeup Stuffs for Travel, Girls, Party Favors, Wedding Birthday Goodie Bags (12 Colors)",
+      "price": 46.99,
+      "rating": 4.5,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "Novabright",
+      "total": 1686.0,
+      "sellerName": "Jymirrorcy",
+      "asin": "B0FSJRMQFR",
+      "title": "Novabright Picnic Kit Folding Picnic Table Extra Large Outdoor Boho Blanket Beige Table Runner Floor Pillow Covers Woven Cotton Oversize Washable for Camp Wedding (Cream White,Pillow Covers,10 Pcs)",
+      "price": 139.99,
+      "rating": 4.0,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "Suncalla",
+      "total": 1477.0,
+      "sellerName": "LinnCheen",
+      "asin": "B0FWCL65N8",
+      "title": "12 Pcs Red Spring Natural Dried Amaranthus Hanging Flowers Amaranthus Artificial Flowers for Wedding Arch Bouquet Floral Garland Wall Home Decoration (23 Inch)",
+      "price": 45.99,
+      "rating": 2.6,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "LemonRoad",
+      "total": 1320.0,
+      "sellerName": "LemonRoad",
+      "asin": "B0G7K2QSZM",
+      "title": "LemonRoad Brown Round Basket Large Blanket Basket 16&quot; x 14&quot; Scalloped Woven Baskets Cotton Storage Baskets for Nursery Classroom Closet Blankets Storage Home Decor",
+      "price": 26.99,
+      "rating": 4.0,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "SATINIOR",
+      "total": 1136.0,
+      "sellerName": "Kunking US",
+      "asin": "B09XMQ54KG",
+      "title": "SATINIOR 2 Pcs Sun Hard Hat Neck Protection High Visibility Full Brim Mesh Sun Protection and Neck Gaiter Bandana Face Scarf for Construction Helmet Hard Hat Accessories, Reflective",
+      "price": 12.99,
+      "rating": 4.5,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "Zhanmai",
+      "total": 1070.0,
+      "sellerName": "ZHAN MAI",
+      "asin": "B0B92TWJVX",
+      "title": "Zhanmai 3 Pieces Half Slips for Under Dresses Skirt Extenders Skirt Womens Half Slip Satin Anti Static Lace Long Underskirt",
+      "price": 24.99,
+      "rating": 4.6,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "AmazingSpark",
+      "total": 1049.0,
+      "sellerName": "HouShowy",
+      "asin": "B0FKG32VK2",
+      "title": "Striped Table Runner Roll,Red,25' Long X 16&quot; Wide | Disposable Paper, Striped Table Runner, for Wedding Carnival, Christmas Party, Tabletop Decoration",
+      "price": 19.99,
+      "rating": 4.6,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "Eaasty",
+      "total": 934.0,
+      "sellerName": "Markioct",
+      "asin": "B0BZDJC3KK",
+      "title": "Eaasty 48 Pcs Pump Bottle Lotion Dispenser Refillable Shampoo Conditioner Hand Soap Dispenser Plastic Empty 8oz/250ml Clear Reusable Body Wash Container Bulk (Amber)",
+      "price": 48.99,
+      "rating": 4.6,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "SiliFine",
+      "total": 853.0,
+      "sellerName": "DuuiHua",
+      "asin": "B0D926NVYC",
+      "title": "SiliFine 3 Sets Plant Watering Devices Include Terracotta Self Watering Spikes and 26 oz Plastic Bottles, Slow Release Vacation Insert Automatic Plant Waterer Device (Dark Green and Terracotta)",
+      "price": 30.99,
+      "rating": 4.3,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "Reallnaive",
+      "total": 822.0,
+      "sellerName": "Piriniknny",
+      "asin": "B0DTHJKXXR",
+      "title": "Reallnaive 2 Pcs Release Cookie Scoops Ice Cream Scooper with Trigger Release Portion Scoop Stainless Steel for Portion Control, Baking Food, Cookie Dough (4 oz,Gray)",
+      "price": 15.99,
+      "rating": 4.6,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "Zhehao",
+      "total": 801.0,
+      "sellerName": "ZHEHAO",
+      "asin": "B0B1LFQ24R",
+      "title": "Zhehao 20 Pack LCD Writing Tablet for Kids: 8.5 Inch Colorful Drawing Doodle Boards - Reusable Erasable Doodle Board Educational Learning Toys Gifts for Toddlers Ages 3-8 Party Favors(Vibrant,Classic)",
+      "price": 39.99,
+      "rating": 4.7,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "Gueevin",
+      "total": 779.0,
+      "sellerName": "Lauchoo",
+      "asin": "B0CHM678NZ",
+      "title": "Gueevin 50 Pcs Plastic Folders with Pockets, Back to School Two Pocket Folder Fit Letter Size, Heavy Duty School Business Card Holder for Home Office, 11. 61 x 9. 45 Inches (Blue)",
+      "price": 39.99,
+      "rating": 4.7,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "Epakh",
+      "total": 776.0,
+      "sellerName": "Qeiuxinys",
+      "asin": "B0DN149J2R",
+      "title": "Epakh 200 Pcs Bulk Disposable Paper Hand Towels for Bathroom Boho Floral Guest Towels 2 Ply Vintage Watercolor Flower Decorative Dinner Napkins for Summer Wedding Holiday Party, 7.9 x 4.3&quot;",
+      "price": 22.99,
+      "rating": 4.6,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "Sayglossy",
+      "total": 768.0,
+      "sellerName": "Leddlyy",
+      "asin": "B0CM343LH2",
+      "title": "Sayglossy 1000 Pcs Blank Manila Shipping Tags with Wire 4 3/4&quot; x 2 3/8&quot; | Blank Yellow Paper Hang Label Tags with Hole and Metal Wire Ties, Writeable, for Luggage Price Asset Gift",
+      "price": 43.99,
+      "rating": 3.4,
+      "fulfillment": "FBA"
+    },
+    {
+      "brand": "Amyhill",
+      "total": 751.0,
+      "sellerName": "Ynnomiuue",
+      "asin": "B0BNVTLCB4",
+      "title": "Wood Pedestal Stand Kitchen Soap Tray Farmhouse Wooden Riser Stand for Kitchen Bathroom Counter Table Decor Plant Vases Display(Classic,Dark Brown,12 x 7 Inch)",
+      "price": 21.99,
+      "rating": 4.2,
+      "fulfillment": "FBA"
+    }
+  ],
+  "category_mix": [
+    {
+      "category": "Party / event / wedding",
+      "brands": 41,
+      "share": 0.4823529411764706
+    },
+    {
+      "category": "Classroom / office / education",
+      "brands": 16,
+      "share": 0.188235294117647
+    },
+    {
+      "category": "Home / storage / organization",
+      "brands": 9,
+      "share": 0.1058823529411764
+    },
+    {
+      "category": "Apparel / wearable accessories",
+      "brands": 8,
+      "share": 0.0941176470588235
+    },
+    {
+      "category": "Other / mixed utility",
+      "brands": 5,
+      "share": 0.0588235294117647
+    },
+    {
+      "category": "Craft / DIY / art",
+      "brands": 3,
+      "share": 0.0352941176470588
+    },
+    {
+      "category": "Beauty / spa",
+      "brands": 2,
+      "share": 0.0235294117647058
+    },
+    {
+      "category": "Pet",
+      "brands": 1,
+      "share": 0.0117647058823529
+    }
+  ],
+  "strategic_stores": [
+    {
+      "brand": "Honoson",
+      "model": "wide cross-category bulk-pack and niche-use catalog",
+      "observed_listings": 10,
+      "median_price": 24.49,
+      "price_min": 7.99,
+      "price_max": 31.99,
+      "share_in_15.90_29.90": 0.6
+    },
+    {
+      "brand": "Whaline",
+      "model": "theme-led party and seasonal carrier expansion",
+      "observed_listings": 10,
+      "median_price": 25.995,
+      "price_min": 8.59,
+      "price_max": 32.99,
+      "share_in_15.90_29.90": 0.6
+    },
+    {
+      "brand": "Bememo",
+      "model": "micro-theme cluster expansion around faith and team-spirit favors",
+      "observed_listings": 10,
+      "median_price": 14.99,
+      "price_min": 5.49,
+      "price_max": 22.99,
+      "share_in_15.90_29.90": 0.5
+    },
+    {
+      "brand": "Jetec",
+      "model": "broad bulk-pack catalog with utility and occasion variants",
+      "observed_listings": 10,
+      "median_price": 15.989999999999998,
+      "price_min": 5.99,
+      "price_max": 38.99,
+      "share_in_15.90_29.90": 0.4
+    },
+    {
+      "brand": "SATINIOR",
+      "model": "broad utility catalog with quantity and size ladders",
+      "observed_listings": 10,
+      "median_price": 12.99,
+      "price_min": 7.95,
+      "price_max": 46.95,
+      "share_in_15.90_29.90": 0.3
+    },
+    {
+      "brand": "TecUnite",
+      "model": "classroom, office and craft problem-solution packs",
+      "observed_listings": 10,
+      "median_price": 11.24,
+      "price_min": 6.99,
+      "price_max": 37.99,
+      "share_in_15.90_29.90": 0.2
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": 1,
+      "direction": "Classroom problem-solution bulk kits",
+      "reference_stores": "TecUnite, Honoson, Tenceur, Gueevin, Gilprop",
+      "example_carriers": "magnetic bulletin borders; place-card/holder sets; classroom organization and privacy kits",
+      "why_now": "Light or flat-packable formats, clear institutional buyer, and pack-count value proposition; aligns with the current back-to-school buying window.",
+      "do_not_skip": "Keyword demand, shipping volume, paper/ink safety, phrase/artwork IP, and school-season inventory exit plan.",
+      "decision": "G1 research priority"
+    },
+    {
+      "priority": 2,
+      "direction": "Theme-led party table accessories",
+      "reference_stores": "Whaline, AmazingSpark, Motiskyy, Engrowtic",
+      "example_carriers": "table-runner rolls; non-food-contact table decor; place cards; themed display accessories",
+      "why_now": "A stable carrier can be reused across wedding, patriotic, coastal, western, Christmas and classroom themes, reducing development complexity.",
+      "do_not_skip": "Avoid licensed characters and copied artwork; prefer non-food-contact carriers; validate seasonality and leftover reuse.",
+      "decision": "G1 research priority"
+    },
+    {
+      "priority": 3,
+      "direction": "Year-round B2B small-item bulk packs",
+      "reference_stores": "Jetec, Honoson, Marspark, Sayglossy",
+      "example_carriers": "badge/lanyard kits; tags; compact organizers; event and office hardware",
+      "why_now": "Pack quantity raises selling price while products remain small; business and event use can reduce dependence on one holiday.",
+      "do_not_skip": "Commodity price pressure, metal/plastic quality, unit-count complaints, and replenishment economics.",
+      "decision": "Monitor then validate"
+    },
+    {
+      "priority": 4,
+      "direction": "Faith and micro-community favors",
+      "reference_stores": "Bememo",
+      "example_carriers": "small encouragement tokens and party-share favors",
+      "why_now": "Shows how a narrow cultural or faith theme can expand through pack-count ladders and closely related variants.",
+      "do_not_skip": "Design/copyright review, cultural sensitivity, trend durability, and exact-phrase trademark review.",
+      "decision": "Watch only; do not copy designs"
+    }
+  ]
+}

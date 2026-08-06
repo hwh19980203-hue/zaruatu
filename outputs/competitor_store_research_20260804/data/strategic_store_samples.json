@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-08-04",
+  "marketplace": "US",
+  "source": "SellerSprite competitor_lookup",
+  "scope_note": "Ten returned listings per brand were reviewed. They are discovery samples, not a sales-ranked or exhaustive catalog.",
+  "stores": [
+    {
+      "brand": "Whaline",
+      "sellerName": "Whale Online US",
+      "model": "theme-led party and seasonal carrier expansion",
+      "observed_prices": [29.49, 25.00, 26.99, 8.99, 26.99, 8.99, 32.99, 8.59, 22.99, 26.99],
+      "representative_items": [
+        {"asin": "B0DT5YHJTW", "price": 29.49, "title": "100 Pcs lemon disposable plastic cups with lids and straws"},
+        {"asin": "B0F9FB3RHZ", "price": 26.99, "title": "50 Pcs coastal bachelorette cups with lids and straws"},
+        {"asin": "B0DLG3NLVZ", "price": 26.99, "title": "50 Pcs patriotic disposable cups with lids and straws"}
+      ]
+    },
+    {
+      "brand": "Jetec",
+      "sellerName": "multiple observed sellers",
+      "model": "broad bulk-pack catalog with utility and occasion variants",
+      "observed_prices": [18.99, 14.99, 7.98, 5.99, 38.99, 17.99, 8.99, 16.99, 9.99, 21.99],
+      "representative_items": [
+        {"asin": "B0CKMZBCMW", "price": 18.99, "title": "32 Pcs mesh zipper bags"},
+        {"asin": "B0BW41H7HY", "price": 38.99, "title": "150 pack charcuterie boxes with clear lids and rope"},
+        {"asin": "B09HKJKMBD", "price": 8.99, "title": "12 Pcs compact mirrors bulk for party favors"}
+      ]
+    },
+    {
+      "brand": "SATINIOR",
+      "sellerName": "multiple observed sellers",
+      "model": "broad utility catalog with quantity and size ladders",
+      "observed_prices": [46.95, 12.99, 12.99, 9.95, 21.99, 21.98, 27.95, 9.99, 9.99, 7.95],
+      "representative_items": [
+        {"asin": "B0C7L3CTP6", "price": 46.95, "title": "100 Pcs 4 oz plastic jars with lids"},
+        {"asin": "B09J4KXHWY", "price": 9.95, "title": "24 pack small clear storage containers"},
+        {"asin": "B09XMQ54KG", "price": 12.99, "title": "2 Pcs hard-hat sun and neck protection accessories"}
+      ]
+    },
+    {
+      "brand": "TecUnite",
+      "sellerName": "DernLung",
+      "model": "classroom, office and craft problem-solution packs",
+      "observed_prices": [12.49, 25.98, 16.99, 8.99, 12.99, 7.99, 6.99, 37.99, 7.99, 9.99],
+      "representative_items": [
+        {"asin": "B0F1CK9J4D", "price": 12.49, "title": "2026-2029 classroom flip calendar bulletin board set"},
+        {"asin": "B0C2V3W163", "price": 25.98, "title": "120 Pcs #2 HB pencils with eraser"},
+        {"asin": "B09VL1FCLV", "price": 12.99, "title": "24 Pcs table number and place-card holders"}
+      ]
+    },
+    {
+      "brand": "Bememo",
+      "sellerName": "Wrestler Case",
+      "model": "micro-theme cluster expansion around faith and team-spirit favors",
+      "observed_prices": [22.99, 5.49, 11.99, 8.54, 13.99, 17.99, 15.99, 15.99, 11.99, 18.99],
+      "representative_items": [
+        {"asin": "B0D7ZV3VHV", "price": 22.99, "title": "100 Pcs little Jesus figures"},
+        {"asin": "B0D6KB1FSQ", "price": 8.54, "title": "25 Pcs mini Jesus figures"},
+        {"asin": "B07W4KMNGL", "price": 11.99, "title": "neon sports sweatband set"}
+      ]
+    },
+    {
+      "brand": "Honoson",
+      "sellerName": "multiple observed sellers",
+      "model": "wide cross-category bulk-pack and niche-use catalog",
+      "observed_prices": [9.99, 22.99, 31.99, 29.99, 21.99, 27.99, 25.99, 20.99, 26.99, 7.99],
+      "representative_items": [
+        {"asin": "B09SLR7Z27", "price": 31.99, "title": "50 Pcs heavy-duty retractable badge reels"},
+        {"asin": "B0CM33M7ZX", "price": 29.99, "title": "24 Pcs inspirational classroom privacy folders"},
+        {"asin": "B0BWHQVVKV", "price": 26.99, "title": "8 pack recordable classroom answer buzzers"}
+      ]
+    }
+  ]
+}

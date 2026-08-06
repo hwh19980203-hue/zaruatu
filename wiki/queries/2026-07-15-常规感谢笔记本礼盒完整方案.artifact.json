@@ -1,0 +1,150 @@
+{
+  "surface": "report",
+  "manifest": {
+    "version": 1,
+    "surface": "report",
+    "title": "常规感谢笔记本礼盒：完整开发方案",
+    "description": "基于历史项目757、粗算30%淘汰口径与当前可核验竞品结构的首发方案。",
+    "generatedAt": "2026-07-15T00:00:00-07:00",
+    "blocks": [
+      {"id":"title","type":"markdown","body":"# 常规感谢笔记本礼盒：完整开发方案"},
+      {"id":"summary","type":"markdown","body":"## Executive Summary\n\n- **首发市场已确定为美国站。** 首轮只做P-DIFF-01单人Premium感谢礼盒；B-TEAM-10保留为第二阶段独立Listing，不并行分散预算与学习。\n- **757已通过粗算利润过滤。** Keepa图显示实际FBA费$4.35；按$16.99售价和约RMB16.87成本，粗算30%能够通过。\n- **首发英雄视觉采用暖棕日芒。** 焦糖棕PU本、奶油白、香槟金和极简拱形日芒，替换苹果与向日葵，覆盖员工、同事、导师、志愿者、护士和教练等全年关系。\n- **仍然只能进入打样，不能直接下大货。** 757近30天约22单、BSR 291,205且观察窗仅62天；必须验证美国站核心词、主图点击、广告后利润和退货。"},
+      {"id":"architecture","type":"markdown","body":"## 美国站首发产品架构\n\n| SKU | 定位 | 市场参考/测试价 | 采购成本目标 | 当前判断 |\n|---|---|---:|---:|---|\n| P-DIFF-01 | 美国站单人精品感谢礼盒 | $16.99基准；可测$15.99 | ≤RMB17 | **唯一首发英雄SKU** |\n| B-TEAM-10 | 美国站10套团队批量感谢 | A6低价与A5 PU高价市场分层明显 | 第二阶段重算 | P1独立候选 |\n\n首轮只用同一BOM测试暖棕日芒英雄版和深海军蓝几何备选版；不同时开发Bulk、Next Chapter、20/30 pack、职业款和多颜色。"},
+      {"id":"pricing_intro","type":"markdown","body":"## Keepa补充纠正了粗算结论\n\n图中实际FBA费为$4.35。沿用757其他成本假设时，$15.99允许采购成本约RMB17.51，$16.99允许约RMB21.29；757记录成本约RMB16.87，两档售价均通过粗算30%。现阶段主要问题从利润过线转为需求规模、价格敏感和季节性。"},
+      {"id":"pricing_chart_block","type":"chart","chartId":"premium_cost_chart"},
+      {"id":"bulk_history_intro","type":"markdown","body":"## UK Bulk更像多节点季节品，而非均匀全年款\n\nB0DTT2YQFJ原始历史覆盖2025年3月6日至2026年7月15日，共389个不重复日期观测点。月度观测点中位BSR在2025年12月约22,137，2026年1–2月转弱到约54,593/51,897，3月恢复到23,582，5–6月约21,867/22,110，2026年7月上半月约16,494。2025年12月售价抬至约£29–32时BSR仍较强，支持Q4需求；3–7月再次走强，说明需求不只来自Q4。建议保留通用主体库存，但按多个节点滚动备货。","sourceId":"bulk_keepa_history"},
+      {"id":"bulk_history_chart_block","type":"chart","chartId":"bulk_bsr_chart"},
+      {"id":"bulk_data_quality","type":"markdown","body":"## UK价格和销量口径必须分开使用\n\n当前含税售价是£18.93。截图显示的£15.77恰好等于£18.93去除20% VAT后的净价，并不是16个月历史平均售价；原始观测价的均值约£21.20、中位数£19.99。截图销售额£1,230约等于65×£18.93，使用的是含税价。销量方面，同日原始表显示子体50、截图摘要65，括号父体833又与当前仅1个变体不易解释，因此只能把近30天写成插件估算约50–65，不能把833用于市场容量。","sourceId":"bulk_keepa_history"},
+      {"id":"product_spec","type":"markdown","body":"## 产品定义\n\n### P-DIFF-01\n\n12×20 cm PU横线本＋无角色词金属笔＋中性亚克力桌牌＋可手写感谢卡＋紧凑礼盒。封面主句：You Make a Difference Every Day；桌牌：Your Work Matters。\n\n### B-TEAM-10\n\n第二阶段独立开发。美国站低价A6螺旋本＋竹笔与高价A5 PU本＋金属笔不是同一价格带，不能直接沿用一个中间价和同一算价假设。"},
+      {"id":"design_direction","type":"markdown","body":"## 首发图案：暖棕日芒是英雄方案\n\n- **笔记本：** 焦糖棕/暖干邑PU底色，香槟金极简半圆日芒或拱形光线；只保留小字THANK YOU、主句YOU MAKE A DIFFERENCE和小字EVERY DAY。\n- **桌牌：** 透明或雾面拱形亚克力，复用同一日芒图标，短句Your Work Matters。\n- **笔与卡：** 哑光枪灰或暖金笔夹，笔身不印长句；奶油白卡片只放小日芒和A Little Note to Say Thank You，背面留白。\n- **礼盒：** 奶油白或浅暖灰外盒，深棕/橄榄灰内托；不再把白色纱袋作为唯一包装。\n\n备选版用深海军蓝＋沙金几何连续线，面向经理、男性同事、coach和企业采购。鼠尾草绿＋单枝线稿植物只作为第二阶段偏女性人群的第二色。首发不使用苹果、尺子、满版向日葵、紫色闪钻大花卉、十种完全不同图案或未经证明的环保宣称。所有短句与图形仍需商标和版权清查。"},
+      {"id":"copy","type":"markdown","body":"## 文案与页面定位\n\n**Premium主搜索意图：** thank you gift、employee appreciation gift、coworker gift、mentor appreciation gift、volunteer appreciation gift。\n\n**Bulk主搜索意图：** employee appreciation gifts bulk、staff thank you gifts、team appreciation gifts、coworker gifts bulk。\n\nPremium首屏句：A thoughtful thank-you they can use every day. Bulk标题突出10 Sets、Mini Weekly Planner和Bamboo Pens。不同购买意图分别建页，避免一个标题堆满职业、节日和转场词。"},
+      {"id":"images","type":"markdown","body":"## 图片与转化结构\n\n1. 主图准确展示全部组件和数量。\n2. 开箱或单套拆解图解释每位收礼者得到什么。\n3. 尺寸、页数和内页图降低尺寸预期差。\n4. 真实书写场景证明不是纯装饰品。\n5. 感谢场景图保持全年中性，不使用强节日装饰。\n6. 卡片留白或10句混装图展示个性化空间。\n7. 最后一张承接全年适用场景，但不在标题中堆叠所有人群。"},
+      {"id":"quality","type":"markdown","body":"## 打样与质量验收\n\n必须测试封面耐磨与偏位、内页透墨/掉页、螺旋刮手、笔漏墨/断墨、亚克力刮花、Bulk漏件，以及1米跌落后的包装完整性。成品三边和重量至少实测三次并回填算价表；若礼盒使尾程升档，先改包装再谈定价。"},
+      {"id":"gates","type":"markdown","body":"## 30天推进与决策门\n\n- **Day 1–7：** 建立美国站P-DIFF-01强相关竞品池；完成暖棕日芒和深海军蓝几何两套设计稿、两家报价并下样。\n- **Day 8–17：** 完成样品QC、尺寸重量实测和粗算；市场可接受售价低于30%目标售价则过滤。\n- **Day 18–25：** Review/QA编码、完整单位经济、知识产权检索和首批资金暴露评估。\n- **Day 26–30：** 完成英雄视觉主图/A+脚本、Listing终稿、装箱与质检规范，进入G5评审。\n\n首轮只投放P-DIFF-01。若广告后贡献利润持续为负、核心词订单无法形成，或尺寸/质量退货无法低成本修复，则停止补货。"},
+      {"id":"counter_review","type":"markdown","body":"## 最可能推翻决策的判断\n\n**最没有把握的仍是：通用文案能否带来稳定且可盈利的全年需求。** B0DTT2YQFJ历史已经证明跨年度持续活跃，但月度BSR明显波动，更支持多节点季节品，而不是全年均匀备货。真正未验证的是：节点之外的自然单能否覆盖广告、退货和库存成本。\n\n另一个根本问题是Premium与Bulk属于两个市场：前者服务个人送礼者，后者服务HR、行政和组织者。两者的关键词、价格、包装和广告逻辑不同，首轮并行可能只是同时承担两个未经验证的风险。"},
+      {"id":"biggest_omission","type":"markdown","body":"## 当前最大的遗漏\n\nKeepa快照证明757有真实出单，但不能解释为什么出单。仍缺Sessions、广告词与广告占比、退货、库存、订单利润及非旺季表现。图中近30天22单与括号139的口径也需要确认。没有这些数据，无法判断应该复用的是产品需求、价格策略，还是仅仅供应链。\n\n同时，80%通用主体+20%场景件只有在供应商支持低MOQ后置组装时成立。FBA入仓后不能按订单更换卡片或腰封；若后置组装不可执行，成品库存仍会按场景碎片化。"},
+      {"id":"priority_research","type":"markdown","body":"## 最值得进一步调查的事项\n\n1. 接通757父子ASIN/SKU映射，拉订单、Sessions、CVR、广告、退货、价格和非旺季周度销量。\n2. 建立20–30个美国站单人Premium感谢礼盒竞品池，取得价格、销量、关键词、Review和广告证据。\n3. 暖棕日芒与深海军蓝几何只改变视觉，不改变BOM；先做主图偏好或小流量点击测试，再决定第二色。\n4. 实测紧凑礼盒三边重量、FBA档位和跌落结果，正式报价后立即过粗算30%线。\n5. 对YOU MAKE A DIFFERENCE、YOUR WORK MATTERS等短句、日芒图形和封面布局完成商标/版权清查。\n\n当前状态：美国站P-DIFF-01允许推进设计、报价与打样；大货仍需G2/G3/G4证据。"},
+      {"id":"questions","type":"markdown","body":"## Further Questions\n\n1. 美国站与P-DIFF-01同一购买意图的单人礼盒，销量加权成交价和主流组件是什么？\n2. 暖棕日芒相对原757教师视觉能否提高通用感谢词下的主图点击？\n3. Keepa中的22(139)分别代表757当前子体、父体还是其他插件口径？\n4. $15.99阶段BSR改善有多少来自价格、广告、库存或节点流量？\n5. 757的Sessions、广告订单占比、退货和真实贡献利润是多少？"},
+      {"id":"caveats","type":"markdown","body":"## Caveats and Assumptions\n\n757 Keepa快照只覆盖上架后62天。B0DTT2YQFJ历史包含389个日期观测点但并非每个自然日都有记录；月度BSR为观测点中位数，不是后台销量。两款的近30天销量、销售额和BSR均为插件估算/快照，不能替代后台订单数据。粗算仍假设配置费$0.30、杂费$0.50、海运头程RMB7.73和采购RMB16.87。£18.93是B0DTT2YQFJ英国站含税现价；B0DS1ZTSCG已停售。"}
+    ],
+    "charts": [
+      {
+        "id": "premium_cost_chart",
+        "type": "bar",
+        "title": "757售价与粗算采购成本上限",
+        "subtitle": "采用Keepa快照FBA费$4.35；$15.99和$16.99均覆盖约RMB16.87成本",
+        "dataset": "premium_price_cost",
+        "encodings": {
+          "x": {"field":"sale_price"},
+          "y": {"field":"max_procurement_cost_rmb"}
+        },
+        "options": {"orientation":"vertical","legend":false},
+        "source": {
+          "id": "pricing_model",
+          "label": "算价表2026.05.08与757内部成本记录",
+          "path": "D:/选品/zaruatu/wiki/assets/keepa/B0GT7GFR6M-keepa-2026-07-15.png",
+          "query": {
+            "description": "复现内部算价表口径下，不同售价允许的最高采购成本。",
+            "engine": "PostgreSQL-compatible VALUES replay",
+            "language": "sql",
+            "executed_at": "2026-07-15",
+            "sql": "SELECT * FROM (VALUES ('$15.99', 17.51, 16.87, 15.99, 0.30), ('$16.99', 21.29, 16.87, 16.99, 0.30), ('$17.99', 25.08, 16.87, 17.99, 0.30), ('$18.99', 28.86, 16.87, 18.99, 0.30)) AS t(sale_price, max_procurement_cost_rmb, existing_757_cost_rmb, price_usd, rough_profit_target)",
+            "tables_used": ["local.xlsx.算价表2026.05.08.Sheet1", "local.lark_base.新品开发总表.757"],
+            "filters": ["US站", "海运", "粗算利润目标30%", "佣金15%"],
+            "metric_definitions": ["最高采购成本RMB=(售价×0.65×0.85−FBA费用$4.35−配置费$0.30−杂费$0.50)×6.85−头程费RMB7.73"]
+          }
+        }
+      },
+      {
+        "id": "bulk_bsr_chart",
+        "type": "line",
+        "title": "B0DTT2YQFJ月度BSR",
+        "subtitle": "2025年3月至2026年7月；数值越低代表排名越好，月度值为历史观测点中位数",
+        "dataset": "bulk_monthly_history",
+        "encodings": {
+          "x": {"field":"month"},
+          "y": {"field":"bsr_median"}
+        },
+        "options": {"legend":false},
+        "sourceId": "bulk_keepa_history"
+      }
+    ],
+    "sources": [
+      {
+        "id": "pricing_model",
+        "label": "算价表2026.05.08与757内部成本记录",
+        "path": "D:/选品/zaruatu/raw/feishu/产品开发知识库/算价表2026.05.08.xlsx",
+        "query": {
+          "description": "按美国海运、15%佣金与30%粗算利润倒推各售价允许的最高采购成本。",
+          "engine": "Excel formula review",
+          "language": "formula",
+          "executed_at": "2026-07-15",
+          "sql": "SELECT * FROM (VALUES ('$15.99', 17.51, 16.87, 15.99, 0.30), ('$16.99', 21.29, 16.87, 16.99, 0.30), ('$17.99', 25.08, 16.87, 17.99, 0.30), ('$18.99', 28.86, 16.87, 18.99, 0.30)) AS t(sale_price, max_procurement_cost_rmb, existing_757_cost_rmb, price_usd, rough_profit_target)",
+          "tables_used": ["local.xlsx.算价表2026.05.08.Sheet1", "local.lark_base.新品开发总表.757"],
+          "metric_definitions": [
+            "最高采购成本RMB=(售价×0.65×0.85−尾程费−配置费−杂费)×6.85−头程费RMB",
+            "Premium假设：Keepa快照FBA费$4.35、配置费$0.30、杂费$0.50、海运头程RMB7.73"
+          ],
+          "filters": ["US站","海运","粗算利润目标30%","佣金15%"]
+        }
+      },
+      {
+        "id": "kb_plan",
+        "label": "常规感谢笔记本礼盒开发方案",
+        "path": "D:/选品/zaruatu/wiki/queries/2026-07-14-常规感谢笔记本礼盒开发方案.md"
+      },
+      {
+        "id": "bulk_keepa_history",
+        "label": "B0DTT2YQFJ Keepa/卖家精灵历史导出",
+        "path": "D:/选品/zaruatu/wiki/assets/keepa/B0DTT2YQFJ-keepa-history-2026-07-15.xlsx",
+        "query": {
+          "description": "按自然月汇总原始历史表中的观测点，计算价格和BSR中位数/范围，并保留月末评价数与观测点数。",
+          "engine": "Python pandas 2.x",
+          "language": "sql",
+          "executed_at": "2026-07-15",
+          "sql": "SELECT * FROM (VALUES ('2025-03',10,18.99,18.99,25.99,79339.0,42954,97113,1),('2025-04',16,17.93,16.99,20.99,41192.5,15389,99544,3),('2025-05',19,19.99,19.99,21.93,45261.0,15981,79537,4),('2025-06',23,21.93,21.93,22.93,27361.0,11961,45990,5),('2025-07',24,23.93,21.93,24.93,37405.5,11028,91519,6),('2025-08',20,21.93,19.93,21.93,33487.5,19607,47288,7),('2025-09',24,19.93,19.93,19.93,25823.5,15161,39495,7),('2025-10',27,19.93,19.93,19.93,23954.0,12699,40453,9),('2025-11',27,22.93,19.93,25.99,23627.0,12579,46800,11),('2025-12',31,28.99,24.99,31.93,22137.0,14337,68705,17),('2026-01',25,24.93,18.99,24.99,54593.0,16479,101077,18),('2026-02',21,19.99,18.93,19.99,51897.0,20790,85660,18),('2026-03',29,19.99,19.93,21.93,23582.0,16694,62703,18),('2026-04',24,19.93,17.99,19.99,33660.5,17248,67759,23),('2026-05',31,18.99,17.99,19.99,21867.0,11338,75635,24),('2026-06',23,19.99,18.93,19.99,22110.0,13403,74163,25),('2026-07',15,18.93,18.93,19.93,16494.0,6703,19946,25)) AS t(month,observed_days,price_median_gbp,price_min_gbp,price_max_gbp,bsr_median,bsr_min,bsr_max,reviews_end)",
+          "tables_used": ["local.xlsx.B0DTT2YQFJ"],
+          "filters": ["日期2025-03-06至2026-07-15", "不填补缺失自然日", "BSR空值不参与中位数"],
+          "metric_definitions": ["bsr_median=每月非空BSR排名观测点的中位数", "price_median=每月非空含税价格观测点的中位数", "reviews_end=该月最后一个非空评分数观测值"]
+        }
+      }
+    ]
+  },
+  "snapshot": {
+    "version": 1,
+    "status": "ready",
+    "generatedAt": "2026-07-15T00:00:00-07:00",
+    "datasets": {
+      "premium_price_cost": [
+        {"sale_price":"$15.99","max_procurement_cost_rmb":17.51,"existing_757_cost_rmb":16.87,"price_usd":15.99,"rough_profit_target":0.30},
+        {"sale_price":"$16.99","max_procurement_cost_rmb":21.29,"existing_757_cost_rmb":16.87,"price_usd":16.99,"rough_profit_target":0.30},
+        {"sale_price":"$17.99","max_procurement_cost_rmb":25.08,"existing_757_cost_rmb":16.87,"price_usd":17.99,"rough_profit_target":0.30},
+        {"sale_price":"$18.99","max_procurement_cost_rmb":28.86,"existing_757_cost_rmb":16.87,"price_usd":18.99,"rough_profit_target":0.30}
+      ],
+      "bulk_monthly_history": [
+        {"month":"2025-03","observed_days":10,"price_median_gbp":18.99,"price_min_gbp":18.99,"price_max_gbp":25.99,"bsr_median":79339,"bsr_min":42954,"bsr_max":97113,"reviews_end":1},
+        {"month":"2025-04","observed_days":16,"price_median_gbp":17.93,"price_min_gbp":16.99,"price_max_gbp":20.99,"bsr_median":41192.5,"bsr_min":15389,"bsr_max":99544,"reviews_end":3},
+        {"month":"2025-05","observed_days":19,"price_median_gbp":19.99,"price_min_gbp":19.99,"price_max_gbp":21.93,"bsr_median":45261,"bsr_min":15981,"bsr_max":79537,"reviews_end":4},
+        {"month":"2025-06","observed_days":23,"price_median_gbp":21.93,"price_min_gbp":21.93,"price_max_gbp":22.93,"bsr_median":27361,"bsr_min":11961,"bsr_max":45990,"reviews_end":5},
+        {"month":"2025-07","observed_days":24,"price_median_gbp":23.93,"price_min_gbp":21.93,"price_max_gbp":24.93,"bsr_median":37405.5,"bsr_min":11028,"bsr_max":91519,"reviews_end":6},
+        {"month":"2025-08","observed_days":20,"price_median_gbp":21.93,"price_min_gbp":19.93,"price_max_gbp":21.93,"bsr_median":33487.5,"bsr_min":19607,"bsr_max":47288,"reviews_end":7},
+        {"month":"2025-09","observed_days":24,"price_median_gbp":19.93,"price_min_gbp":19.93,"price_max_gbp":19.93,"bsr_median":25823.5,"bsr_min":15161,"bsr_max":39495,"reviews_end":7},
+        {"month":"2025-10","observed_days":27,"price_median_gbp":19.93,"price_min_gbp":19.93,"price_max_gbp":19.93,"bsr_median":23954,"bsr_min":12699,"bsr_max":40453,"reviews_end":9},
+        {"month":"2025-11","observed_days":27,"price_median_gbp":22.93,"price_min_gbp":19.93,"price_max_gbp":25.99,"bsr_median":23627,"bsr_min":12579,"bsr_max":46800,"reviews_end":11},
+        {"month":"2025-12","observed_days":31,"price_median_gbp":28.99,"price_min_gbp":24.99,"price_max_gbp":31.93,"bsr_median":22137,"bsr_min":14337,"bsr_max":68705,"reviews_end":17},
+        {"month":"2026-01","observed_days":25,"price_median_gbp":24.93,"price_min_gbp":18.99,"price_max_gbp":24.99,"bsr_median":54593,"bsr_min":16479,"bsr_max":101077,"reviews_end":18},
+        {"month":"2026-02","observed_days":21,"price_median_gbp":19.99,"price_min_gbp":18.93,"price_max_gbp":19.99,"bsr_median":51897,"bsr_min":20790,"bsr_max":85660,"reviews_end":18},
+        {"month":"2026-03","observed_days":29,"price_median_gbp":19.99,"price_min_gbp":19.93,"price_max_gbp":21.93,"bsr_median":23582,"bsr_min":16694,"bsr_max":62703,"reviews_end":18},
+        {"month":"2026-04","observed_days":24,"price_median_gbp":19.93,"price_min_gbp":17.99,"price_max_gbp":19.99,"bsr_median":33660.5,"bsr_min":17248,"bsr_max":67759,"reviews_end":23},
+        {"month":"2026-05","observed_days":31,"price_median_gbp":18.99,"price_min_gbp":17.99,"price_max_gbp":19.99,"bsr_median":21867,"bsr_min":11338,"bsr_max":75635,"reviews_end":24},
+        {"month":"2026-06","observed_days":23,"price_median_gbp":19.99,"price_min_gbp":18.93,"price_max_gbp":19.99,"bsr_median":22110,"bsr_min":13403,"bsr_max":74163,"reviews_end":25},
+        {"month":"2026-07","observed_days":15,"price_median_gbp":18.93,"price_min_gbp":18.93,"price_max_gbp":19.93,"bsr_median":16494,"bsr_min":6703,"bsr_max":19946,"reviews_end":25}
+      ]
+    }
+  },
+  "sources": [
+    {"id":"pricing_model","label":"算价表2026.05.08与757内部成本记录","path":"D:/选品/zaruatu/raw/feishu/产品开发知识库/算价表2026.05.08.xlsx"},
+    {"id":"kb_plan","label":"常规感谢笔记本礼盒开发方案","path":"D:/选品/zaruatu/wiki/queries/2026-07-14-常规感谢笔记本礼盒开发方案.md"},
+    {"id":"bulk_keepa_history","label":"B0DTT2YQFJ Keepa/卖家精灵历史导出","path":"D:/选品/zaruatu/wiki/assets/keepa/B0DTT2YQFJ-keepa-history-2026-07-15.xlsx"}
+  ]
+}

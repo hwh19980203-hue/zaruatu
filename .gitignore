@@ -18,3 +18,7 @@ Thumbs.db
 *.pptx
 *.docx
 *.doc
+
+# Python local tooling
+__pycache__/
+*.pyc

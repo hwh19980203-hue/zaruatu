@@ -1,0 +1,9 @@
+{
+  "generated_at": "2026-08-04",
+  "clusters_reviewed": 8,
+  "conditional_continue": 2,
+  "hold": 1,
+  "pause_or_avoid": 4,
+  "target_price_fit_count": 3,
+  "seller_sprite_status": "keyword and trend endpoints returned ERROR_UNAUTHORIZED on 2026-08-04"
+}

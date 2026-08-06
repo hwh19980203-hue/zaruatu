@@ -1,0 +1,255 @@
+{
+  "surface": "report",
+  "manifest": {
+    "version": 1,
+    "surface": "report",
+    "title": "P1教师感谢笔记本竞品初审报告",
+    "description": "16个P1美国站候选ASIN的旺季数据质量、季节性和容量Gate审查。",
+    "generatedAt": "2026-07-16T12:00:00-07:00",
+    "blocks": [
+      {
+        "id": "title",
+        "type": "markdown",
+        "body": "# P1教师感谢笔记本竞品初审报告"
+      },
+      {
+        "id": "section_1",
+        "type": "markdown",
+        "body": "## Executive Summary\n- **现有数据还不能让容量Gate通过。** 16个P1文件均已读取，但2026年4–5月只有3个ASIN出现`子体销量`估值，其中严格同类仅2个；无法计算过滤后全池的ASIN-月平均销量、月销≥150占比和Top 20%集中度。\n- **教师感谢旺季信号明确。** 严格同类中只有3个ASIN同时满足4月、5月各至少15个BSR观测日，它们5月相对4月的BSR中位数改善分别为63.0%, 63.1%, 55.6%，中位改善约63.0%。这支持“季节增强型”，但BSR不能换算成订单数。\n- **主池必须继续净化。** 11个P1核心候选中，B0CH38ZXXS实际落在Self-Stick Notes，B0CM9W79ZX无BSR，B0CTJ1MW3C仅4个BSR点且属于Padfolio；这3个不能进入笔记本礼盒容量均值。5个杯子/校长礼盒只作组合与价格边界。\n- **价格证据只支持分层，不支持直接定价。** 2026年5月严格同类可见价格中位数约$10.99，范围$7.99–$16.99；组合/人群边界样本中位数约$19.99。由于缺尺寸、重量和实际FBA费，不能据此决定组合体积。"
+      },
+      {
+        "id": "section_2",
+        "type": "markdown",
+        "body": "## 旺季BSR支持季节性，但不是销量Gate\n以下只保留严格同类、且4月和5月各有至少15个BSR观测日的ASIN。BSR越低代表类目排名越好；“改善”是`1 - 5月BSR中位数 / 4月BSR中位数`。\n\n| ASIN | 4月BSR中位数 | 5月BSR中位数 | 5月相对4月BSR改善 | 4月覆盖率 | 5月覆盖率 |\n|---|---|---|---|---|---|\n| B0FHP1DQN4 | 79847.0 | 29516.5 | 63.0% | 0.6667 | 0.5806 |\n| B0FHP4FW4J | 74479.5 | 27489.0 | 63.1% | 0.9333 | 0.871 |\n| B0G8QMX51V | 65548.0 | 29110.0 | 55.6% | 0.8333 | 1.0 |\n\n三个可比样本在5月同步改善，方向一致，说明教师感谢周/学年结束前后确实有集中需求。但样本仅3个，且其中`子体销量`并不完整，所以只能确认季节性，不能确认旺季平均月销>150。"
+      },
+      {
+        "id": "seasonality_chart_block",
+        "type": "chart",
+        "chartId": "seasonality_chart"
+      },
+      {
+        "id": "section_3",
+        "type": "markdown",
+        "body": "## 直接销量估值不足，当前能看到的点也未越过150\n`子体销量`在导出中是稀疏、重复的供应商估值快照，不是每日销量。4–5月出现的全部非空记录如下；不能把重复天数相加。\n\n| ASIN | 审查分组 | 月份 | 子体销量估值最大值 | BSR中位数 | 有效售价中位数($) |\n|---|---|---|---|---|---|\n| B0FHP4FW4J | 严格同类 | 2026-05 | 50.0 | 27489.0 | 10.99 |\n| B0G6BBH7ZZ | 组合/人群边界 | 2026-05 | 50.0 | 38710.0 | 18.99 |\n| B0G8QMX51V | 严格同类 | 2026-05 | 100.0 | 29110.0 | 10.99 |\n\n严格同类中，B0FHP4FW4J的5月可见估值为50，B0G8QMX51V最高为100；这两个可见值均低于150。但不能把其他ASIN的空白按0处理，因此当前结论是“未证实通过”，不是“已证实不通过”。"
+      },
+      {
+        "id": "sales_table_block",
+        "type": "table",
+        "tableId": "sales_table"
+      },
+      {
+        "id": "section_4",
+        "type": "markdown",
+        "body": "## 样本净化决定了后续均值是否可信\n严格同类主池暂保留8个ASIN：B0CZ94664X, B0FHP1DQN4, B0FHP4FW4J, B0G8QMX51V, B0GLF75ZG2, B0GT7GFR6M, B0GTSTS4VT, B0GYNW639K。其中多款上架太晚或4–5月覆盖不足，仍不能作为完整旺季样本。以下边界样本不进入主容量均值：\n\n| ASIN | 产品简述 | 审查分组 | 类目 | 初审用途 |\n|---|---|---|---|---|\n| B0CH38ZXXS | 教师A5本+便签+笔文具礼盒 | 产品错类 | Self-Stick Notes | 剔除 |\n| B0CM9W79ZX | Teachers Change the World皮革folio+笔 | 形态边界 |  | 只作边界/价格组合参考 |\n| B0CTJ1MW3C | Teaching Is a Work of Heart皮革folio+笔 | 形态边界 | Padfolio Ring Binders | 只作边界/价格组合参考 |\n| B0DYT9FT71 | 教师礼盒：Notebook+笔+杯+托特包 | 组合/人群边界 | Tumblers & Water Glasses / Tumblers | 只作边界/价格组合参考 |\n| B0FJBB773F | 校长礼盒：Journal+笔+杯 | 组合/人群边界 | Hardcover Executive Notebooks | 只作边界/价格组合参考 |\n| B0FN4D7KGT | 教师礼盒：皮革Journal+笔+随行杯 | 组合/人群边界 | Hardcover Executive Notebooks | 只作边界/价格组合参考 |\n| B0FRS5FQ92 | 教师感谢礼盒：本+笔+杯 | 组合/人群边界 | Hardcover Executive Notebooks | 只作边界/价格组合参考 |\n| B0G6BBH7ZZ | 校长A5皮革Journal+笔+袋盒 | 组合/人群边界 | Hardcover Executive Notebooks | 只作边界/价格组合参考 |"
+      },
+      {
+        "id": "section_5",
+        "type": "markdown",
+        "body": "## 下一步只补能改变决策的数据\n1. 为8个严格同类ASIN补“ASIN销量预测/月度销量历史”，至少包含2026年4月、5月各一个明确自然月值；字段必须注明对应自然月，而不是抓取日期。\n2. 再补12–22个同一购买意图、在2026年4月1日前已经上架并旺季正常在售的美国站单人教师感谢Notebook/Journal礼盒，使有效样本达到20–30个。\n3. 每个ASIN补父子体关系、上架日、4–5月在售/断货、尺寸、发货重量、FBA费和组件；否则无法完成去重、异常值剔除和FBA档位反向组合。\n4. 取得月销后按预定公式计算：`Σ(有效ASIN 4月销量 + 5月销量) ÷ (有效ASIN数 × 2)`，同时报告中位数、≥150占比和Top 20%集中度；在此之前不批准大货。"
+      },
+      {
+        "id": "section_6",
+        "type": "markdown",
+        "body": "## Further Questions\n- B0FHP1DQN4等BSR旺季明显改善但销量字段空白，缺失是未收录、抓取失败，还是估值未展示？\n- B0G8QMX51V从50到100的快照分别对应哪个自然月？若无法映射月份，不应进入月销均值。\n- 8个严格同类中，哪些是同一父体变体或同一卖家高度同质款？父体去重可能显著降低有效样本数。"
+      },
+      {
+        "id": "section_7",
+        "type": "markdown",
+        "body": "## Caveats and Assumptions\n- 数据截至2026年7月16日，来源为用户补充的16份卖家精灵Keepa替代导出。\n- BSR为观察点中位数；未对缺失自然日插值，也未将BSR转换为销量。\n- 4–5月充分覆盖暂定义为每月BSR有效天数≥15。该阈值用于季节性比较，不代表销量字段完整。\n- 价格使用Buybox中位数，缺失时回退到价格字段；不同组合形态不能直接按一个价格带比较。"
+      }
+    ],
+    "charts": [
+      {
+        "id": "seasonality_chart",
+        "type": "bar",
+        "title": "严格同类ASIN的4–5月BSR中位数",
+        "subtitle": "仅含4月和5月各至少15个BSR观测日的3个ASIN；数值越低排名越好",
+        "dataset": "seasonality_chart",
+        "encodings": {
+          "x": {
+            "field": "ASIN"
+          },
+          "y": {
+            "field": "BSR中位数"
+          },
+          "color": {
+            "field": "月份"
+          }
+        },
+        "options": {
+          "orientation": "vertical",
+          "grouping": "grouped",
+          "legend": true
+        },
+        "sourceId": "p1_keepa_exports"
+      }
+    ],
+    "tables": [
+      {
+        "id": "sales_table",
+        "title": "4–5月非空子体销量估值快照",
+        "subtitle": "重复日期不求和；空白不按0处理",
+        "dataset": "direct_sales",
+        "columns": [
+          {
+            "field": "ASIN",
+            "label": "ASIN",
+            "type": "text"
+          },
+          {
+            "field": "审查分组",
+            "label": "审查分组",
+            "type": "text"
+          },
+          {
+            "field": "月份",
+            "label": "月份",
+            "type": "text"
+          },
+          {
+            "field": "子体销量估值最大值",
+            "label": "销量估值最大值",
+            "type": "number"
+          },
+          {
+            "field": "BSR中位数",
+            "label": "BSR中位数",
+            "type": "number"
+          },
+          {
+            "field": "有效售价中位数($)",
+            "label": "售价中位数",
+            "type": "currency",
+            "unit": "$"
+          }
+        ],
+        "defaultSort": {
+          "field": "子体销量估值最大值",
+          "direction": "desc"
+        },
+        "sourceId": "p1_keepa_exports"
+      }
+    ],
+    "sources": [
+      {
+        "id": "p1_keepa_exports",
+        "label": "P1竞品卖家精灵Keepa替代导出（16个ASIN）",
+        "href": "https://www.sellersprite.com/cn/help/chrome-guide",
+        "query": {
+          "description": "读取16份xlsx，按ASIN和自然月聚合非空BSR、销量估值快照与价格观察点。",
+          "engine": "Python pandas",
+          "language": "python",
+          "executed_at": "2026-07-16",
+          "tables_used": [
+            "local_xlsx.p1_keepa_exports"
+          ],
+          "filters": [
+            "Amazon US",
+            "2026-03至2026-07",
+            "不填补缺失自然日",
+            "BSR有效天数>=15用于4-5月季节性对比"
+          ],
+          "metric_definitions": [
+            "BSR中位数=ASIN自然月内非空BSR观察点的中位数",
+            "5月相对4月BSR改善=1-5月BSR中位数/4月BSR中位数",
+            "子体销量估值最大值=自然月内非空供应商估值快照最大值，不对重复日期求和"
+          ],
+          "sql": "SELECT asin, month, MEDIAN(bsr_rank) AS bsr_median, MAX(child_sales_estimate) AS child_sales_estimate_max FROM local_xlsx.p1_keepa_exports WHERE observed_date BETWEEN DATE '2026-03-01' AND DATE '2026-07-31' GROUP BY asin, month;"
+        }
+      }
+    ]
+  },
+  "snapshot": {
+    "version": 1,
+    "status": "ready",
+    "generatedAt": "2026-07-16T12:00:00-07:00",
+    "datasets": {
+      "seasonality_chart": [
+        {
+          "ASIN": "B0FHP1DQN4",
+          "月份": "2026-04",
+          "BSR中位数": 79847.0
+        },
+        {
+          "ASIN": "B0FHP4FW4J",
+          "月份": "2026-04",
+          "BSR中位数": 74479.5
+        },
+        {
+          "ASIN": "B0G8QMX51V",
+          "月份": "2026-04",
+          "BSR中位数": 65548.0
+        },
+        {
+          "ASIN": "B0FHP1DQN4",
+          "月份": "2026-05",
+          "BSR中位数": 29516.5
+        },
+        {
+          "ASIN": "B0FHP4FW4J",
+          "月份": "2026-05",
+          "BSR中位数": 27489.0
+        },
+        {
+          "ASIN": "B0G8QMX51V",
+          "月份": "2026-05",
+          "BSR中位数": 29110.0
+        }
+      ],
+      "direct_sales": [
+        {
+          "ASIN": "B0FHP4FW4J",
+          "审查分组": "严格同类",
+          "月份": "2026-05",
+          "子体销量估值最大值": 50.0,
+          "BSR中位数": 27489.0,
+          "有效售价中位数($)": 10.99
+        },
+        {
+          "ASIN": "B0G6BBH7ZZ",
+          "审查分组": "组合/人群边界",
+          "月份": "2026-05",
+          "子体销量估值最大值": 50.0,
+          "BSR中位数": 38710.0,
+          "有效售价中位数($)": 18.99
+        },
+        {
+          "ASIN": "B0G8QMX51V",
+          "审查分组": "严格同类",
+          "月份": "2026-05",
+          "子体销量估值最大值": 100.0,
+          "BSR中位数": 29110.0,
+          "有效售价中位数($)": 10.99
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "p1_keepa_exports",
+      "label": "P1竞品卖家精灵Keepa替代导出（16个ASIN）",
+      "href": "https://www.sellersprite.com/cn/help/chrome-guide",
+      "query": {
+        "description": "读取16份xlsx，按ASIN和自然月聚合非空BSR、销量估值快照与价格观察点。",
+        "engine": "Python pandas",
+        "language": "python",
+        "executed_at": "2026-07-16",
+        "tables_used": [
+          "local_xlsx.p1_keepa_exports"
+        ],
+        "filters": [
+          "Amazon US",
+          "2026-03至2026-07",
+          "不填补缺失自然日",
+          "BSR有效天数>=15用于4-5月季节性对比"
+        ],
+        "metric_definitions": [
+          "BSR中位数=ASIN自然月内非空BSR观察点的中位数",
+          "5月相对4月BSR改善=1-5月BSR中位数/4月BSR中位数",
+          "子体销量估值最大值=自然月内非空供应商估值快照最大值，不对重复日期求和"
+        ],
+        "sql": "SELECT asin, month, MEDIAN(bsr_rank) AS bsr_median, MAX(child_sales_estimate) AS child_sales_estimate_max FROM local_xlsx.p1_keepa_exports WHERE observed_date BETWEEN DATE '2026-03-01' AND DATE '2026-07-31' GROUP BY asin, month;"
+      }
+    }
+  ]
+}

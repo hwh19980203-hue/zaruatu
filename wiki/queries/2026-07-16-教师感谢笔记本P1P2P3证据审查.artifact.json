@@ -1,0 +1,307 @@
+{
+  "surface": "report",
+  "manifest": {
+    "version": 1,
+    "surface": "report",
+    "title": "教师感谢笔记本P1/P2/P3证据审查报告",
+    "description": "40个候选ASIN的容量、教师本型和感谢语言分层审查。",
+    "generatedAt": "2026-07-16T13:00:00-07:00",
+    "blocks": [
+      {
+        "id": "title",
+        "type": "markdown",
+        "body": "# 教师感谢笔记本P1/P2/P3证据审查报告"
+      },
+      {
+        "id": "section_1",
+        "type": "markdown",
+        "body": "## Executive Summary\n- **候选池40个ASIN已经补齐，但主Gate仍不能判定通过。** P1有16个、P2有13个、P3有11个；另有1份未在候选表中的P3文件被排除。P1严格同类只有8个，其中4–5月出现销量估值的仅2个，不能计算全池平均月销、≥150占比和Top 20%集中度。\n- **季节性证据已经变强。** 在4月、5月各至少15个BSR观测日的可比样本中，P1严格同类/P2/P3分别有3/6/7个，5月相对4月BSR中位改善分别约63.0%/62.5%/32.4%。教师本型的旺季提升最一致，但BSR不能换算成订单数。\n- **P2发现了一个明显更强的独立方向。** `Funny Things My Students Said`的B0FSC72KWB在5月导出中的销量估值快照最高达5,000，显著高于其他教师本型；它证明的是“教师课堂回忆/幽默记录本”需求，不是感谢礼盒需求，应该单独立项，不能拿来抬高感谢礼盒Gate。\n- **P3支持Difference Maker语义，但存在错类和重复风险。** B0D1Y1G5PK的5月估值最高300，B0DD7JLZKY为100，B0FHK3T89F为50；B0DJCTHH21虽然显示400，但实际类目是Drinking Jars，不能作为笔记本销量。多组ASIN的BSR曲线高度近似，缺父ASIN时不能确认独立样本数。"
+      },
+      {
+        "id": "section_2",
+        "type": "markdown",
+        "body": "## 三层数据必须回答三个不同问题\n| 数据层 | 允许回答的问题 | 禁止用途 |\n|---|---|---|\n| P1 | 单人教师感谢笔记本/Journal礼盒的产品形态、组合和容量Gate | 不把杯子礼盒、便签或Padfolio混入均值 |\n| P2 | 教师专属本型、题材和封面文案是否有真实需求 | 不替代礼盒容量，不用爆款单本抬高礼盒均值 |\n| P3 | 通用感谢语言是否跨人群成立，能否延长售卖周期 | 不替代教师市场，不把跨品类商品当笔记本竞品 |"
+      },
+      {
+        "id": "section_3",
+        "type": "markdown",
+        "body": "## 5月可见销量估值揭示了方向差异\n`子体销量`是供应商算法估值快照；同一数值在多天重复，不能逐日相加。以下使用自然月内最大非空快照只做方向筛选，不视为Amazon后台销量。\n\n| ASIN | 数据层 | 证据用途 | 产品简述 | 类目 | 子体销量估值最大值 | BSR中位数 | 有效售价中位数($) |\n|---|---|---|---|---|---|---|---|\n| B0FSC72KWB | P2 | 教师本型与文案验证 | Funny Things My Students Said皮革本 | Notebooks & Writing Pads / Hardcover Executive Notebooks | 5000.0 | 1429.0 | 15.99 |\n| B0DJCTHH21 | P3 | 感谢语言跨品类边界 | Difference Maker Journal | Drinking Jars | 400.0 | 10795.0 | 21.99 |\n| B0D1Y1G5PK | P3 | 感谢语言相邻验证 | Difference Maker螺旋Notebook | Spiral Notebooks | 300.0 | 7210.0 | 9.99 |\n| B0F1FHHQ1H | P2 | 教师本型与文案验证 | PRSTENLY教师可替芯皮革Journal | Hardcover Executive Notebooks / Personal Organizers | 200.0 | 9851.5 | 14.99 |\n| B0G8QMX51V | P1 | 主Gate严格同类 | VOTUM教师感谢螺旋本+笔+吊饰 | Planners | 100.0 | 29110.0 | 10.99 |\n| B0F9PZ6WYG | P2 | 教师本型与文案验证 | Thank You Teacher可替芯皮革Journal | Hardcover Executive Notebooks | 100.0 | 43830.0 | 7.99 |\n| B0DD7JLZKY | P3 | 感谢语言相邻验证 | Pink Difference Maker硬壳螺旋本 | Spiral Notebooks / Notebooks & Writing Pads / Subject Notebooks | 100.0 | 7206.0 | 9.99 |\n| B0FHP4FW4J | P1 | 主Gate严格同类 | B1ykin教师A5本+便签+笔礼盒 | Spiral Notebooks | 50.0 | 27489.0 | 10.99 |\n| B0G6BBH7ZZ | P1 | P1组合/人群边界 | 校长A5皮革Journal+笔+袋盒 | Hardcover Executive Notebooks | 50.0 | 38710.0 | 18.99 |\n| B0DS4JQ9N8 | P2 | 教师本型与文案验证 | 教师感谢皮革Journal | Hardcover Executive Notebooks | 50.0 | 83168.5 | 7.99 |\n| B0GLNX2XSK | P2 | 教师本型与文案验证 | Things My Students Said教师螺旋Journal | Spiral Notebooks / Back to results / Subject Notebooks | 50.0 | 49492.0 | 9.99 |\n| B0FHK3T89F | P3 | 感谢语言相邻验证 | Difference Maker可替芯皮革Journal | Hardcover Executive Notebooks | 50.0 | 9928.0 | 9.99 |\n\nP1严格同类可见值只有B0FHP4FW4J=50、B0G8QMX51V=100，均未达到150；但其他严格同类为空白，空白不能按0，所以结论仍是“未证实通过”。P2的均值会被B0FSC72KWB单个5,000快照严重抬高，必须同时看中位数并按产品方向拆开。"
+      },
+      {
+        "id": "sales_chart_block",
+        "type": "chart",
+        "chartId": "sales_chart"
+      },
+      {
+        "id": "section_4",
+        "type": "markdown",
+        "body": "## 旺季BSR对比支持季节增强，而非全年均匀需求\n可比口径要求同一ASIN在2026年4月和5月各至少15个非空BSR观察日。P1严格同类可比3个、P2可比6个、P3可比7个。P1严格同类和P2的中位改善都在六成左右，说明教师感谢周与学年结束前后是主放量窗口；P3改善更弱且不一致，说明通用感谢语言能延长周期，但不能消除季节性。\n\n| ASIN | 数据层 | 证据用途 | 分析层 | 4月BSR中位数 | 5月BSR中位数 | 5月相对4月BSR改善 |\n|---|---|---|---|---|---|---|\n| B0BRQ73PMM | P2 | 教师本型与文案验证 | P2 | 260424.0 | 73866.0 | 71.6% |\n| B0CH38ZXXS | P1 | P1错类剔除 | P1边界/剔除 | 61528.5 | 50676.0 | 17.6% |\n| B0CKRG6N87 | P3 | 感谢语言相邻验证 | P3 | 17372.5 | 17544.0 | -1.0% |\n| B0D1Y1G5PK | P3 | 感谢语言相邻验证 | P3 | 18524.0 | 7210.0 | 61.1% |\n| B0DD7JLZKY | P3 | 感谢语言相邻验证 | P3 | 18461.0 | 7206.0 | 61.0% |\n| B0DJCTHH21 | P3 | 感谢语言跨品类边界 | P3 | 22134.5 | 10795.0 | 51.2% |\n| B0DSZJQ4CL | P3 | 感谢语言相邻验证 | P3 | 61826.0 | 46225.0 | 25.2% |\n| B0DYT9FT71 | P1 | P1组合/人群边界 | P1边界/剔除 | 202836.0 | 91663.0 | 54.8% |\n| B0F1FHHQ1H | P2 | 教师本型与文案验证 | P2 | 14731.0 | 9851.5 | 33.1% |\n| B0F317227W | P2 | 教师本型与文案验证 | P2 | 253153.0 | 148970.0 | 41.1% |\n| B0F9PZ6WYG | P2 | 教师本型与文案验证 | P2 | 137253.0 | 43830.0 | 68.1% |\n| B0FBF75B1T | P3 | 感谢语言相邻验证 | P3 | 151189.0 | 180261.0 | -19.2% |\n| B0FHK3T89F | P3 | 感谢语言相邻验证 | P3 | 14691.0 | 9928.0 | 32.4% |\n| B0FHP1DQN4 | P1 | 主Gate严格同类 | P1严格同类 | 79847.0 | 29516.5 | 63.0% |\n| B0FHP4FW4J | P1 | 主Gate严格同类 | P1严格同类 | 74479.5 | 27489.0 | 63.1% |\n| B0FJBB773F | P1 | P1组合/人群边界 | P1边界/剔除 | 83120.5 | 27063.0 | 67.4% |\n| B0FRS5FQ92 | P1 | P1组合/人群边界 | P1边界/剔除 | 142851.0 | 84025.5 | 41.2% |\n| B0FSC72KWB | P2 | 教师本型与文案验证 | P2 | 4231.5 | 1429.0 | 66.2% |\n| B0G8QMX51V | P1 | 主Gate严格同类 | P1严格同类 | 65548.0 | 29110.0 | 55.6% |\n| B0GLNX2XSK | P2 | 教师本型与文案验证 | P2 | 120001.0 | 49492.0 | 58.8% |"
+      },
+      {
+        "id": "season_table_block",
+        "type": "table",
+        "tableId": "season_table"
+      },
+      {
+        "id": "section_5",
+        "type": "markdown",
+        "body": "## 可以进入设计池的市场语言\n1. **独立方向A：`Funny Things My Students Said`。** B0FSC72KWB是当前最强数据点，适合做课堂趣事记录本/回忆本，不应伪装成通用感谢款。\n2. **感谢方向B：`Thank You Teacher`。** B0F9PZ6WYG的5月快照最高100，需求存在但证据强度明显低于方向A；更适合直接礼赠和季末场景。\n3. **跨场景方向C：`Difference Maker / The Difference You Make`。** P3多个Notebook/Journal ASIN有销量或较强BSR，但必须先做父体去重、排除Drinking Jars，再决定能否用于教师感谢礼盒。\n4. **暂不升优先级：`Because of You`。** B0GQ3ZV13Q上架晚、5月无有效BSR/销量快照，当前证据不足，不能只因语义好听进入首发。"
+      },
+      {
+        "id": "section_6",
+        "type": "markdown",
+        "body": "## 当前主Gate缺口与补数优先级\n1. 优先给8个P1严格同类补2026年4月、5月“明确对应自然月”的销量预测历史；不能只补抓取日期上的快照。\n2. P2的B0DS4JQ9N8和P3的B0GHR4RLLX已经补齐；P3目录额外存在B0GHQZXNJ1，但它不在40个候选池中，当前按额外文件剔除。\n3. 全部候选补父ASIN；B0CKRDCVW6/B0CKRDCKY6，以及B0D1Y1G5PK/B0DD7JLZKY的曲线高度相似，未去重前不得按多个独立成功样本计数。\n4. P1补标题、品牌、上架日、4–5月在售率、尺寸、重量、FBA费与组件，完成异常价格、断货和组合边界剔除后，再计算`Σ(4月+5月销量)/(有效ASIN数×2)`。"
+      },
+      {
+        "id": "section_7",
+        "type": "markdown",
+        "body": "## 数据映射异常\n| ASIN | 数据层 | 类目 |\n|---|---|---|\n| B0GHQZXNJ1 | P3 | Hardcover Executive Notebooks |\n\n候选池40个ASIN均已有对应文件。P3目录额外存在B0GHQZXNJ1，它未匹配候选表，未进入任何容量、季节性或文案结论；如它本来应替换某个候选，再单独修改候选表。"
+      },
+      {
+        "id": "section_8",
+        "type": "markdown",
+        "body": "## Caveats and Assumptions\n- 数据截至2026年7月16日，来源为用户提供的P1/P2/P3共41份卖家精灵Keepa替代导出；其中40份匹配候选池，1份额外文件被剔除。\n- BSR按自然月非空观察点取中位数，缺失自然日不插值；BSR只作相对需求代理。\n- 销量字段按估值快照使用，不将同一数值重复出现的日期求和；快照与自然月的映射仍需卖家精灵销量预测历史确认。\n- P2/P3是文案、题材和相邻市场证据，不进入P1感谢礼盒主容量Gate。"
+      }
+    ],
+    "charts": [
+      {
+        "id": "sales_chart",
+        "type": "bar",
+        "title": "2026年5月非空销量估值快照",
+        "subtitle": "按ASIN显示自然月内最大非空快照；不把重复日期求和",
+        "dataset": "may_sales",
+        "encodings": {
+          "x": {
+            "field": "ASIN"
+          },
+          "y": {
+            "field": "子体销量估值最大值"
+          },
+          "color": {
+            "field": "数据层"
+          }
+        },
+        "options": {
+          "orientation": "vertical",
+          "legend": true
+        },
+        "sourceId": "p123_exports"
+      }
+    ],
+    "tables": [
+      {
+        "id": "season_table",
+        "title": "4–5月BSR可比样本汇总",
+        "subtitle": "每月各至少15个BSR观测日；改善为正代表5月排名更好",
+        "dataset": "season_summary",
+        "columns": [
+          {
+            "field": "分析层",
+            "label": "分析层",
+            "type": "text"
+          },
+          {
+            "field": "可比ASIN数",
+            "label": "可比ASIN数",
+            "type": "number"
+          },
+          {
+            "field": "BSR改善中位数",
+            "label": "BSR改善中位数",
+            "type": "percent"
+          }
+        ],
+        "defaultSort": {
+          "field": "分析层",
+          "direction": "asc"
+        },
+        "sourceId": "p123_exports"
+      }
+    ],
+    "sources": [
+      {
+        "id": "p123_exports",
+        "label": "P1/P2/P3卖家精灵Keepa替代导出（40个候选ASIN，另排除1个额外文件）",
+        "href": "https://www.sellersprite.com/cn/help/chrome-guide",
+        "query": {
+          "description": "读取41份xlsx，匹配40个候选ASIN后按ASIN、自然月聚合非空BSR、销量估值快照和价格；1个未匹配文件剔除。",
+          "engine": "Python pandas",
+          "language": "python",
+          "executed_at": "2026-07-16",
+          "tables_used": [
+            "local_xlsx.amazon_us_teacher_notebook_p1_p2_p3"
+          ],
+          "filters": [
+            "Amazon US",
+            "2026-03至2026-07",
+            "缺失日不插值",
+            "P1/P2/P3分层不混算",
+            "排除候选表未匹配ASIN B0GHQZXNJ1"
+          ],
+          "metric_definitions": [
+            "BSR中位数=ASIN自然月内非空BSR观察点中位数",
+            "BSR改善=1-5月BSR中位数/4月BSR中位数",
+            "销量估值最大值=自然月内非空供应商估值快照最大值，不对重复日期求和"
+          ],
+          "sql": "SELECT asin, evidence_tier, month, MEDIAN(bsr_rank) AS bsr_median, MAX(child_sales_estimate) AS sales_snapshot_max FROM local_xlsx.amazon_us_teacher_notebook_p1_p2_p3 WHERE asin <> 'B0GHQZXNJ1' GROUP BY asin, evidence_tier, month;"
+        }
+      }
+    ]
+  },
+  "snapshot": {
+    "version": 1,
+    "status": "ready",
+    "generatedAt": "2026-07-16T13:00:00-07:00",
+    "datasets": {
+      "may_sales": [
+        {
+          "ASIN": "B0FSC72KWB",
+          "数据层": "P2",
+          "证据用途": "教师本型与文案验证",
+          "子体销量估值最大值": 5000.0,
+          "BSR中位数": 1429.0,
+          "有效售价中位数($)": 15.99
+        },
+        {
+          "ASIN": "B0DJCTHH21",
+          "数据层": "P3",
+          "证据用途": "感谢语言跨品类边界",
+          "子体销量估值最大值": 400.0,
+          "BSR中位数": 10795.0,
+          "有效售价中位数($)": 21.99
+        },
+        {
+          "ASIN": "B0D1Y1G5PK",
+          "数据层": "P3",
+          "证据用途": "感谢语言相邻验证",
+          "子体销量估值最大值": 300.0,
+          "BSR中位数": 7210.0,
+          "有效售价中位数($)": 9.99
+        },
+        {
+          "ASIN": "B0F1FHHQ1H",
+          "数据层": "P2",
+          "证据用途": "教师本型与文案验证",
+          "子体销量估值最大值": 200.0,
+          "BSR中位数": 9851.5,
+          "有效售价中位数($)": 14.99
+        },
+        {
+          "ASIN": "B0G8QMX51V",
+          "数据层": "P1",
+          "证据用途": "主Gate严格同类",
+          "子体销量估值最大值": 100.0,
+          "BSR中位数": 29110.0,
+          "有效售价中位数($)": 10.99
+        },
+        {
+          "ASIN": "B0F9PZ6WYG",
+          "数据层": "P2",
+          "证据用途": "教师本型与文案验证",
+          "子体销量估值最大值": 100.0,
+          "BSR中位数": 43830.0,
+          "有效售价中位数($)": 7.99
+        },
+        {
+          "ASIN": "B0DD7JLZKY",
+          "数据层": "P3",
+          "证据用途": "感谢语言相邻验证",
+          "子体销量估值最大值": 100.0,
+          "BSR中位数": 7206.0,
+          "有效售价中位数($)": 9.99
+        },
+        {
+          "ASIN": "B0FHP4FW4J",
+          "数据层": "P1",
+          "证据用途": "主Gate严格同类",
+          "子体销量估值最大值": 50.0,
+          "BSR中位数": 27489.0,
+          "有效售价中位数($)": 10.99
+        },
+        {
+          "ASIN": "B0G6BBH7ZZ",
+          "数据层": "P1",
+          "证据用途": "P1组合/人群边界",
+          "子体销量估值最大值": 50.0,
+          "BSR中位数": 38710.0,
+          "有效售价中位数($)": 18.99
+        },
+        {
+          "ASIN": "B0DS4JQ9N8",
+          "数据层": "P2",
+          "证据用途": "教师本型与文案验证",
+          "子体销量估值最大值": 50.0,
+          "BSR中位数": 83168.5,
+          "有效售价中位数($)": 7.99
+        },
+        {
+          "ASIN": "B0GLNX2XSK",
+          "数据层": "P2",
+          "证据用途": "教师本型与文案验证",
+          "子体销量估值最大值": 50.0,
+          "BSR中位数": 49492.0,
+          "有效售价中位数($)": 9.99
+        },
+        {
+          "ASIN": "B0FHK3T89F",
+          "数据层": "P3",
+          "证据用途": "感谢语言相邻验证",
+          "子体销量估值最大值": 50.0,
+          "BSR中位数": 9928.0,
+          "有效售价中位数($)": 9.99
+        }
+      ],
+      "season_summary": [
+        {
+          "分析层": "P1严格同类",
+          "可比ASIN数": 3,
+          "BSR改善中位数": 0.6303
+        },
+        {
+          "分析层": "P1边界/剔除",
+          "可比ASIN数": 4,
+          "BSR改善中位数": 0.47995
+        },
+        {
+          "分析层": "P2",
+          "可比ASIN数": 6,
+          "BSR改善中位数": 0.62495
+        },
+        {
+          "分析层": "P3",
+          "可比ASIN数": 7,
+          "BSR改善中位数": 0.3242
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "p123_exports",
+      "label": "P1/P2/P3卖家精灵Keepa替代导出（40个候选ASIN，另排除1个额外文件）",
+      "href": "https://www.sellersprite.com/cn/help/chrome-guide",
+      "query": {
+        "description": "读取41份xlsx，匹配40个候选ASIN后按ASIN、自然月聚合非空BSR、销量估值快照和价格；1个未匹配文件剔除。",
+        "engine": "Python pandas",
+        "language": "python",
+        "executed_at": "2026-07-16",
+        "tables_used": [
+          "local_xlsx.amazon_us_teacher_notebook_p1_p2_p3"
+        ],
+        "filters": [
+          "Amazon US",
+          "2026-03至2026-07",
+          "缺失日不插值",
+          "P1/P2/P3分层不混算",
+          "排除候选表未匹配ASIN B0GHQZXNJ1"
+        ],
+        "metric_definitions": [
+          "BSR中位数=ASIN自然月内非空BSR观察点中位数",
+          "BSR改善=1-5月BSR中位数/4月BSR中位数",
+          "销量估值最大值=自然月内非空供应商估值快照最大值，不对重复日期求和"
+        ],
+        "sql": "SELECT asin, evidence_tier, month, MEDIAN(bsr_rank) AS bsr_median, MAX(child_sales_estimate) AS sales_snapshot_max FROM local_xlsx.amazon_us_teacher_notebook_p1_p2_p3 WHERE asin <> 'B0GHQZXNJ1' GROUP BY asin, evidence_tier, month;"
+      }
+    }
+  ]
+}
