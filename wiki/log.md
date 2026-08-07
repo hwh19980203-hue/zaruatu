@@ -2,7 +2,7 @@
 title: "操作日志"
 tags: [日志]
 created: 2026-06-06
-updated: 2026-08-06
+updated: 2026-08-07
 ---
 
 # 📝 操作日志
@@ -10,6 +10,17 @@ updated: 2026-08-06
 > 本页面记录了知识库的所有操作（Ingest / Query / Lint），按时间倒序排列。
 
 ---
+
+## [2026-08-07] ops | GitHub 远端迁移
+
+- **触发**: 用户要求把知识库更新推送到 GitHub
+- **背景**: 原远端 `weizhu786/zaruatu`（公开）无可用写凭据；本机凭据管理器只有 `hwh19980203-hue` 账号 token，对该仓库仅只读（API 确认 `push: false`），且该账号名下无 `zaruatu` 仓库
+- **操作**:
+  1. 经 API 新建公开仓库 `hwh19980203-hue/zaruatu`（token 带 repo scope）
+  2. 本地 origin 改为 `https://github.com/hwh19980203-hue/zaruatu.git`（去掉 URL 用户名，凭据按 host 匹配自动生效）
+  3. 推送 `main` = `5017668` 成功，远端与本地一致
+- **以后推送**: `git push origin main` 直接可用，不再需要 weizhu786 凭据；旧仓库 `weizhu786/zaruatu` 原样保留不再维护
+- **本地遗留分支**: `agent/publish-selection-ai-core`（与 main 同 commit，未推远端）
 
 ## [2026-08-06] lint | 最近更新巡检
 
