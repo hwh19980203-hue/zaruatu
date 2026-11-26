@@ -1,0 +1,16 @@
+candidate_id,direction,requested_asin,current_asin,site,page_found,product_match,current_price,rating,reviews,purchase_badge,availability,parent_asin,variation_status,validation_result,observed_at,url
+EU-SUMMER-2027-007,可裁剪防蚊纱网,B0BKFKB48K,B0BKFKB48K,DE,TRUE,匹配,"页面主价JPY 3143；变体区6个选项€26.90起",4.4,45972,未显示,未明确,B0GZ7XQYZS,多尺寸/颜色父体,存在且匹配；精确欧元价与原200+提示未确认,2026-08-12,https://www.amazon.de/dp/B0BKFKB48K
+EU-SUMMER-2027-007,可裁剪防蚊纱网,B08NF5QH5V,B08NF5QH5V,FR,TRUE,匹配,€23.99,4.2,18547,50+,En stock,B0CWLKVN99,多尺寸/颜色父体,存在且当前可售,2026-08-12,https://www.amazon.fr/dp/B08NF5QH5V
+EU-SUMMER-2027-007,可裁剪防蚊纱网,B078C5L6TN,B078C5L6TN,FR,TRUE,匹配,€10.99,4.3,12430,500+,En stock,B0G2RQBQZD,多尺寸/颜色父体,存在且当前可售；低于目标价格带,2026-08-12,https://www.amazon.fr/dp/B078C5L6TN
+EU-SUMMER-2027-007,可裁剪防蚊纱网,B0F8QP5GQ6,B0F8QP5GQ6,FR,TRUE,匹配,€9.99,4.2,177,未显示,En stock,B0FGJYM9M5,多尺寸父体,存在且当前可售；低于目标价格带,2026-08-12,https://www.amazon.fr/dp/B0F8QP5GQ6
+EU-SUMMER-2027-013,成人/旅行床用蚊帐,B0CJM378QW,B0CJM378QW,FR,TRUE,匹配,€24.99,4.4,13869,未显示,En stock,B0D3X64RC7,颜色父体,存在且当前可售；Amazon归类在婴儿用品需避开婴儿表达,2026-08-12,https://www.amazon.fr/dp/B0CJM378QW
+EU-SUMMER-2027-013,成人/旅行床用蚊帐,B07DP3F4B2,B07DP3F4B2,FR,TRUE,匹配,€29.99,4.2,1055,未显示,En stock,B07DP3F4B2,未见变体控件/疑似独立ASIN,存在且当前可售；Amazon归类在婴儿用品,2026-08-12,https://www.amazon.fr/dp/B07DP3F4B2
+EU-SUMMER-2027-013,成人/旅行床用蚊帐,B0GWZHCBK2,B0GWZHCBK2,FR,TRUE,匹配,€15.99,3.8,30,100+,未明确,B0GWZHCBK2,未见变体控件/疑似独立ASIN,存在；价格在目标带下沿但评分偏低且含婴儿关键词,2026-08-12,https://www.amazon.fr/dp/B0GWZHCBK2
+EU-SUMMER-2027-012,普通网眼沙滩包,B0C1B5G2NH,B0C1B5G2NH,DE,TRUE,匹配,页面主价JPY 3677,4.5,488,未显示,Nur noch 13 auf Lager,B0C1B64QMZ,颜色父体,存在且低库存；精确欧元价未验证,2026-08-12,https://www.amazon.de/dp/B0C1B5G2NH
+EU-SUMMER-2027-012,普通网眼沙滩包,B0BVVRZ65F,B0BVVRZ65F,DE,TRUE,匹配,页面显示JPY 2499但不可售,4.3,49,未显示,Derzeit nicht verfügbar,B0C8945LF7,页面未见变体控件但源码有父体,存在但当前不可售；不得作为现售价格锚点,2026-08-12,https://www.amazon.de/dp/B0BVVRZ65F
+EU-SUMMER-2027-009,XXL微纤维沙滩巾,B0D2LF64SJ,B0D2LF64SJ,FR,TRUE,匹配,€24.99,4.7,425,100+,En stock,B0D4KPX4ZY,颜色父体,存在且当前可售；评论为父体共享信号,2026-08-12,https://www.amazon.fr/dp/B0D2LF64SJ
+EU-SUMMER-2027-009,XXL微纤维沙滩巾,B0GS61ZG8B,B0GS61ZG8B,FR,TRUE,匹配,€24.99,4.2,21,未显示,En stock,B0H33N9LLG,颜色父体,存在且当前可售；低评论样本,2026-08-12,https://www.amazon.fr/dp/B0GS61ZG8B
+EU-SUMMER-2027-009,XXL微纤维沙滩巾,B0GTVD1392,B0GTVD1392,FR,TRUE,匹配,€17.99,未显示,未显示,未显示,未明确,B0GTVD1392,未见变体控件/疑似独立ASIN,存在但无评分评论与明确库存信号,2026-08-12,https://www.amazon.fr/dp/B0GTVD1392
+EU-SUMMER-2027-008,防沙沙滩垫,B09PBDNWS5,B09PBDNWS5,FR,TRUE,匹配,€26.99,4.5,11027,100+,En stock,B08TH9L8XW,尺寸/颜色父体,存在且当前可售；头部评论壁垒高,2026-08-12,https://www.amazon.fr/dp/B09PBDNWS5
+EU-SUMMER-2027-008,防沙沙滩垫,B0F21V95Y9,B0F21V95Y9,FR,TRUE,匹配,€16.99,4.1,205,100+,仅余6件,B0FD9VLVY9,尺寸/颜色父体,存在且当前可售；父体页面入口已复核,2026-08-12,https://www.amazon.fr/dp/B0F21V95Y9
+EU-SUMMER-2027-008,防沙沙滩垫,B0DXDYKHQB,B0DXDYKHQB,FR,TRUE,匹配,€14.99,3.6,72,100+,仅余3件,B0F3XK3JNB,颜色父体,存在且低库存；低于目标价且评分偏低,2026-08-12,https://www.amazon.fr/dp/B0DXDYKHQB

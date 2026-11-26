@@ -1,0 +1,7 @@
+rank,candidate_id,product_opportunity,demand_score_25,company_fit_score_20,price_profit_score_20,differentiation_score_15,ip_compliance_score_20,total_score_100,current_decision,target_price_eur,gate,risk_line,hard_boundary,next_action
+1,EU-SUMMER-2027-007,可裁剪双窗防蚊纱网租房套装,22,19,15,14,17,87,优先补数据,19.99-26.99,G1,R0,"不做磁吸闭合/铝框；不采购","DE/FR父ASIN历史+3家报价+胶带工程测试"
+2,EU-SUMMER-2027-013,成人旅行床用单点悬挂蚊帐,21,19,16,12,16,84,优先补数据,22.99-29.99,G1,R0,"不做婴儿睡眠/医疗驱蚊表达；避开弹杆框架","DE/FR父ASIN历史+尺寸退货Review+网孔缝线测试"
+3,EU-SUMMER-2027-012,普通全网布多袋沙滩托特包,19,17,16,13,12,77,观察先外观检索,19.99-26.99,G0-G1,R0,"不做独特网底/开启排沙底/翻转扩容","EUIPO外观+承重缝线测试+目标价成交验证"
+4,EU-SUMMER-2027-009,普通快干超大沙滩巾薄毯,18,18,13,9,17,75,观察,19.99-24.99,G0-G1,R0,"不用版权图案；不做未经验证降温/抗菌/UPF宣称","DE/FR父ASIN历史+原创图查重+洗涤质量测试"
+5,EU-SUMMER-2027-008,无沙袋角袋结构超轻沙滩野餐垫,20,17,13,11,12,73,观察先结构FTO,19.99-26.99,G1,R0,"禁沙袋角袋/沙铲锚固/侧边灌沙套","普通织带环结构FTO+包装重量+目标价成交验证"
+

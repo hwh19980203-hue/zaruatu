@@ -1,0 +1,10 @@
+priority,direction,parent_asin,seed_child_asin,landing_child_asin,site,page_found,current_price,rating,reviews,availability,variation_signal,history_coverage_pct,decision_status,observed_at,url
+P1,成人/旅行床用蚊帐,B0D3X64RC7,B0CJM378QW,B0CJM378QW,FR,TRUE,€24.99,4.4,13869,En stock,颜色父体,0,等待历史导出,2026-08-12,https://www.amazon.fr/dp/B0D3X64RC7
+P1,成人/旅行床用蚊帐,B07DP3F4B2,B07DP3F4B2,B07DP3F4B2,FR,TRUE,€29.99,4.2,1055,En stock,疑似独立根ASIN,0,等待历史导出,2026-08-12,https://www.amazon.fr/dp/B07DP3F4B2
+P1,成人/旅行床用蚊帐,B0GWZHCBK2,B0GWZHCBK2,B0GWZHCBK2,FR,TRUE,€15.99,3.8,30,未明确,疑似独立根ASIN,0,等待历史导出,2026-08-12,https://www.amazon.fr/dp/B0GWZHCBK2
+P2,XXL微纤维沙滩巾,B0D4KPX4ZY,B0D2LF64SJ,B0D2LDTPBG,FR,TRUE,€24.99,4.7,425,En stock,颜色父体,0,等待历史导出,2026-08-12,https://www.amazon.fr/dp/B0D4KPX4ZY
+P2,XXL微纤维沙滩巾,B0H33N9LLG,B0GS61ZG8B,B0GS5TVPQV,FR,TRUE,€24.99,4.2,21,En stock,颜色父体,0,等待历史导出,2026-08-12,https://www.amazon.fr/dp/B0H33N9LLG
+P2,XXL微纤维沙滩巾,B0GTVD1392,B0GTVD1392,B0GTVD1392,FR,TRUE,€17.99,未显示,未显示,未明确,疑似独立根ASIN,0,等待历史导出,2026-08-12,https://www.amazon.fr/dp/B0GTVD1392
+P3,防沙沙滩垫,B08TH9L8XW,B09PBDNWS5,B09PBDNWS5,FR,TRUE,€26.99,4.5,11027,En stock,尺寸/颜色父体,0,等待历史导出且IP阻塞,2026-08-12,https://www.amazon.fr/dp/B08TH9L8XW
+P3,防沙沙滩垫,B0FD9VLVY9,B0F21V95Y9,B0F21V95Y9,FR,TRUE,€16.99,4.1,205,仅余6件,尺寸/颜色父体,0,等待历史导出且IP阻塞,2026-08-12,https://www.amazon.fr/dp/B0FD9VLVY9
+P3,防沙沙滩垫,B0F3XK3JNB,B0DXDYKHQB,B0DXDYKHQB,FR,TRUE,€14.99,3.6,72,仅余3件,颜色父体,0,等待历史导出且IP阻塞,2026-08-12,https://www.amazon.fr/dp/B0F3XK3JNB

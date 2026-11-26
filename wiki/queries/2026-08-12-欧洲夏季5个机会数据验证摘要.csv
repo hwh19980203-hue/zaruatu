@@ -1,0 +1,7 @@
+rank_after_validation,candidate_id,direction,site_sample,n_child_asins,price_n,median_price_eur,target_price_share_pct,purchase_badge_share_pct,median_rating,median_reviews,low_review_le100_count,approx_unique_title_review_clusters,cross_site_check,parent_mapping_coverage_pct,monthly_history_coverage_pct,supplier_quote_coverage_pct,validation_decision
+1,EU-SUMMER-2027-013,成人旅行床用单点悬挂蚊帐,FR,20,20,21.27,65.0,60.0,4.2,319,8,18,"未补DE同口径价格样本",0,0,0,"当前方向Gate通过；采购Gate阻塞"
+2,EU-SUMMER-2027-009,普通快干超大沙滩巾薄毯,FR,20,19,24.99,78.9,30.0,4.4,173,8,14,"未补DE同口径样本",0,0,0,"当前方向Gate通过；利润与父体历史阻塞"
+3,EU-SUMMER-2027-008,无沙袋角袋结构超轻沙滩野餐垫,FR,20,20,16.99,75.0,45.0,4.0,205,8,18,"未补DE同口径样本",0,0,0,"需求Gate通过；R0结构FTO阻塞"
+4,EU-SUMMER-2027-012,普通全网布多袋沙滩托特包,FR,20,20,27.22,45.0,10.0,4.6,434,5,15,"DE另取20条：购买提示覆盖70%；价格因收货地显示JPY不可比",0,0,0,"跨站信号冲突；观察并补同口径DE价格/父体历史"
+5,EU-SUMMER-2027-007,可裁剪双窗防蚊纱网租房套装,FR,20,20,13.49,30.0,30.0,4.25,900.5,5,17,"未补DE同口径样本",0,0,0,"需求存在但公司目标价适配弱；降级观察"
+

@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "id": "tblOLIjWAjyIWb7D",
+    "name": "高级A+制作申请表",
+    "revision": 30,
+    "remote_record_count": 1,
+    "snapshot_record_count": 1,
+    "all_field_count": 17,
+    "snapshot_field_count": 16,
+    "excluded_field_types": [
+      "attachment",
+      "button",
+      "link"
+    ],
+    "fields": [
+      {
+        "id": "fldxpcuXw9",
+        "name": "反馈意见",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldWj83dsK",
+        "name": "制作需求",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldVd5TPdG",
+        "name": "高级A+文档",
+        "type": "attachment",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "flddNwCbVd",
+        "name": "产品名称（中文）",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldPNV2G8A",
+        "name": "时间",
+        "type": "datetime",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldORmXEpe",
+        "name": "制作原因",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldsVtjmsG",
+        "name": "是否制作完成",
+        "type": "checkbox",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldfjiFpQB",
+        "name": "品牌",
+        "type": "select",
+        "multiple": true,
+        "description": null
+      },
+      {
+        "id": "fldG8XG9fo",
+        "name": "ASIN",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldt6bgRmt",
+        "name": "编号",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldixiO9Kk",
+        "name": "需求提出人员",
+        "type": "user",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fldlcCKOmq",
+        "name": "SKU",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldJVRMAcB",
+        "name": "发起高级A+制作",
+        "type": "select",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fld3utrvNW",
+        "name": "A+制作",
+        "type": "select",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fldO048Vlv",
+        "name": "制作人员",
+        "type": "select",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fld1tXKrTM",
+        "name": "总表编号",
+        "type": "user",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fldpmQ0BRx",
+        "name": "是否上传",
+        "type": "checkbox",
+        "multiple": null,
+        "description": null
+      }
+    ]
+  },
+  "records": [
+    {
+      "_record_id": "recu80R6lMd8Tc",
+      "反馈意见": null,
+      "制作需求": null,
+      "产品名称（中文）": null,
+      "时间": null,
+      "制作原因": null,
+      "是否制作完成": null,
+      "品牌": null,
+      "ASIN": null,
+      "编号": null,
+      "需求提出人员": null,
+      "SKU": null,
+      "发起高级A+制作": [
+        "高级A+制作审核"
+      ],
+      "A+制作": [
+        "高级A+待制作"
+      ],
+      "制作人员": null,
+      "总表编号": null,
+      "是否上传": null
+    }
+  ]
+}

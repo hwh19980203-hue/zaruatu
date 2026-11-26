@@ -1,0 +1,126 @@
+{
+  "rows_product_raw": 2219,
+  "mixed_scope_excluded": [
+    {
+      "店铺": "USDreamT-US,USDreamT-CA",
+      "ASIN": "B09YLTSFYP",
+      "SKU": "US-ZW-FBA-015E",
+      "销售额": 920.27,
+      "毛利润": 136.44,
+      "广告花费": 73.71,
+      "销量": 189.0
+    },
+    {
+      "店铺": "HEISANTEC-US,HEISANTEC-CA",
+      "ASIN": "B0D8KWCJSZ",
+      "SKU": "03US-FBA-ZW-002-12W-I",
+      "销售额": 218.85,
+      "毛利润": 81.74,
+      "广告花费": 5.58,
+      "销量": 15.0
+    }
+  ],
+  "product_usable": 2217,
+  "daily_rows": 1980,
+  "dates": 92,
+  "min": "2026-07-29",
+  "max": "2026-10-28",
+  "currency": {
+    "USD": 2217
+  },
+  "duplicates": {
+    "recent": 0,
+    "units": 0,
+    "amount": 0,
+    "orders": 0
+  },
+  "missing": {
+    "units": 0,
+    "amount": 0,
+    "orders": 0
+  },
+  "subtotal_checks": [
+    {
+      "sheet": "units",
+      "max_abs_difference": 0.0
+    },
+    {
+      "sheet": "amount",
+      "max_abs_difference": 2.1827872842550278e-11
+    },
+    {
+      "sheet": "orders",
+      "max_abs_difference": 0.0
+    }
+  ],
+  "reconciliation": [
+    {
+      "metric": "units",
+      "matched": 1978,
+      "daily_only": 2,
+      "recent_only": 239,
+      "exact_within_0.02": 1976,
+      "daily_sum_matched": 55950.0,
+      "recent_sum_matched": 55948.0,
+      "difference": 2.0,
+      "max_abs_difference": 1.0
+    },
+    {
+      "metric": "amount",
+      "matched": 1978,
+      "daily_only": 2,
+      "recent_only": 239,
+      "exact_within_0.02": 1976,
+      "daily_sum_matched": 660987.6524430001,
+      "recent_sum_matched": 660952.63,
+      "difference": 35.02244300005697,
+      "max_abs_difference": 25.990000000000464
+    },
+    {
+      "metric": "orders",
+      "matched": 1978,
+      "daily_only": 2,
+      "recent_only": 239,
+      "exact_within_0.02": 1976,
+      "daily_sum_matched": 49562.0,
+      "recent_sum_matched": 49560.0,
+      "difference": 2.0,
+      "max_abs_difference": 1.0
+    }
+  ],
+  "original_product": {
+    "rows": 2219,
+    "currency_values": [
+      "USD"
+    ],
+    "sales": 662091.75,
+    "profit": 86913.54
+  },
+  "original_daily": [
+    {
+      "sheet": "销量",
+      "rows": 1980,
+      "date_columns": 92,
+      "total": 89428.0,
+      "max_subtotal_error": 0.0,
+      "csv_total_matches": true
+    },
+    {
+      "sheet": "销售额",
+      "rows": 1980,
+      "date_columns": 92,
+      "total": 1006629.242900995,
+      "max_subtotal_error": 9.094947017729282e-13,
+      "csv_total_matches": true
+    },
+    {
+      "sheet": "订单量",
+      "rows": 1980,
+      "date_columns": 92,
+      "total": 79587.0,
+      "max_subtotal_error": 0.0,
+      "csv_total_matches": true
+    }
+  ],
+  "monthly_profit_detail_max_difference": 3382.0200000000623
+}

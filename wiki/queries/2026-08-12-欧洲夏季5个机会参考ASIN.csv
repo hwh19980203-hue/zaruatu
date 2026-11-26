@@ -1,0 +1,16 @@
+candidate_id,asin,site,brand_or_role,observed_signal,observed_at,parent_status,decision_use,key_caveat,url
+EU-SUMMER-2027-007,B0BKFKB48K,DE,tesa,"4.4；45972评论；变体区6个选项€26.90起",2026-08-12,B0GZ7XQYZS,品质与品牌溢价上限,"精确欧元价与原200+购买提示未复现；品牌销量不可外推",https://www.amazon.de/dp/B0BKFKB48K
+EU-SUMMER-2027-007,B08NF5QH5V,FR,Apalus,"€23.99；4.2；18.5k展示评论；50+近月购买",2026-08-12,未映射,目标价锚点,"共享评论与模糊购买档位需父体去重",https://www.amazon.fr/dp/B08NF5QH5V
+EU-SUMMER-2027-007,B078C5L6TN,FR,MYCARBON,"€10.99；4.3；12.4k展示评论；500+近月购买",2026-08-12,未映射,低价压力锚点,"低于公司目标价带",https://www.amazon.fr/dp/B078C5L6TN
+EU-SUMMER-2027-007,B0F8QP5GQ6,FR,AXFEE,"€9.99；4.2；177评论",2026-08-12,未映射,低评论改良样本,"未见购买档位且为单包装",https://www.amazon.fr/dp/B0F8QP5GQ6
+EU-SUMMER-2027-013,B0CJM378QW,FR,Twinkle Star,"€24.99；4.4；13869评论",2026-08-12,未映射,目标价成熟锚点,"相关商品卡片信号；需父体历史",https://www.amazon.fr/dp/B0CJM378QW
+EU-SUMMER-2027-013,B07DP3F4B2,FR,MEKKAPRO,"€29.99；4.2；1055评论",2026-08-12,未映射,价格带上沿,"双开口/尺寸结构须单独查外观与退货",https://www.amazon.fr/dp/B07DP3F4B2
+EU-SUMMER-2027-013,B0GWZHCBK2,FR,低评样本,"€15.99；3.8；30评论；100+近月购买",2026-08-12,B0GWZHCBK2,新品/低评论对照,"位于目标价下沿；评分偏低且含婴儿关键词",https://www.amazon.fr/dp/B0GWZHCBK2
+EU-SUMMER-2027-012,B0C1B5G2NH,DE,RAINSMORE,"当前页4.5；488评论；仅余13件；主价显示JPY",2026-08-12,B0C1B64QMZ,成熟产品与结构锚点,"精确欧元价未验证；不作为当前价格锚点",https://www.amazon.de/dp/B0C1B5G2NH
+EU-SUMMER-2027-012,B0BVVRZ65F,DE,Tibroni,"4.3；49评论；当前不可售",2026-08-12,B0C8945LF7,历史产品形态参考,"当前不可售；不得作为现售价格锚点",https://www.amazon.de/dp/B0BVVRZ65F
+EU-SUMMER-2027-009,B0D2LF64SJ,FR,KUOGAS,"€24.99；425评论；200x145cm",2026-08-12,未映射,目标价成熟锚点,"评论可能按变体共享",https://www.amazon.fr/dp/B0D2LF64SJ
+EU-SUMMER-2027-009,B0GS61ZG8B,FR,Hexify,"€24.99；21评论；200x145cm",2026-08-12,未映射,低评论目标价样本,"新品持续性未知",https://www.amazon.fr/dp/B0GS61ZG8B
+EU-SUMMER-2027-009,B0GTVD1392,FR,低价大尺寸样本,"€17.99；210x200cm",2026-08-12,未映射,尺寸与价格对照,"未显示评论量；需历史复核",https://www.amazon.fr/dp/B0GTVD1392
+EU-SUMMER-2027-008,B09PBDNWS5,FR,OCOOPA,"€26.99；11k评论；210x200cm",2026-08-12,未映射,目标价成熟锚点,"头部评价墙高；需识别是否含专利结构",https://www.amazon.fr/dp/B09PBDNWS5
+EU-SUMMER-2027-008,B0F21V95Y9,FR,Ainiv,"€16.99；4.1；205评论；100+近月购买；仅余6件",2026-08-12,B0FD9VLVY9,目标价下沿对照,"父体共享评论；结构须复核",https://www.amazon.fr/dp/B0F21V95Y9
+EU-SUMMER-2027-008,B0DXDYKHQB,FR,低评样本,"€14.99；72评论；210x200cm",2026-08-12,未映射,低价/低评论对照,"低于目标价；不能证明目标价成交",https://www.amazon.fr/dp/B0DXDYKHQB

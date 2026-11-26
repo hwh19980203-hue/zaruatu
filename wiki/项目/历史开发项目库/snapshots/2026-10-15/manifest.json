@@ -1,0 +1,1613 @@
+{
+  "source_title": "新品进度总表（更新时间2026.07.28）",
+  "source_url": "https://uikz7wcmjbd.feishu.cn/wiki/CXxdwRjp4iAeBmks0T4crBwgn0d",
+  "captured_at_utc": "2026-10-15T10:06:17.187034+00:00",
+  "mode": "read-only local snapshot",
+  "tables": [
+    {
+      "id": "tblInFIlWeYyZjde",
+      "name": "新品开发总表",
+      "revision": 59163,
+      "remote_record_count": 1133,
+      "snapshot_record_count": 1133,
+      "all_field_count": 80,
+      "snapshot_field_count": 72,
+      "excluded_field_types": [
+        "attachment",
+        "button",
+        "link"
+      ],
+      "fields": [
+        {
+          "id": "fld12JFpUU",
+          "name": "首批数量",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldhgpUOI7",
+          "name": "预计首批到亚马逊日期",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldNm0CHLB",
+          "name": "是否入仓亚马逊",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldiNpgXYv",
+          "name": "是否作A+ (1)",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldSlLERYX",
+          "name": "上架链接",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldtYBvZw9",
+          "name": "设计人员 (1)",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldtxdAfeG",
+          "name": "是否作A+",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldVOTuqui",
+          "name": "设计产品",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldVKtgr9p",
+          "name": "父记录 2 (1)",
+          "type": "link",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldlzmabez",
+          "name": "包装",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fld2cztCjD",
+          "name": "是否作图",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldW9eHnGy",
+          "name": "产品加急上架",
+          "type": "button",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldb4oOLor",
+          "name": "产品中文名",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld7rQsSkW",
+          "name": "预计到亚马逊仓时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld1HnmglY",
+          "name": "尺寸（cm inch）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldxbYjyAY",
+          "name": "抛重",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "flddFxJ39Y",
+          "name": "开发人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldzjOvNuO",
+          "name": "国内发货时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldDzlXrg7",
+          "name": "首批大货采购时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldJmJlAh7",
+          "name": "打包方式",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldE4UVUNA",
+          "name": "产品做法",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldzGC8xkn",
+          "name": "包装重量",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldVwlKwMO",
+          "name": "供应商价格",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldRCQscJB",
+          "name": "上架SKU（父体）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldPZk5LtH",
+          "name": "是否做标签",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldgGRfYcv",
+          "name": "开发员",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldVNyoYhm",
+          "name": "包装尺寸（inch cm）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldewhqfc8",
+          "name": "利润率",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldPfv15mX",
+          "name": "上架日期",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldySihcRv",
+          "name": "外包装尺寸",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld8ZTaxO7",
+          "name": "到仓单件产品尺寸",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldKfJp8h0",
+          "name": "定价（销售目的国货币）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldTnt7Nbp",
+          "name": "供应商链接1",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld4mxtqyy",
+          "name": "运营人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldjo2oBCX",
+          "name": "首批物流（空 海运）",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldI6o84qi",
+          "name": "作图人员",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldmr6J1Fl",
+          "name": "安审人员 (1)",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldaRNNm2t",
+          "name": "采购下单备注（有改价或者定制产品时的备注）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldxEOJYLL",
+          "name": "父记录 2 (1) (1)",
+          "type": "link",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld0nAYfvH",
+          "name": "时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldXzByT7e",
+          "name": "链接负责人",
+          "type": "select",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldjtb0K0m",
+          "name": "重量（g/pound）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldX3ZFe4t",
+          "name": "开发人员 (1)",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "flddXl2onm",
+          "name": "是否采购",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldse0qJQs",
+          "name": "外包装做法",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldskgiD4x",
+          "name": "供应商链接2",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldXkDXs9L",
+          "name": "设计人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldgNdqKpN",
+          "name": "上架ASIN（父体）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldQ3mZ75K",
+          "name": "文档后方人员信息不可编辑",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldd72orlO",
+          "name": "父记录 2 (2)",
+          "type": "link",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldydk8HF8",
+          "name": "编号",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldnbzuKfW",
+          "name": "运营人员 (1)",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldgsAMX8f",
+          "name": "参考图片",
+          "type": "attachment",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldKUmvwQ9",
+          "name": "参考链接2",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldCAr0gWQ",
+          "name": "安审",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldfGbkjch",
+          "name": "品牌",
+          "type": "select",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldKNOeqHE",
+          "name": "产品开发",
+          "type": "select",
+          "multiple": false,
+          "description": "直接点流程图表进入编辑页面，标✳号的为必填项，填完之后点击完成节点进入下一节点，除上架安审节点不需要点完成以外，其他节点都需要开发点击完成，包括最后一个节点。（品牌信息开发不需要填写）"
+        },
+        {
+          "id": "fld7EKS6Td",
+          "name": "产品运营",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldxLLOMDD",
+          "name": "父记录 (1)",
+          "type": "link",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldABxSFbR",
+          "name": "流量来源与产品卖点",
+          "type": "text",
+          "multiple": null,
+          "description": "举例：如防水，耐摔，重复使用等等"
+        },
+        {
+          "id": "fldwNSYqvz",
+          "name": "是否上架",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldvf0TDpy",
+          "name": "节日产品热销期（多选）",
+          "type": "select",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldGhLrNJ7",
+          "name": "采购物流人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldxBBytzF",
+          "name": "父记录",
+          "type": "link",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldgCzQNnt",
+          "name": "首批商品亚马逊入库情况",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldZ84BvwL",
+          "name": "图片制作",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fld4sSMErI",
+          "name": "父记录 2",
+          "type": "link",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldPSbE0JG",
+          "name": "节日产品",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldUbWWTs9",
+          "name": "采购物流人员 (1)",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldKhtA1fJ",
+          "name": "参考链接1",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldqkxm7Xq",
+          "name": "到仓单件产品重量",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldnba9EEN",
+          "name": "产品材质",
+          "type": "text",
+          "multiple": null,
+          "description": "举例：木制，亚克力，pvc，铁质品，塑料，陶瓷，不锈钢，合金等等"
+        },
+        {
+          "id": "fldwVsFwMG",
+          "name": "到国内仓时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "flddMnMXp8",
+          "name": "产品核心关键词",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldu8DPWyt",
+          "name": "安审人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldLdsU2qg",
+          "name": "文档后方人员信息不可编辑 (1)",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldOZb6XtM",
+          "name": "下单产品款式",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldns4DUl9",
+          "name": "首批物流",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fld2m3Xxex",
+          "name": "关键词链接",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld9KryE4F",
+          "name": "站点",
+          "type": "select",
+          "multiple": true,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "tblvMkD3GykYyCjo",
+      "name": "美客多新品开发总表",
+      "revision": 156,
+      "remote_record_count": 6,
+      "snapshot_record_count": 6,
+      "all_field_count": 65,
+      "snapshot_field_count": 61,
+      "excluded_field_types": [
+        "attachment",
+        "button",
+        "link"
+      ],
+      "fields": [
+        {
+          "id": "fldwVsFwMG",
+          "name": "到国内仓时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldtxdAfeG",
+          "name": "是否作A+",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldzjOvNuO",
+          "name": "国内发货时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "flddMnMXp8",
+          "name": "产品核心关键词",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "flddXl2onm",
+          "name": "是否采购",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldKfJp8h0",
+          "name": "定价USD",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldqkxm7Xq",
+          "name": "到仓单件产品重量",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldxbYjyAY",
+          "name": "抛重",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldVwlKwMO",
+          "name": "供应商价格",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldXkDXs9L",
+          "name": "设计人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldlzmabez",
+          "name": "包装",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldQ3mZ75K",
+          "name": "文档后方人员信息不可编辑",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld7EKS6Td",
+          "name": "产品运营",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldRCQscJB",
+          "name": "上架SKU（父体）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldVNyoYhm",
+          "name": "包装尺寸（inch cm）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldu8DPWyt",
+          "name": "安审人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fld4sSMErI",
+          "name": "父记录 2",
+          "type": "link",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldXzByT7e",
+          "name": "链接负责人",
+          "type": "select",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldJmJlAh7",
+          "name": "打包方式",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fld12JFpUU",
+          "name": "首批数量",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldABxSFbR",
+          "name": "产品特性",
+          "type": "text",
+          "multiple": null,
+          "description": "举例：如防水，耐摔，重复使用等等"
+        },
+        {
+          "id": "fldnba9EEN",
+          "name": "产品材质",
+          "type": "text",
+          "multiple": null,
+          "description": "举例：木制，亚克力，pvc，铁质品，塑料，陶瓷，不锈钢，合金等等"
+        },
+        {
+          "id": "fld9KryE4F",
+          "name": "站点",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldSlLERYX",
+          "name": "上架链接",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld2m3Xxex",
+          "name": "关键词链接",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldGhLrNJ7",
+          "name": "采购物流人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldgCzQNnt",
+          "name": "首批商品亚马逊入库情况",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldjo2oBCX",
+          "name": "首批物流（空 海运）",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldySihcRv",
+          "name": "包装带尺寸",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldPZk5LtH",
+          "name": "是否做标签",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld2cztCjD",
+          "name": "是否作图",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldwNSYqvz",
+          "name": "是否上架",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldCAr0gWQ",
+          "name": "安审",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldb4oOLor",
+          "name": "产品中文名",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldOZb6XtM",
+          "name": "下单产品款式",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldPSbE0JG",
+          "name": "节日产品",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldxBBytzF",
+          "name": "父记录",
+          "type": "link",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldE4UVUNA",
+          "name": "产品做法",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldZ84BvwL",
+          "name": "图片制作",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldPfv15mX",
+          "name": "上架日期",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldewhqfc8",
+          "name": "利润率",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldjtb0K0m",
+          "name": "重量（g/pound）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "flddFxJ39Y",
+          "name": "开发人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldydk8HF8",
+          "name": "编号",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldKNOeqHE",
+          "name": "产品开发",
+          "type": "select",
+          "multiple": false,
+          "description": "直接点流程图表进入编辑页面，标✳号的为必填项，填完之后点击完成节点进入下一节点，除上架安审节点不需要点完成以外，其他节点都需要开发点击完成，包括最后一个节点。（品牌信息开发不需要填写）"
+        },
+        {
+          "id": "fldse0qJQs",
+          "name": "包装做法",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldgGRfYcv",
+          "name": "开发员",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldns4DUl9",
+          "name": "首批物流",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldVKtgr9p",
+          "name": "父记录 2 (1)",
+          "type": "link",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld0nAYfvH",
+          "name": "时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldzGC8xkn",
+          "name": "包装重量",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldTnt7Nbp",
+          "name": "供应商链接1",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld7rQsSkW",
+          "name": "预计到亚马逊仓时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldKhtA1fJ",
+          "name": "参考链接1",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld8ZTaxO7",
+          "name": "到仓单件产品尺寸",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldskgiD4x",
+          "name": "供应商链接2",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldfGbkjch",
+          "name": "品牌",
+          "type": "select",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldgNdqKpN",
+          "name": "上架ASIN（父体）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld1HnmglY",
+          "name": "尺寸（cm inch）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldI6o84qi",
+          "name": "作图人员",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldKUmvwQ9",
+          "name": "参考链接2",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldhgpUOI7",
+          "name": "预计首批到亚马逊日期",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldgsAMX8f",
+          "name": "参考图片",
+          "type": "attachment",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld4mxtqyy",
+          "name": "运营人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldNm0CHLB",
+          "name": "是否入仓亚马逊",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "tblyl6l8Rp3PD9Qd",
+      "name": "产品优化表格",
+      "revision": 215,
+      "remote_record_count": 10,
+      "snapshot_record_count": 10,
+      "all_field_count": 17,
+      "snapshot_field_count": 16,
+      "excluded_field_types": [
+        "attachment",
+        "button",
+        "link"
+      ],
+      "fields": [
+        {
+          "id": "fldMARsTxW",
+          "name": "产品名称（中文）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld6Z7mQC7",
+          "name": "优化结果跟进",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldRztg7vg",
+          "name": "SKU",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldgZSRz1r",
+          "name": "运营意见",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldd6jUUfb",
+          "name": "产品优化",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldmKiRmf5",
+          "name": "美工人员",
+          "type": "user",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldH3nASWY",
+          "name": "时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldhs6LVMQ",
+          "name": "产品待优化",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldliz5GWP",
+          "name": "开发员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldoOlYIvD",
+          "name": "优化种类",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldAER2GKl",
+          "name": "产品诉求",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldhshlrTu",
+          "name": "ASIN",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldnzp93rd",
+          "name": "总表编号",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldz0cHelp",
+          "name": "图片",
+          "type": "attachment",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldii5YNcf",
+          "name": "后续操作",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld1IfVBJR",
+          "name": "编号",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldPt8GVtn",
+          "name": "运营人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "tblAaYWgQmTnvKfA",
+      "name": "POST提交表",
+      "revision": 413,
+      "remote_record_count": 21,
+      "snapshot_record_count": 21,
+      "all_field_count": 17,
+      "snapshot_field_count": 15,
+      "excluded_field_types": [
+        "attachment",
+        "button",
+        "link"
+      ],
+      "fields": [
+        {
+          "id": "fldG5W3fnI",
+          "name": "编号",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld9RMAcQn",
+          "name": "需求提出人员",
+          "type": "user",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldQqrDIhl",
+          "name": "运营意见",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldo0aG4gE",
+          "name": "总表编号",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldv5IJAHI",
+          "name": "产品需求",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldok4OECm",
+          "name": "产品名称（中文）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld9LdeTrq",
+          "name": "ASIN",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld6wQrj8W",
+          "name": "SKU",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldAN8P9ew",
+          "name": "上传人员",
+          "type": "user",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldQl9ivAk",
+          "name": "时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldXATDyf7",
+          "name": "父记录",
+          "type": "link",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldai1a340",
+          "name": "POST文案",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldI3Bqm2i",
+          "name": "产品信息",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldKy14RE2",
+          "name": "POST制作",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fld5Gyvrc7",
+          "name": "POST图片",
+          "type": "attachment",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldBGRo3h3",
+          "name": "制作人员",
+          "type": "user",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldsFZJEPn",
+          "name": "品牌",
+          "type": "select",
+          "multiple": true,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "tbluXnd8oDbssrQn",
+      "name": "视频制作申请表",
+      "revision": 34,
+      "remote_record_count": 3,
+      "snapshot_record_count": 3,
+      "all_field_count": 16,
+      "snapshot_field_count": 16,
+      "excluded_field_types": [
+        "attachment",
+        "button",
+        "link"
+      ],
+      "fields": [
+        {
+          "id": "fldO048Vlv",
+          "name": "制作人员",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldPNV2G8A",
+          "name": "时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldORmXEpe",
+          "name": "视频制作原因",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldixiO9Kk",
+          "name": "需求提出人员",
+          "type": "user",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldsVtjmsG",
+          "name": "是否制作完成",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldpmQ0BRx",
+          "name": "是否上传",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldG8XG9fo",
+          "name": "ASIN",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "flddNwCbVd",
+          "name": "产品名称（中文）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fld1tXKrTM",
+          "name": "总表编号",
+          "type": "user",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldJVRMAcB",
+          "name": "发起视频制作",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldlcCKOmq",
+          "name": "SKU",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldfjiFpQB",
+          "name": "品牌",
+          "type": "select",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fld3utrvNW",
+          "name": "视频制作",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldxpcuXw9",
+          "name": "反馈意见",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldWj83dsK",
+          "name": "视频制作需求",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldt6bgRmt",
+          "name": "编号",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "tblOLIjWAjyIWb7D",
+      "name": "高级A+制作申请表",
+      "revision": 30,
+      "remote_record_count": 1,
+      "snapshot_record_count": 1,
+      "all_field_count": 17,
+      "snapshot_field_count": 16,
+      "excluded_field_types": [
+        "attachment",
+        "button",
+        "link"
+      ],
+      "fields": [
+        {
+          "id": "fldxpcuXw9",
+          "name": "反馈意见",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldWj83dsK",
+          "name": "制作需求",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldVd5TPdG",
+          "name": "高级A+文档",
+          "type": "attachment",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "flddNwCbVd",
+          "name": "产品名称（中文）",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldPNV2G8A",
+          "name": "时间",
+          "type": "datetime",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldORmXEpe",
+          "name": "制作原因",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldsVtjmsG",
+          "name": "是否制作完成",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldfjiFpQB",
+          "name": "品牌",
+          "type": "select",
+          "multiple": true,
+          "description": null
+        },
+        {
+          "id": "fldG8XG9fo",
+          "name": "ASIN",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldt6bgRmt",
+          "name": "编号",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldixiO9Kk",
+          "name": "需求提出人员",
+          "type": "user",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldlcCKOmq",
+          "name": "SKU",
+          "type": "text",
+          "multiple": null,
+          "description": null
+        },
+        {
+          "id": "fldJVRMAcB",
+          "name": "发起高级A+制作",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fld3utrvNW",
+          "name": "A+制作",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldO048Vlv",
+          "name": "制作人员",
+          "type": "select",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fld1tXKrTM",
+          "name": "总表编号",
+          "type": "user",
+          "multiple": false,
+          "description": null
+        },
+        {
+          "id": "fldpmQ0BRx",
+          "name": "是否上传",
+          "type": "checkbox",
+          "multiple": null,
+          "description": null
+        }
+      ]
+    }
+  ],
+  "other_blocks": [
+    {
+      "id": "blkqjXr96eAuOGPO",
+      "name": "新品开发数据表",
+      "parent_id": null,
+      "type": "dashboard"
+    },
+    {
+      "id": "blkajcj6dyRLSD31",
+      "name": "新品上架数据表",
+      "parent_id": null,
+      "type": "dashboard"
+    },
+    {
+      "id": "blkFKzyCbb0ps0Fc",
+      "name": "新品图片数据表",
+      "parent_id": null,
+      "type": "dashboard"
+    }
+  ],
+  "notes": [
+    "The remote Feishu Base was not modified.",
+    "Attachment, button and relation-link fields are described in metadata but excluded from record snapshots.",
+    "This snapshot is evidence, not a live source. Re-run the sync to refresh it."
+  ]
+}

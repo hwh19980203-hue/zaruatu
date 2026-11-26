@@ -1,13 +1,16 @@
 ---
 title: 黑伞选品 AI 结果回填机制
 status: draft
+updated: 2026-08-20
 tags:
   - 黑伞
   - 选品AI
   - 结果回填
   - 闭环
+  - 长期主义
 related:
   - 黑伞选品AI产品初步方案
+  - 长期主义经营
 ---
 
 # 黑伞选品 AI 结果回填机制
@@ -54,9 +57,15 @@ related:
 | revenue_7d / 14d / 30d / 60d / 90d | 各周期销售额 |
 | ad_spend_7d / 14d / 30d / 60d / 90d | 各周期广告花费 |
 | acos_7d / 14d / 30d / 60d / 90d | ACOS |
+| impressions / ctr / cvr | 各周期曝光、点击率和转化率 |
+| coupon_claim_rate / coupon_redemption_rate | Coupon 领取率与核销率 |
+| organic_orders / ad_orders | 自然订单与广告订单，避免把流量结构混为一体 |
+| tacos_7d / 14d / 30d / 60d / 90d | 广告花费占总销售额比例 |
+| cancellation_rate / true_refund_rate | 取消率与真实退款率 |
 | return_rate | 退货率 |
-| actual_margin | 实际利润率 |
+| actual_contribution_profit / actual_margin | 扣除广告、Coupon、退货、仓储后的实际贡献利润与利润率 |
 | inventory_status | 库存状态 |
+| cash_exposure / replenishment_lead_time | 资金暴露与补货周期 |
 | final_outcome | 成功 / 一般 / 失败 / 清货 / 暂停 |
 | outcome_reason | 结果原因 |
 | rule_feedback | 应反哺的规则 |
@@ -101,4 +110,6 @@ related:
 - 不回填 90 天复盘，不允许作为 AI 正样本；
 - 失败案例必须保留，不能删除；
 - 清货案例必须记录真实损失。
+- 首个 SKU 未证明正贡献利润、可控退货、稳定补货和安全现金暴露，不允许仅凭销量扩 SKU。
+- 到达 30/60/90 天决策点必须记录 `继续 / 修复 / 暂停 / 放量 / Pivot / 清货 / 退出`，不得以“继续观察”无限延期。
 

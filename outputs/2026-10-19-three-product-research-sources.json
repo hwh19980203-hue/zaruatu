@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "unfinished-wood-coaster-kit",
+      "title": "空白木质杯垫套装具备直接需求，但竞争和内部相邻款较多",
+      "queries": [
+        {
+          "id": "coaster-market",
+          "source": {
+            "label": "ASINSIGHT wood slices and discs reports",
+            "links": [
+              {"label": "Wood slices for crafts", "href": "https://www.asinsight.com/report/US/wood-slices-for-crafts"},
+              {"label": "Wood discs for crafts", "href": "https://www.asinsight.com/report/US/wood-discs-for-crafts"},
+              {"label": "Amazon B0C1YY4299", "href": "https://www.amazon.com/dp/B0C1YY4299"},
+              {"label": "Amazon B0DCPBNPVN", "href": "https://www.amazon.com/dp/B0DCPBNPVN"}
+            ],
+            "metricDefinitions": [
+              {"label": "Direct comparable sales", "definition": "Direct comparable sales are third-party estimates for listings whose product is an unfinished wood coaster or 3.5–4 inch wood round, not the full keyword result set."}
+            ],
+            "filters": ["Marketplace: Amazon US", "Direct product match only", "Observed months: June–August 2026"],
+            "caveats": ["The keyword result sets contain unrelated products such as grinder discs, so the report totals are not treated as exact subcategory market size."],
+            "evidenceFlow": [
+              {"kind": "validation", "title": "Exact-product cross-check", "detail": "Amazon product pages confirmed that B0C1YY4299 and B0DCPBNPVN are unfinished four-inch wood coaster sets."}
+            ]
+          },
+          "reportingPeriod": "June–August 2026",
+          "columns": ["asin", "product", "estimated_monthly_units", "price_usd", "rating"],
+          "rows": [
+            {"asin": "B0C1YY4299", "product": "46-piece 4-inch unfinished round coasters", "estimated_monthly_units": 400, "price_usd": 19.99, "rating": 4.7},
+            {"asin": "B083DKY452", "product": "20-piece 3.5–4-inch pre-sanded wood rounds", "estimated_monthly_units": 400, "price_usd": 14.99, "rating": 4.6},
+            {"asin": "B0DCPBNPVN", "product": "36-piece 4-inch round and square coaster set", "estimated_monthly_units": null, "price_usd": 23.99, "rating": null}
+          ]
+        },
+        {
+          "id": "coaster-internal-fit",
+          "source": {
+            "label": "赛狐产品表现与历史开发库",
+            "files": [
+              {"label": "2026-10-15-赛狐数据产品表现分析.md"},
+              {"label": "新品开发总表.json"}
+            ],
+            "filters": ["Store data through August 24, 2026", "Development-library snapshot: October 15, 2026"],
+            "caveats": ["Historical keyword matching cannot replace image-level and specification-level duplicate review."],
+            "evidenceFlow": [
+              {"kind": "result", "title": "Internal fit", "detail": "B0FLHX4BGF, an unfinished blank wooden sign, recorded 30.8% gross margin and 2.7% return rate; the development library has no exact wood-coaster term but contains many adjacent wood-slice projects."}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "greeting-card-organizer",
+      "title": "贺卡收纳盒有直接竞品销量，但大盘关键词明显混类",
+      "queries": [
+        {
+          "id": "greeting-card-market",
+          "source": {
+            "label": "ASINSIGHT greeting card organizer report",
+            "links": [
+              {"label": "Greeting card organizer market", "href": "https://www.asinsight.com/market-analysis/US/greeting-card-organizer"},
+              {"label": "Amazon B0B1CSDTDN", "href": "https://www.amazon.com/dp/B0B1CSDTDN"},
+              {"label": "Amazon B0F13FHCR1", "href": "https://www.amazon.com/dp/B0F13FHCR1"}
+            ],
+            "metricDefinitions": [
+              {"label": "Exact comparable velocity", "definition": "Exact comparable velocity uses the directly matched greeting-card storage box B0B1CSDTDN rather than the whole keyword Top 50."}
+            ],
+            "filters": ["Marketplace: Amazon US", "Observed month: July 2026"],
+            "caveats": ["The Top 50 includes accordion files, pantry bins and photo boxes; its 42,600 monthly units and 70.4% Top 10 share overstate the exact greeting-card-box subcategory."],
+            "evidenceFlow": [
+              {"kind": "validation", "title": "Direct match isolated", "detail": "B0B1CSDTDN ranked eighth for the keyword with an estimated 1,000 units in July 2026 and is an actual greeting-card organizer with six removable dividers."}
+            ]
+          },
+          "reportingPeriod": "July 2026",
+          "columns": ["asin", "product", "estimated_monthly_units", "price_usd"],
+          "rows": [
+            {"asin": "B0B1CSDTDN", "product": "Clear greeting-card organizer with six removable dividers", "estimated_monthly_units": 1000, "price_usd": null},
+            {"asin": "B0F13FHCR1", "product": "Two collapsible linen card boxes with dividers and labels", "estimated_monthly_units": null, "price_usd": 33.99}
+          ]
+        },
+        {
+          "id": "greeting-card-internal-gap",
+          "source": {
+            "label": "历史开发项目库",
+            "files": [{"label": "新品开发总表.json"}],
+            "filters": ["Snapshot: October 15, 2026"],
+            "caveats": ["The library contains greeting-card products, but no exact card-organizer, card-storage-box or greeting-card-box match was found."],
+            "evidenceFlow": [
+              {"kind": "result", "title": "Duplicate screen", "detail": "Exact organizer-form terms returned zero matches, so this is an internal format gap rather than a proven company capability."}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "seed-packet-organizer",
+      "title": "种子收纳盒是内部空白，但市场规模偏小且近期需求走弱",
+      "queries": [
+        {
+          "id": "seed-storage-market",
+          "source": {
+            "label": "Flapen seed storage research",
+            "links": [
+              {"label": "Seed storage market", "href": "https://flapen.com/research/us/arts-crafts-sewing/seed-storage"},
+              {"label": "Amazon B0DT3NXK49", "href": "https://www.amazon.com/dp/B0DT3NXK49"},
+              {"label": "Amazon B0DBQMLRGZ", "href": "https://www.amazon.com/dp/B0DBQMLRGZ"},
+              {"label": "Amazon B095VY3XCL", "href": "https://www.amazon.com/dp/B095VY3XCL"},
+              {"label": "US seed-preservation patent", "href": "https://patents.google.com/patent/US20200361691A1/en"}
+            ],
+            "metricDefinitions": [
+              {"label": "Estimated seed-storage niche size", "definition": "The third-party estimate covers Amazon US seed-storage search terms and tracked listings, not only wooden boxes."}
+            ],
+            "filters": ["Marketplace: Amazon US", "Trailing 12 months through 2026 source snapshot"],
+            "caveats": ["Flapen estimates are directional rather than audited Amazon sales. The niche declined 7.8% in the latest 90-day comparison, and 94% of tracked listings used sponsored placement."],
+            "evidenceFlow": [
+              {"kind": "validation", "title": "Risk cross-check", "detail": "An active US patent exists for a specialized climate-controlled seed-preservation container, so the proposed product must remain a simple organizer and avoid preservation-performance claims unless counsel clears them."}
+            ]
+          },
+          "reportingPeriod": "2026 source snapshot",
+          "columns": ["metric", "value"],
+          "rows": [
+            {"metric": "Estimated annual market revenue", "value": "$436,000"},
+            {"metric": "Estimated annual units", "value": "20,000–25,000"},
+            {"metric": "Average selling price", "value": "$26.53"},
+            {"metric": "90-day search-demand change", "value": "-7.8%"},
+            {"metric": "Tracked listings using sponsored ads", "value": "94%"},
+            {"metric": "Average return rate", "value": "1.7%"}
+          ]
+        },
+        {
+          "id": "seed-storage-internal-gap",
+          "source": {
+            "label": "历史开发项目库",
+            "files": [{"label": "新品开发总表.json"}],
+            "filters": ["Snapshot: October 15, 2026"],
+            "caveats": ["Keyword-level duplicate screening does not replace image review."],
+            "evidenceFlow": [
+              {"kind": "result", "title": "Duplicate screen", "detail": "Seed-storage, seed-organizer, seed-packet and Chinese seed-box terms returned zero matches."}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+candidate_id,product_family,asin,title_summary,product_form,price_usd,rating,review_count,estimated_monthly_sales,evidence_period,shape_match,evidence_strength,include_in_cohort,source_url,notes
+HS-20261021-001,木质唱片展示收纳,B0F48GLBQB,ZICOTO 75张唱片展示收纳架,开放式唱片架,22.99,4.6,183,700,2026-07,high,C,yes,https://www.asinsight.com/report/US/record-holder-box,第三方估算
+HS-20261021-001,木质唱片展示收纳,B0FRF3BPMV,60张木质唱片箱带分隔,木箱式,35.99,4.9,98,600,2026-07,medium,C,yes,https://www.asinsight.com/report/US/record-holder-box,第三方估算
+HS-20261021-001,木质唱片展示收纳,B0FGJBVZWF,60张木质复古唱片箱,木箱式,22.99,2.9,351,500,2026-07,medium,C,yes,https://www.asinsight.com/report/US/record-holder-box,低评分样本可用于质量痛点编码
+HS-20261021-001,木质唱片展示收纳,B0BQ2PGH6F,100张木质立方唱片箱,立方木箱,31.99,4.8,811,400,2026-07,medium,C,yes,https://www.asinsight.com/report/US/record-holder-box,容量层级较高
+HS-20261021-001,木质唱片展示收纳,B0BRJ8TJSX,Homeiju 60张金属木质唱片架,木金属开放架,35.95,4.8,884,400,2026-07,high,C,yes,https://www.asinsight.com/report/US/record-holder-box,标题标注Patent No.D1024563需人工核验
+HS-20261021-001,木质唱片展示收纳,B0C1GP4WMH,BS-VOG 50张Now Playing唱片架,木金属开放架,22.79,4.7,642,400,2026-07,high,C,yes,https://www.asinsight.com/report/US/record-holder-box,参考ASIN
+HS-20261021-001,木质唱片展示收纳,B0DJS66Q3N,YINMIT 80-100张复古唱片架,木金属开放架,20.89,4.6,881,400,2026-07,high,C,yes,https://www.asinsight.com/report/US/record-holder-box,容量层级较高
+HS-20261021-002,可堆叠竹制果蔬箱,B0CCRKZHJ8,HOMESTEAD三件套竹制果蔬箱,三件套前开口堆叠,42.99,4.6,671,1000,2026-07,high,C,yes,https://www.asinsight.com/report/US/onion-and-potato-storage-bins,参考ASIN且第三方估算
+HS-20261021-002,可堆叠竹制果蔬箱,B0FBLNF2KD,Homeware Express三件套通风竹箱,三件套通风堆叠,,4.8,311,,2026-10,high,D,yes,https://www.desertcart.in/products/760972336-potato-and-onion-storage-bin-stackable-bamboo-pantry-organizer-storage,只确认结构和规格不采用跨境售价
+HS-20261021-002,可堆叠竹制果蔬箱,B0FG7SZZR4,WRONWA三件套竹制收纳箱,三件套半开口堆叠,,4.8,115,,2026-10,high,D,yes,https://www.coaching-dgfc.de/products/pantry-storage-bins-3-pack-stackable-bamboo-containers-for-p/226624710/,页面价格字段冲突故不采用
+HS-20261021-002,可堆叠竹制果蔬箱,B0FLQR2DDB,两件套竹制开放收纳筐,两件套开放堆叠,,4.2,103,,2026-10,medium,D,yes,https://support.bwh.org.uk/products/bamboo-pantry-organizers-and-storage-bins-2-set-stackable-ba/227084538/,镜像站售价不采用
+HS-20261021-002,可堆叠竹制果蔬箱,B0FB98C8SB,Bambition三件套竹制果蔬箱,三件套堆叠,49.00,,,,2026-10,high,D,yes,https://venuemarketplace.com/bambition-bamboo-pantry-storage-bins-for-veggies-and-fruits-set-of-3-pieces-stackable-potato-and-onion-storage-baskets-wood-produce-organizer-for-pantry/,只作产品存在性与价格观察
+HS-20261021-002,可堆叠竹制果蔬箱,B0D1GDXM9N,两层竹制厨房收纳箱,两层堆叠,,4.4,71,,2026-10,medium,D,yes,https://belize.desertcart.com/products/641881442,结构接近但未取得美国站价格与销量

@@ -1,0 +1,201 @@
+{
+  "metadata": {
+    "id": "tbluXnd8oDbssrQn",
+    "name": "视频制作申请表",
+    "revision": 34,
+    "remote_record_count": 3,
+    "snapshot_record_count": 3,
+    "all_field_count": 16,
+    "snapshot_field_count": 16,
+    "excluded_field_types": [
+      "attachment",
+      "button",
+      "link"
+    ],
+    "fields": [
+      {
+        "id": "fldO048Vlv",
+        "name": "制作人员",
+        "type": "select",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fldPNV2G8A",
+        "name": "时间",
+        "type": "datetime",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldORmXEpe",
+        "name": "视频制作原因",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldixiO9Kk",
+        "name": "需求提出人员",
+        "type": "user",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fldsVtjmsG",
+        "name": "是否制作完成",
+        "type": "checkbox",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldpmQ0BRx",
+        "name": "是否上传",
+        "type": "checkbox",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldG8XG9fo",
+        "name": "ASIN",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "flddNwCbVd",
+        "name": "产品名称（中文）",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fld1tXKrTM",
+        "name": "总表编号",
+        "type": "user",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fldJVRMAcB",
+        "name": "发起视频制作",
+        "type": "select",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fldlcCKOmq",
+        "name": "SKU",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldfjiFpQB",
+        "name": "品牌",
+        "type": "select",
+        "multiple": true,
+        "description": null
+      },
+      {
+        "id": "fld3utrvNW",
+        "name": "视频制作",
+        "type": "select",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fldxpcuXw9",
+        "name": "反馈意见",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldWj83dsK",
+        "name": "视频制作需求",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldt6bgRmt",
+        "name": "编号",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      }
+    ]
+  },
+  "records": [
+    {
+      "_record_id": "recu7Jj9z88xGQ",
+      "制作人员": null,
+      "时间": null,
+      "视频制作原因": null,
+      "需求提出人员": null,
+      "是否制作完成": null,
+      "是否上传": null,
+      "ASIN": null,
+      "产品名称（中文）": null,
+      "总表编号": null,
+      "发起视频制作": [
+        "视频制作审核"
+      ],
+      "SKU": null,
+      "品牌": null,
+      "视频制作": [
+        "视频待制作"
+      ],
+      "反馈意见": null,
+      "视频制作需求": null,
+      "编号": "1"
+    },
+    {
+      "_record_id": "recu7JlgmewOcL",
+      "制作人员": null,
+      "时间": null,
+      "视频制作原因": null,
+      "需求提出人员": null,
+      "是否制作完成": null,
+      "是否上传": null,
+      "ASIN": null,
+      "产品名称（中文）": null,
+      "总表编号": null,
+      "发起视频制作": [
+        "视频制作审核"
+      ],
+      "SKU": null,
+      "品牌": null,
+      "视频制作": [
+        "视频待制作"
+      ],
+      "反馈意见": null,
+      "视频制作需求": null,
+      "编号": "3"
+    },
+    {
+      "_record_id": "recu7Jlgme8yYB",
+      "制作人员": null,
+      "时间": null,
+      "视频制作原因": null,
+      "需求提出人员": null,
+      "是否制作完成": null,
+      "是否上传": null,
+      "ASIN": null,
+      "产品名称（中文）": null,
+      "总表编号": null,
+      "发起视频制作": [
+        "视频制作审核"
+      ],
+      "SKU": null,
+      "品牌": null,
+      "视频制作": [
+        "视频待制作"
+      ],
+      "反馈意见": null,
+      "视频制作需求": null,
+      "编号": "2"
+    }
+  ]
+}

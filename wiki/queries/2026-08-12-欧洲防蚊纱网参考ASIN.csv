@@ -1,0 +1,5 @@
+asin,site,brand,reference_role,observed_product,observed_price_eur,rating,review_display,recent_purchase_badge,observed_at,evidence_level,parent_status,decision_use,key_caveat,url
+B0BKFKB48K,DE,tesa,德国站强需求与品质上限,"2张150x180cm可裁剪聚酯纱网+2套自粘钩环带",26.95,4.4,未单独确认,200+过去一个月,2026-08-12,Amazon商品页实时只读核对,未完成父体映射,"重点研究胶带、网材、安装说明和品牌溢价；不直接对标新品销量","品牌势能强；页面报价另显示运费；不能把品牌销量复制给无品牌新品",https://www.amazon.de/dp/B0BKFKB48K
+B078C5L6TN,FR,MYCARBON,法国站需求与低价锚点,"2张150x180cm白色可裁剪纱网+胶带",10.99,4.3,12.4k,500+过去一个月,2026-08-12,Amazon搜索结果实时只读核对,未完成父体映射,"证明标准双包装需求强；作为价格压力测试","价格低于公司目标带；评论可能与同父体其他规格共享；收货地显示日本导致运费不可用于法国FBA判断",https://www.amazon.fr/dp/B078C5L6TN
+B08NF5QH5V,FR,Apalus,法国站目标售价锚点,"2张最大150x180cm白色可裁剪可洗纱网",23.99,4.2,18.5k,50+过去一个月,2026-08-12,Amazon搜索结果实时只读核对,未完成父体映射,"验证双包装在€23.99仍有需求；重点拆解可洗、包装和页面价值表达","头部评论墙高；50+只是模糊购买档位；收货地运费不可用",https://www.amazon.fr/dp/B08NF5QH5V
+B0F8QP5GQ6,FR,AXFEE,低评论改良与新品竞争样本,"1张150x180cm灰色可裁剪纱网+2片修补贴",9.99,4.2,177,未显示,2026-08-12,Amazon搜索结果实时只读核对,未完成父体映射,"观察修补贴、灰色网和低评论链接能否获得自然位；用于差异化对照","单包装且低于目标售价；未见购买档位；不能证明成功进入市场",https://www.amazon.fr/dp/B0F8QP5GQ6

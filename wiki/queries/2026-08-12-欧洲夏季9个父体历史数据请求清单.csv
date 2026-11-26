@@ -1,0 +1,10 @@
+priority,direction,parent_asin,site,history_period,minimum_months,keepa_required_fields,sellersprite_required_fields,raw_file_status,gate_after_import
+P1,成人/旅行床用蚊帐,B0D3X64RC7,FR,2024-01-01至2026-07-31,24,"Buy Box价格;Sales Rank;新品Offer数;评分;评论;断货;Buy Box卖家;变体ASIN","父ASIN;子ASIN;月份;预估销量;销售额;BSR;价格;评分;评论;卖家数;FBA/FBM;上架时间;变体数",缺失,G2季节连续性
+P1,成人/旅行床用蚊帐,B07DP3F4B2,FR,2024-01-01至2026-07-31,24,"Buy Box价格;Sales Rank;新品Offer数;评分;评论;断货;Buy Box卖家;变体ASIN","父ASIN;子ASIN;月份;预估销量;销售额;BSR;价格;评分;评论;卖家数;FBA/FBM;上架时间;变体数",缺失,G2季节连续性
+P1,成人/旅行床用蚊帐,B0GWZHCBK2,FR,2024-01-01至2026-07-31,按上架以来全部,"Buy Box价格;Sales Rank;新品Offer数;评分;评论;断货;Buy Box卖家;变体ASIN","父ASIN;子ASIN;月份;预估销量;销售额;BSR;价格;评分;评论;卖家数;FBA/FBM;上架时间;变体数",缺失,G2新品爬坡
+P2,XXL微纤维沙滩巾,B0D4KPX4ZY,FR,2024-01-01至2026-07-31,24,"Buy Box价格;Sales Rank;新品Offer数;评分;评论;断货;Buy Box卖家;变体ASIN","父ASIN;子ASIN;月份;预估销量;销售额;BSR;价格;评分;评论;卖家数;FBA/FBM;上架时间;变体数",缺失,G2季节连续性
+P2,XXL微纤维沙滩巾,B0H33N9LLG,FR,2024-01-01至2026-07-31,按上架以来全部,"Buy Box价格;Sales Rank;新品Offer数;评分;评论;断货;Buy Box卖家;变体ASIN","父ASIN;子ASIN;月份;预估销量;销售额;BSR;价格;评分;评论;卖家数;FBA/FBM;上架时间;变体数",缺失,G2新品爬坡
+P2,XXL微纤维沙滩巾,B0GTVD1392,FR,2024-01-01至2026-07-31,按上架以来全部,"Buy Box价格;Sales Rank;新品Offer数;评分;评论;断货;Buy Box卖家;变体ASIN","父ASIN;子ASIN;月份;预估销量;销售额;BSR;价格;评分;评论;卖家数;FBA/FBM;上架时间;变体数",缺失,G2新品爬坡
+P3,防沙沙滩垫,B08TH9L8XW,FR,2024-01-01至2026-07-31,24,"Buy Box价格;Sales Rank;新品Offer数;评分;评论;断货;Buy Box卖家;变体ASIN","父ASIN;子ASIN;月份;预估销量;销售额;BSR;价格;评分;评论;卖家数;FBA/FBM;上架时间;变体数",缺失,G2季节连续性+R0
+P3,防沙沙滩垫,B0FD9VLVY9,FR,2024-01-01至2026-07-31,按上架以来全部,"Buy Box价格;Sales Rank;新品Offer数;评分;评论;断货;Buy Box卖家;变体ASIN","父ASIN;子ASIN;月份;预估销量;销售额;BSR;价格;评分;评论;卖家数;FBA/FBM;上架时间;变体数",缺失,G2新品爬坡+R0
+P3,防沙沙滩垫,B0F3XK3JNB,FR,2024-01-01至2026-07-31,按上架以来全部,"Buy Box价格;Sales Rank;新品Offer数;评分;评论;断货;Buy Box卖家;变体ASIN","父ASIN;子ASIN;月份;预估销量;销售额;BSR;价格;评分;评论;卖家数;FBA/FBM;上架时间;变体数",缺失,G2新品爬坡+R0

@@ -1,0 +1,914 @@
+{
+  "metadata": {
+    "id": "tblAaYWgQmTnvKfA",
+    "name": "POST提交表",
+    "revision": 413,
+    "remote_record_count": 21,
+    "snapshot_record_count": 21,
+    "all_field_count": 17,
+    "snapshot_field_count": 15,
+    "excluded_field_types": [
+      "attachment",
+      "button",
+      "link"
+    ],
+    "fields": [
+      {
+        "id": "fldG5W3fnI",
+        "name": "编号",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fld9RMAcQn",
+        "name": "需求提出人员",
+        "type": "user",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fldQqrDIhl",
+        "name": "运营意见",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldo0aG4gE",
+        "name": "总表编号",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldv5IJAHI",
+        "name": "产品需求",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldok4OECm",
+        "name": "产品名称（中文）",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fld9LdeTrq",
+        "name": "ASIN",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fld6wQrj8W",
+        "name": "SKU",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldAN8P9ew",
+        "name": "上传人员",
+        "type": "user",
+        "multiple": true,
+        "description": null
+      },
+      {
+        "id": "fldQl9ivAk",
+        "name": "时间",
+        "type": "datetime",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldXATDyf7",
+        "name": "父记录",
+        "type": "link",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldai1a340",
+        "name": "POST文案",
+        "type": "text",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldI3Bqm2i",
+        "name": "产品信息",
+        "type": "select",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fldKy14RE2",
+        "name": "POST制作",
+        "type": "select",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fld5Gyvrc7",
+        "name": "POST图片",
+        "type": "attachment",
+        "multiple": null,
+        "description": null
+      },
+      {
+        "id": "fldBGRo3h3",
+        "name": "制作人员",
+        "type": "user",
+        "multiple": false,
+        "description": null
+      },
+      {
+        "id": "fldsFZJEPn",
+        "name": "品牌",
+        "type": "select",
+        "multiple": true,
+        "description": null
+      }
+    ]
+  },
+  "records": [
+    {
+      "_record_id": "recu7ymD7d3wv1",
+      "编号": "7",
+      "需求提出人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "/",
+      "产品需求": "/",
+      "产品名称（中文）": "8寸白色字母",
+      "ASIN": "B0BRKRLPSJ",
+      "SKU": "/",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-03-22T00:00:00.000+08:00",
+      "POST文案": "✨\"Every letter is the beginning of a story. On your desk, they are not only decorations, but also warm companionship.\"\n ",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recu7ypOaqEjwc",
+      "编号": "6",
+      "需求提出人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "/",
+      "产品需求": "/",
+      "产品名称（中文）": "8寸白色数字",
+      "ASIN": "B0C3B3S153",
+      "SKU": "/",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-03-21T00:00:00.000+08:00",
+      "POST文案": "Let a joyful mood accompany you through the entire weekend",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recu7ypPd0NvrL",
+      "编号": "5",
+      "需求提出人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "/",
+      "产品需求": "/",
+      "产品名称（中文）": "8寸黑色字母",
+      "ASIN": "B0C233MW5B",
+      "SKU": "/",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-03-20T00:00:00.000+08:00",
+      "POST文案": "Do you need some inspiration for your workspace?",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recu7C7IgNQ9ns",
+      "编号": "8",
+      "需求提出人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "/",
+      "产品需求": "/",
+      "产品名称（中文）": "牙线",
+      "ASIN": "B0C32X1GTD",
+      "SKU": "/",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-03-26T00:00:00.000+08:00",
+      "POST文案": "🦷Smile every day, starting with a healthy mouth",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recu8FI5jxdFdD",
+      "编号": "1",
+      "需求提出人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "/",
+      "产品需求": "/",
+      "产品名称（中文）": "6-8寸字母C",
+      "ASIN": "/",
+      "SKU": "/",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-04-01T00:00:00.000+08:00",
+      "POST文案": "💡Adding a little creativity to life, C is the beginning",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recu8RLmwM84RP",
+      "编号": "4",
+      "需求提出人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "/",
+      "产品需求": "/",
+      "产品名称（中文）": "白色字母数字",
+      "ASIN": "/",
+      "SKU": "/",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-04-03T00:00:00.000+08:00",
+      "POST文案": "📚The bookshelf is the music of life, allowing white letter ornaments to play a beautiful melody within it, bringing joy and peace to reading time",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recu8RLmQo11fM",
+      "编号": "3",
+      "需求提出人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "/",
+      "产品需求": "/",
+      "产品名称（中文）": "粉色字母",
+      "ASIN": "/",
+      "SKU": "/",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-04-09T00:00:00.000+08:00",
+      "POST文案": "🌸✨Decorate your room with some pink letter decorations to fill every corner with warmth and sweetness",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recu8RLn7jZsDp",
+      "编号": "2",
+      "需求提出人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "/",
+      "产品需求": "/",
+      "产品名称（中文）": "黑色字母数字",
+      "ASIN": "/",
+      "SKU": "/",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-04-12T00:00:00.000+08:00",
+      "POST文案": "🏡Create your own decorative style with black letter ornaments, making the room full of personality and charm",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recucDV5uOvT05",
+      "编号": "13",
+      "需求提出人员": [
+        {
+          "id": "ou_b0832a66fe42ab7f7dd9cbcbacb3a1df",
+          "name": "朱威"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "115",
+      "产品需求": "找找同款产品的评论图片，要求真实好看，突出装饰功能",
+      "产品名称（中文）": "木制镂空字母",
+      "ASIN": "B0CJDHPS6X",
+      "SKU": "US-ZW-FBA-043",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-05-24T00:00:00.000+08:00",
+      "POST文案": "🖼️❤️  Decorate your home with love! Place the letters \"LOVE\" on the wall to fill every space with love and comfort.",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "反馈"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recucDVcTBkxvM",
+      "编号": "14",
+      "需求提出人员": [
+        {
+          "id": "ou_b0832a66fe42ab7f7dd9cbcbacb3a1df",
+          "name": "朱威"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "无",
+      "产品需求": "突出便携功能",
+      "产品名称（中文）": "4装牙线盒",
+      "ASIN": "B09NMF658V",
+      "SKU": "US-ZW-FBA-007",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-05-24T00:00:00.000+08:00",
+      "POST文案": "😁👜Keep your oral hygiene anytime, anywhere! Easily fits into your pocket or bag, allowing you to quickly clean your teeth wherever you are.",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "反馈"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recucDVfyw1xlw",
+      "编号": "16",
+      "需求提出人员": [
+        {
+          "id": "ou_b0832a66fe42ab7f7dd9cbcbacb3a1df",
+          "name": "朱威"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "184",
+      "产品需求": "突出产品的特点--复古",
+      "产品名称（中文）": "复古8inch木制字母",
+      "ASIN": "B0CCCKDYWF",
+      "SKU": "US02-ZW-FBA-0015",
+      "上传人员": null,
+      "时间": "2024-05-24T00:00:00.000+08:00",
+      "POST文案": null,
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "POST制作"
+      ],
+      "制作人员": null,
+      "品牌": [
+        "WOODOUNAI"
+      ]
+    },
+    {
+      "_record_id": "recucJB4L8AEEG",
+      "编号": "9",
+      "需求提出人员": [
+        {
+          "id": "ou_b0832a66fe42ab7f7dd9cbcbacb3a1df",
+          "name": "朱威"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "123",
+      "产品需求": "图片展示产品功能，图片要美观",
+      "产品名称（中文）": "白色蝴蝶蛋糕架（18cm高)",
+      "ASIN": "B0CLRLFYRM",
+      "SKU": "[US-ZLM-FBA-007](https://sellercentral.amazon.com/skucentral?mSku=US-ZLM-FBA-007&ref=myi_skuc)",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-05-14T00:00:00.000+08:00",
+      "POST文案": "🍀🦋 The perfect blend of nature and sweetness! Make your dessert presentation lively and elegant, the best choice for party decor. ",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recucJBQJ21RJD",
+      "编号": "10",
+      "需求提出人员": [
+        {
+          "id": "ou_b0832a66fe42ab7f7dd9cbcbacb3a1df",
+          "name": "朱威"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "142",
+      "产品需求": "图片要显得真实最好真实拍摄",
+      "产品名称（中文）": "女孩性别拍照道具",
+      "ASIN": "B0CP7SJ5LJ",
+      "SKU": "[US-ZLM-FBA-0](https://sellercentral.amazon.com/skucentral?mSku=US-ZLM-FBA-007&ref=myi_skuc)12",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-05-14T00:00:00.000+08:00",
+      "POST文案": "👶Capture every exciting moment with this wooden sign and share your joy.",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recucJE4EMKycO",
+      "编号": "12",
+      "需求提出人员": [
+        {
+          "id": "ou_b0832a66fe42ab7f7dd9cbcbacb3a1df",
+          "name": "朱威"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "无",
+      "产品需求": "同6英寸字母",
+      "产品名称（中文）": "8英寸白色木制字母",
+      "ASIN": "B0BRKRLPSJ",
+      "SKU": "[US-ZW-FBA-023](https://sellercentral.amazon.com/skucentral?mSku=US-ZW-FBA-023&condition=New&ref=myi_skuc)",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-05-14T00:00:00.000+08:00",
+      "POST文案": "🖋️📅This letter decoration is not only a decoration, but also a tool to showcase your personality and taste",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recucJE4EMFoGN",
+      "编号": "11",
+      "需求提出人员": [
+        {
+          "id": "ou_b0832a66fe42ab7f7dd9cbcbacb3a1df",
+          "name": "朱威"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "无",
+      "产品需求": "可以从产品评论中找图片灵感/做简单改变后上传",
+      "产品名称（中文）": "木制6英寸字母",
+      "ASIN": "B0B7WM1JH7",
+      "SKU": "[US-ZW-FBA-020](https://sellercentral.amazon.com/skucentral?mSku=US-ZW-FBA-020&condition=New&ref=myi_skuc)",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-05-14T00:00:00.000+08:00",
+      "POST文案": "✨White letter ornaments paired with flowers create a romantic and warm atmosphere, making them the perfect gift for lovers\n",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "已结束"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recudFEQRLmK1B",
+      "编号": null,
+      "需求提出人员": null,
+      "运营意见": null,
+      "总表编号": null,
+      "产品需求": null,
+      "产品名称（中文）": null,
+      "ASIN": null,
+      "SKU": null,
+      "上传人员": null,
+      "时间": null,
+      "POST文案": null,
+      "产品信息": [
+        "产品信息"
+      ],
+      "POST制作": [
+        "POST制作"
+      ],
+      "制作人员": null,
+      "品牌": null
+    },
+    {
+      "_record_id": "recudFEQRLeXmj",
+      "编号": null,
+      "需求提出人员": null,
+      "运营意见": null,
+      "总表编号": null,
+      "产品需求": null,
+      "产品名称（中文）": null,
+      "ASIN": null,
+      "SKU": null,
+      "上传人员": null,
+      "时间": null,
+      "POST文案": null,
+      "产品信息": [
+        "产品信息"
+      ],
+      "POST制作": [
+        "POST制作"
+      ],
+      "制作人员": null,
+      "品牌": null
+    },
+    {
+      "_record_id": "recudFEQRLb1Ap",
+      "编号": "19",
+      "需求提出人员": [
+        {
+          "id": "ou_b0832a66fe42ab7f7dd9cbcbacb3a1df",
+          "name": "朱威"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "148",
+      "产品需求": "找一些带有猫猫图片的评论图，光产品图没有带宠物的图有吸引力",
+      "产品名称（中文）": "猫砂铲",
+      "ASIN": "[B0CQ2D8B88](https://www.amazon.com/dp/B0CQ2D8B88)",
+      "SKU": "03US-FBA-PSX-011C",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-05-24T00:00:00.000+08:00",
+      "POST文案": "😸🧼 Simple and efficient cleaning! Just a few minutes each day to easily handle the litter problem, making your life easier and your cat more comfortable.",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "反馈"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "Zaruatu"
+      ]
+    },
+    {
+      "_record_id": "recudFEQRLbioa",
+      "编号": "18",
+      "需求提出人员": [
+        {
+          "id": "ou_b0832a66fe42ab7f7dd9cbcbacb3a1df",
+          "name": "朱威"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "无",
+      "产品需求": "文案要介绍使用功能",
+      "产品名称（中文）": "烙铁清洁器",
+      "ASIN": "B09NL2QTWM",
+      "SKU": "40-QZXE-D6BT",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-05-24T00:00:00.000+08:00",
+      "POST文案": "🧰🪛Wipe the soldering iron tip back and forth on the metal cleaning ball to remove the tin residue and rosin from the soldering iron tip",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "反馈"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    },
+    {
+      "_record_id": "recudFEQRL4548",
+      "编号": "17",
+      "需求提出人员": [
+        {
+          "id": "ou_b0832a66fe42ab7f7dd9cbcbacb3a1df",
+          "name": "朱威"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "111",
+      "产品需求": "找评论区好评图片，要求真实美观，最好有使用场景图",
+      "产品名称（中文）": "硅胶杯架",
+      "ASIN": "B0C64NYCCD",
+      "SKU": "4US-SXM-FBA-028B",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-05-24T00:00:00.000+08:00",
+      "POST文案": "🎨💫Improve your handicraft skills! Using silicone cup holders and decals to easily fit glass cups, creating a perfect cup artwork",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "反馈"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "HealthSTEC"
+      ]
+    },
+    {
+      "_record_id": "recucDVdz1lb93",
+      "编号": "15",
+      "需求提出人员": [
+        {
+          "id": "ou_b0832a66fe42ab7f7dd9cbcbacb3a1df",
+          "name": "朱威"
+        }
+      ],
+      "运营意见": null,
+      "总表编号": "无",
+      "产品需求": "因产品本身质量缺陷，该图展示尽量美观",
+      "产品名称（中文）": "百叶窗清洁器",
+      "ASIN": "B0B5NJHD3L",
+      "SKU": "QC-DH0W-76O4",
+      "上传人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "时间": "2024-05-24T00:00:00.000+08:00",
+      "POST文案": "🧼🪟 Make cleaning a breeze! Quickly remove dust and dirt from your blinds, keeping your home spotless and bright at all times. ",
+      "产品信息": [
+        "已结束"
+      ],
+      "POST制作": [
+        "反馈"
+      ],
+      "制作人员": [
+        {
+          "id": "ou_d8d4d5aab59b491c7407967906f26224",
+          "name": "陈星宇"
+        }
+      ],
+      "品牌": [
+        "AOCEAN"
+      ]
+    }
+  ]
+}

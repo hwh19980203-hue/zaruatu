@@ -184,6 +184,8 @@ related:
 
 ## 8. 风险与合规字段
 
+2026-10-21 起采用 G0 前置否决门，下表旧有“否”仅说明历史导入允许缺列，不代表可以绕过 G0。当前 G0 必填项以本节新增说明与 v3 模板为准；旧表没有的数据保持缺失，禁止自动补为低风险。`low` 表示已针对相应站点和设计复核，不能只表示主观感觉风险低。
+
 | 字段名 | 中文含义 | 类型 | 必填 | 来源 | 说明 |
 |---|---|---|---|---|---|
 | patent_risk | 专利风险 | enum | 否 | 智慧崖 / 人工 | low / medium / high / unchecked |
@@ -193,6 +195,22 @@ related:
 | restricted_category_risk | 限制类目风险 | enum | 否 | AI + 人工 | 3C、儿童、汽配、危险品等 |
 | risk_summary | 风险摘要 | text | 否 | AI + 人工 | 必须写下一步动作 |
 | risk_result | 风险结果 | enum | 否 | 人工 | pass / manual_review / reject |
+
+新增必填字段：
+
+| 字段 | 含义与取值 |
+|---|---|
+| utility_patent_risk / design_patent_risk | 分别记录实用专利、外观专利；保留 patent_risk 汇总结论 |
+| character_ip_risk / restricted_symbol_risk / religious_text_risk / supplier_rights_risk | 角色及名人/机构标识、受限制符号、宗教文本授权、供应商生产权 |
+| risk_evidence_links | 检索记录、结果和反向图片检查的文件位置或链接；只填“已查”不是有效证据 |
+| risk_checked_date / risk_reviewer | YYYY-MM-DD 检索日期与人工复核人 |
+| risk_marketplace | 本次核查的目标站点代码，须与 marketplace 一致 |
+| design_version / risk_design_version | 当前设计和已核查版本，须一致；变化后重新核查 |
+| risk_scope_note | 检索关键词、范围、限制及不适用项理由；不适用项目仍须有针对性复核记录 |
+
+十一类风险统一取 `low / medium / high / unchecked`，只有全部为 `low` 且 `risk_result=pass`、上述证据字段齐全才显示 G0 记录就绪。`medium`、`unchecked`、空值或 `manual_review` 阻塞，`high` 或 `reject` 拒绝开发。软件只做记录检查，不验证证据真伪或自动出具法律结论。
+
+G1 查重为 `unchecked` 时阻塞；命中 `exact/similar` 时增加 `dedup_result=proceed/manual_review/reject`、`dedup_reason` 和 `dedup_reviewer`，只有 `proceed` 且原因/复核人齐全才可继续。G5 的 `reviewer/review_date` 现为必填，`final_decision=approve` 也不等于工具授权实际执行。
 
 ---
 

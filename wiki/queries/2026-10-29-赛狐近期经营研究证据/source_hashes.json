@@ -1,0 +1,44 @@
+[
+  {
+    "id": "search_terms_ytd",
+    "original_name": "Aruatu-UK等店铺_搜索词_2026-01-01_2026-10-28-20261028172415764.xlsx",
+    "sha256": "623dc559fb85bb154cd4f33961a014029c257d58f44c330846adf250f817dea6",
+    "matches_manifest": true
+  },
+  {
+    "id": "profit_monthly_combined",
+    "original_name": "利润报表-店铺汇总.xlsx",
+    "sha256": "332bd8c2cdbe5d57e692b00425e099a9f604e4f1e55e26c0f474ade69ed6634d",
+    "matches_manifest": true
+  },
+  {
+    "id": "business_shop_ytd",
+    "original_name": "Business_Dashboard_List_ shop_2026-01-01~2026-10-28.xlsx",
+    "sha256": "c5f9ad0255576dd70b820bd84a8d9f7904d34106b2498866342c853afea5d64d",
+    "matches_manifest": true
+  },
+  {
+    "id": "search_terms_historical",
+    "original_name": "Aruatu-UK_搜索词_2026-01-01_2026-07-14-20261028171725420.xlsx",
+    "sha256": "b4fedfbe6709bf1b6ebd5efd7f864485d0843992dd0c5211ca57be7013bb5816",
+    "matches_manifest": true
+  },
+  {
+    "id": "ads_shop_overview",
+    "original_name": "广告全局概览_店铺-20261028165638742.xlsx",
+    "sha256": "5d7989c3389322a59ca6ea58b99398c0f90482aeda250acf77f08070fae0daab",
+    "matches_manifest": true
+  },
+  {
+    "id": "product_analysis_recent",
+    "original_name": "产品分析-ASIN-列表-汇总-20260830-20261028(0).xlsx",
+    "sha256": "ab12a44d8b93479f084a641355dfb2c8c955832840378473f6f092e0fcdecb74",
+    "matches_manifest": true
+  },
+  {
+    "id": "sales_by_asin_daily",
+    "original_name": "ProductSalesByASIN_2026-07-29~2026-10-28(1).xlsx",
+    "sha256": "3b3e10eae8c89bb4b63b572944ab94bebb070ced83f0431aa57b6057ebead94f",
+    "matches_manifest": true
+  }
+]

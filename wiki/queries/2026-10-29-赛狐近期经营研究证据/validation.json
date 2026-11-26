@@ -1,0 +1,49 @@
+{
+  "analysis_date": "2026-10-29",
+  "raw_xlsx_verified": true,
+  "all_three_daily_originals_verified": [
+    {
+      "sheet": "销量",
+      "rows": 1980,
+      "date_columns": 92,
+      "total": 89428.0,
+      "max_subtotal_error": 0.0,
+      "csv_total_matches": true
+    },
+    {
+      "sheet": "销售额",
+      "rows": 1980,
+      "date_columns": 92,
+      "total": 1006629.242900995,
+      "max_subtotal_error": 9.094947017729282e-13,
+      "csv_total_matches": true
+    },
+    {
+      "sheet": "订单量",
+      "rows": 1980,
+      "date_columns": 92,
+      "total": 79587.0,
+      "max_subtotal_error": 0.0,
+      "csv_total_matches": true
+    }
+  ],
+  "contribution_totals_reconcile": true,
+  "priority_rows": 11,
+  "manual_approvals_empty": true,
+  "loss_parent_query_complete": 135,
+  "notebook_executed": true,
+  "remaining_limits": [
+    "全公司覆盖未确认",
+    "单品日期筛选/时区待核验",
+    "每日利润广告与历史库存缺失",
+    "月报币种及毛利调节项未解释"
+  ],
+  "rendered_checks": {
+    "normal_viewport": "1280px；12节、3图、6数据表完整加载",
+    "narrow_viewport": "390px；无页面横向溢出，图表非零尺寸，已检查标题/正文/品类图",
+    "interactions": "重点表搜索B0GX1KS9BB仅1条、329件；清除恢复11条；第二页3条；来源定义与原件名可见",
+    "console_errors": 0,
+    "figures": "笔记本2张静态图已看图检查",
+    "remaining_presentation_limit": "窄屏部分长分类标签省略，完整标签可在来源及交互中读取"
+  }
+}

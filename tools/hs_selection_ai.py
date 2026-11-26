@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import math
 import re
 import sys
 from collections import Counter
@@ -33,6 +34,22 @@ ENUMS = {
         "approved", "paused", "rejected", "archived",
     },
 }
+
+RISK_FIELDS = [
+    "patent_risk", "utility_patent_risk", "design_patent_risk", "trademark_risk",
+    "copyright_risk", "character_ip_risk", "restricted_symbol_risk",
+    "religious_text_risk", "supplier_rights_risk", "compliance_risk",
+    "restricted_category_risk",
+]
+ENUMS.update({field: {"low", "medium", "high", "unchecked"} for field in RISK_FIELDS})
+ENUMS.update({
+    "risk_result": {"pass", "manual_review", "reject"},
+    "existing_sku_match": {"none", "exact", "similar", "unchecked"},
+    "in_progress_match": {"none", "exact", "similar", "unchecked"},
+    "dedup_result": {"proceed", "manual_review", "reject"},
+    "final_decision": {"approve", "pause", "reject", "rework"},
+    "cost_currency": {"CNY", "USD", "GBP", "CAD", "EUR"},
+})
 
 NUMERIC_FIELDS = {
     "current_price", "review_count", "rating", "bsr",
@@ -67,13 +84,25 @@ FIELD_LABELS = {
 
 # 某 Gate 的字段全部满足，才表示“具备进入该 Gate 评审的最小数据包”。
 GATE_FIELDS = {
-    "G0": ["candidate_id", "analysis_date", "analyst", "marketplace", "target_asin", "source_type", "core_keywords"],
-    "G1": ["existing_sku_match", "in_progress_match", "patent_risk", "trademark_risk", "compliance_risk"],
+    "G0": ["candidate_id", "analysis_date", "analyst", "marketplace", "target_asin", "source_type", "core_keywords"] + RISK_FIELDS + [
+        "risk_result", "risk_evidence_links", "risk_checked_date", "risk_reviewer",
+        "risk_marketplace", "design_version", "risk_design_version", "risk_scope_note"],
+    "G1": ["existing_sku_match", "in_progress_match"],
     "G2": ["selected_market_keyword", "capacity_evidence", "competition_evidence", "similar_product_rule"],
     "G3": ["negative_review_themes", "user_scenarios", "unmet_needs", "differentiation_plan", "differentiation_evidence"],
     "G4": ["supplier_links", "unit_cost", "cost_currency", "moq", "package_size", "package_weight", "first_leg_cost", "fba_fee", "referral_fee", "ad_cost_estimate", "return_loss_reserve", "target_price", "target_margin"],
-    "G5": ["risk_result", "final_decision", "decision_reason", "owner", "deadline", "next_action"],
+    "G5": ["final_decision", "decision_reason", "owner", "deadline", "next_action", "reviewer", "review_date"],
 }
+
+FIELD_LABELS.update({
+    "utility_patent_risk": "实用专利风险", "design_patent_risk": "外观专利风险",
+    "character_ip_risk": "角色/名人/机构标识风险", "restricted_symbol_risk": "受限制符号风险",
+    "religious_text_risk": "宗教文本授权风险", "supplier_rights_risk": "供应商生产权风险",
+    "risk_evidence_links": "检索记录与证据位置", "risk_checked_date": "风险检索日期",
+    "risk_reviewer": "风险复核人", "risk_marketplace": "风险核查站点",
+    "design_version": "当前设计版本", "risk_design_version": "已核查设计版本",
+    "risk_scope_note": "检索范围及不适用项说明", "reviewer": "决策复核人", "review_date": "决策复核日期",
+})
 
 ASIN_RE = re.compile(r"^[A-Z0-9]{10}$")
 ID_RE = re.compile(r"^HS-\d{8}-\d{3,}$")
@@ -103,6 +132,28 @@ class Candidate:
         blocked = False
         for gate, fields in GATE_FIELDS.items():
             missing = self.missing(fields)
+            if gate == "G0":
+                _, errors = validate(list(self.data), [self])
+                missing += ["输入错误：" + e for e in errors.get(self.candidate_id, [])]
+                missing += [label(f) + "尚未记录低风险复核" for f in RISK_FIELDS if self.get(f) and self.get(f) != "low"]
+                if self.get("risk_result") and self.get("risk_result") != "pass":
+                    missing.append("风险结论尚未通过")
+                if self.get("risk_marketplace") and self.get("risk_marketplace") != self.get("marketplace"):
+                    missing.append("风险检索站点与目标站点不一致")
+                if self.get("risk_design_version") and self.get("risk_design_version") != self.get("design_version"):
+                    missing.append("设计已变化，须重新核查")
+                if self.get("status") in {"paused", "rejected", "archived"}:
+                    missing.append("候选已暂停、拒绝或归档")
+            if gate == "G1":
+                for f in ("existing_sku_match", "in_progress_match"):
+                    if self.get(f) == "unchecked":
+                        missing.append(label(f) + "尚未检查")
+                if any(self.get(f) in {"exact", "similar"} for f in ("existing_sku_match", "in_progress_match")):
+                    missing += self.missing(["dedup_result", "dedup_reason", "dedup_reviewer"])
+                    if self.get("dedup_result") != "proceed":
+                        missing.append("重复命中尚未复核允许继续")
+            if gate == "G5" and self.get("final_decision") and self.get("final_decision") != "approve":
+                missing.append("人工决策尚未同意推进")
             if blocked:
                 state = "未到达"
             elif missing:
@@ -118,6 +169,15 @@ class Candidate:
             if state == "阻塞":
                 return gate
         return "G5"
+
+    def workflow_decision(self) -> str:
+        if self.get("risk_result") == "reject" or any(self.get(f) == "high" for f in RISK_FIELDS) or self.get("final_decision") == "reject" or self.get("status") == "rejected":
+            return "放弃：存在拒绝结论或高风险，不得打样、采购"
+        if self.get("dedup_result") == "reject":
+            return "暂缓：查重复核拒绝继续"
+        if any(state == "阻塞" for _, state, _ in self.gate_status()):
+            return f"暂缓：阻塞于 {self.current_gate()}，仅可补证据或修改方案"
+        return "已记录评审字段及人工同意；执行前由负责人确认，工具不授权采购或投放"
 
 
 def read_csv(path: Path) -> tuple[list[str], list[Candidate]]:
@@ -150,18 +210,34 @@ def validate(headers: list[str], rows: list[Candidate]) -> tuple[list[str], dict
             found.append("candidate_id 格式应为 HS-YYYYMMDD-NNN")
         if row.get("target_asin") and not ASIN_RE.fullmatch(row.get("target_asin")):
             found.append("target_asin 应为 10 位大写字母或数字")
-        if row.get("analysis_date"):
+        for date_field in ("analysis_date", "risk_checked_date", "review_date", "deadline"):
+            if not row.get(date_field):
+                continue
             try:
-                date.fromisoformat(row.get("analysis_date"))
+                value = date.fromisoformat(row.get(date_field))
+                if date_field != "deadline" and value > date.today():
+                    found.append(f"{date_field} 不能晚于今天")
             except ValueError:
-                found.append("analysis_date 应为 YYYY-MM-DD")
+                found.append(f"{date_field} 应为 YYYY-MM-DD")
         for field, choices in ENUMS.items():
             if row.get(field) and row.get(field) not in choices:
                 found.append(f"{field} 非法值: {row.get(field)}")
         for field in NUMERIC_FIELDS:
             if row.get(field):
                 try:
-                    float(row.get(field))
+                    value = float(row.get(field))
+                    if not math.isfinite(value):
+                        found.append(f"{field} 应为有限数字")
+                    elif value < 0:
+                        found.append(f"{field} 不得为负数")
+                    elif field in {"current_price", "target_price", "unit_cost", "moq", "package_weight", "bsr", "variant_count"} and value == 0:
+                        found.append(f"{field} 必须大于零")
+                    elif field in {"review_count", "estimated_monthly_sales", "variant_count", "moq", "bsr"} and not value.is_integer():
+                        found.append(f"{field} 必须为整数")
+                    elif field == "rating" and value > 5:
+                        found.append("rating 应在 0 至 5 之间")
+                    elif field == "target_margin" and not 0 < value <= 1:
+                        found.append("target_margin 应为大于 0 且不超过 1 的小数")
                 except ValueError:
                     found.append(f"{field} 应为数字")
         if found:
@@ -201,7 +277,7 @@ candidate_id: {yaml_quote(row.candidate_id)}
 gate: {yaml_quote(row.current_gate())}
 evidence_status: missing
 owner: {yaml_quote(row.get("owner") or row.get("analyst"))}
-decision: {yaml_quote(row.get("final_decision") or "补数据后再判断")}
+decision: {yaml_quote(row.workflow_decision())}
 marketplace: {yaml_quote(row.get("marketplace"))}
 asin: {yaml_quote(row.asin)}
 tags: [选品AI, 候选品, {row.get("marketplace") or "待确认"}]
@@ -213,7 +289,7 @@ tags: [选品AI, 候选品, {row.get("marketplace") or "待确认"}]
 
 ## 我的判断
 
-**补数据后再判断。** 当前数据包阻塞在 **{row.current_gate()}**，未满足后续 Gate 放行条件。
+**{row.workflow_decision()}**
 
 ## 基础信息
 
@@ -229,11 +305,19 @@ tags: [选品AI, 候选品, {row.get("marketplace") or "待确认"}]
 |---|---|---|
 {chr(10).join(gate_rows)}
 
-> “就绪”只表示最小字段齐全，不代表已经人工批准通过。
+> “就绪”表示字段齐全且已通过本地规则检查。风险记录的真实性、检索完整性及法律结论仍由复核人负责；工具不会自动批准打样、采购或投放。
 
 ## 证据与分析
 
-### G1 硬筛、查重与风险预警
+### G0 知识产权与合规前置否决门
+
+- 记录结论：{row.get("risk_result") or "未核查"}
+- 检索证据：{row.get("risk_evidence_links") or "缺失"}
+- 复核人 / 日期：{row.get("risk_reviewer") or "缺失"} / {row.get("risk_checked_date") or "缺失"}
+- 已核查设计版本：{row.get("risk_design_version") or "缺失"}
+- 仅市场候选、未通过 G0 时，不得进入新品市场评分、利润测算、打样或采购。
+
+### G1 公司适配与查重
 
 - 事实：待补
 - AI 推断：待补
@@ -272,7 +356,7 @@ tags: [选品AI, 候选品, {row.get("marketplace") or "待确认"}]
 
 | 日期 | Gate | 结论 | 证据等级 | 决策人 | 下一步 |
 |---|---|---|---|---|---|
-| {date.today().isoformat()} | {row.current_gate()} | 补数据后再判断 | 待确认 | {row.get("analyst") or "待定"} | 补齐本 Gate 阻塞字段 |
+| {date.today().isoformat()} | {row.current_gate()} | {row.workflow_decision()} | 待复核 | {row.get("analyst") or "待定"} | {row.get("next_action") or "补证据或修改方案"} |
 
 ## 备注
 
@@ -297,10 +381,10 @@ def missing_report(rows: list[Candidate]) -> str:
         "---", 'title: "黑伞选品 AI 缺失字段报告"', f"updated: {date.today().isoformat()}",
         "tags: [选品AI, 数据完整性]", "---", "", "# 缺失字段报告", "",
         "> 自动生成。缺失项按统一 Gate 排列；它说明数据阻塞，不代表业务结论。", "",
-        "| 候选编号 | 当前阻塞 Gate | 该 Gate 缺失数 | 缺失字段 |", "|---|---|---:|---|",
+        "| 候选编号 | 当前阻塞 Gate | 阻塞项数 | 阻塞事项 |", "|---|---|---:|---|",
     ]
     for row in rows:
-        current = next((x for x in row.gate_status() if x[1] == "阻塞"), ("G5", "就绪", []))
+        current = next((x for x in row.gate_status() if x[1] == "阻塞"), ("待负责人执行确认", "就绪", []))
         fields = "、".join(label(x) for x in current[2]) or "无"
         lines.append(f"| {row.candidate_id} | {current[0]} | {len(current[2])} | {fields} |")
     lines.extend(["", "## 全 Gate 明细", ""])
@@ -319,12 +403,12 @@ def index_markdown(rows: list[Candidate]) -> str:
         "---", 'title: "黑伞选品 AI 候选品索引"', f"updated: {date.today().isoformat()}",
         "tags: [选品AI, 候选品]", "---", "", "# 候选品索引", "",
         f"> 共 {len(rows)} 个候选。状态：" + "；".join(f"{k} {v}" for k, v in sorted(status_counts.items())), "",
-        "| candidate_id | ASIN | 标题 | 站点 | 业务状态 | 当前阻塞 Gate | 报告 |", "|---|---|---|---|---|---|---|",
+        "| candidate_id | ASIN | 标题 | 站点 | 原表业务状态 | 当前 Gate | 工作流结论 | 报告 |", "|---|---|---|---|---|---|---|---|",
     ]
     for row in rows:
-        filename = f"{row.candidate_id}-{row.asin}.md"
+        filename = report_filename(row)
         title = row.get("product_title").replace("|", "\\|")
-        lines.append(f"| {row.candidate_id} | `{row.asin}` | {title} | {row.get('marketplace')} | {row.get('status')} | {row.current_gate()} | [[{filename[:-3]}|查看]] |")
+        lines.append(f"| {row.candidate_id} | `{row.asin}` | {title} | {row.get('marketplace')} | {row.get('status')} | {row.current_gate()} | {row.workflow_decision()} | [[{filename[:-3]}|查看]] |")
     lines.extend(["", "- [[_missing_fields_report|查看缺失字段报告]]", ""])
     return "\n".join(lines)
 
@@ -344,10 +428,17 @@ def print_validation(path: Path, headers: list[str], rows: list[Candidate]) -> i
     return 1 if global_errors or row_errors else 0
 
 
+def report_filename(row: Candidate) -> str:
+    # generate 允许坏输入形成报告骨架，但坏编号不得变成输出目录之外的路径。
+    ident = row.candidate_id if ID_RE.fullmatch(row.candidate_id) else f"ROW-{row.row_number}"
+    asin = row.asin if ASIN_RE.fullmatch(row.asin) else "INVALID-ASIN"
+    return f"{ident}-{asin}.md"
+
+
 def generate(rows: list[Candidate], output: Path, overwrite: bool) -> tuple[int, int]:
     written = skipped = 0
     for row in rows:
-        target = output / f"{row.candidate_id}-{row.asin}.md"
+        target = output / report_filename(row)
         result = write_text(target, report_markdown(row), overwrite)
         written += result == "written"
         skipped += result == "skipped"

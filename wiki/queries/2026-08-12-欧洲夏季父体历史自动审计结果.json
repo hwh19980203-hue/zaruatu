@@ -1,0 +1,394 @@
+{
+  "generated_at": "2026-08-12T02:36:08-07:00",
+  "input_dir": "D:\\选品\\zaruatu\\raw\\data\\2026.08.12",
+  "request_file": "D:\\选品\\zaruatu\\wiki\\queries\\2026-08-12-欧洲夏季9个父体历史数据请求清单.csv",
+  "source_file_count": 3,
+  "unsupported_files": [],
+  "duplicate_file_groups": [],
+  "parse_errors": [],
+  "file_profiles": [
+    {
+      "path": "D:\\选品\\zaruatu\\raw\\data\\2026.08.12\\keepa-B07DP3F4B2-20260812.xlsx",
+      "sha256": "62e4edac8ca313ddcfad8c4b7588baf3f076cbd018bd827572bf4d6da2e0e84e",
+      "size": 174760,
+      "sheets": 2,
+      "rows": 1279,
+      "columns": 20,
+      "asins": [
+        "B07DP3F4B2"
+      ],
+      "months": [
+        "2019-05",
+        "2019-09",
+        "2019-10",
+        "2020-04",
+        "2020-05",
+        "2020-06",
+        "2020-07",
+        "2020-08",
+        "2020-09",
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2022-11",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2024-04",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08"
+      ],
+      "signals": [
+        "date",
+        "price",
+        "rank",
+        "rating",
+        "sales",
+        "seller",
+        "variant"
+      ],
+      "blank_sales_cells": 1045,
+      "parse_errors": []
+    },
+    {
+      "path": "D:\\选品\\zaruatu\\raw\\data\\2026.08.12\\keepa-B0GTVD1392-20260812.xlsx",
+      "sha256": "12e1ae649d8ca6ecf65f3f8dc1f8cc9219e8d5241f434082b4bf0ff5cae08871",
+      "size": 83435,
+      "sheets": 2,
+      "rows": 21,
+      "columns": 19,
+      "asins": [
+        "B0GTVD1392"
+      ],
+      "months": [
+        "2026-06",
+        "2026-07",
+        "2026-08"
+      ],
+      "signals": [
+        "date",
+        "price",
+        "rank",
+        "rating",
+        "sales",
+        "seller",
+        "variant"
+      ],
+      "blank_sales_cells": 16,
+      "parse_errors": []
+    },
+    {
+      "path": "D:\\选品\\zaruatu\\raw\\data\\2026.08.12\\keepa-B0GWZHCBK2-20260812.xlsx",
+      "sha256": "97b143599334f265fda211c54d4ffd3717ed84dd66ba3daffcf7fadc5b778bf8",
+      "size": 88324,
+      "sheets": 2,
+      "rows": 92,
+      "columns": 19,
+      "asins": [
+        "B0GWZHCBK2"
+      ],
+      "months": [
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08"
+      ],
+      "signals": [
+        "date",
+        "price",
+        "rank",
+        "rating",
+        "sales",
+        "seller",
+        "variant"
+      ],
+      "blank_sales_cells": 15,
+      "parse_errors": []
+    }
+  ],
+  "parent_results": [
+    {
+      "priority": "P1",
+      "direction": "成人/旅行床用蚊帐",
+      "parent_asin": "B0D3X64RC7",
+      "site": "FR",
+      "files": [],
+      "months": [],
+      "month_count": 0,
+      "minimum_months": 24,
+      "signals": [],
+      "blank_sales_cells": 0,
+      "issues": [
+        "父体未在任何原始文件中出现"
+      ],
+      "ready": false
+    },
+    {
+      "priority": "P1",
+      "direction": "成人/旅行床用蚊帐",
+      "parent_asin": "B07DP3F4B2",
+      "site": "FR",
+      "files": [
+        "D:\\选品\\zaruatu\\raw\\data\\2026.08.12\\keepa-B07DP3F4B2-20260812.xlsx"
+      ],
+      "months": [
+        "2019-05",
+        "2019-09",
+        "2019-10",
+        "2020-04",
+        "2020-05",
+        "2020-06",
+        "2020-07",
+        "2020-08",
+        "2020-09",
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2022-11",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2024-04",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08"
+      ],
+      "month_count": 59,
+      "minimum_months": 24,
+      "signals": [
+        "date",
+        "price",
+        "rank",
+        "rating",
+        "sales",
+        "seller",
+        "variant"
+      ],
+      "blank_sales_cells": 1045,
+      "issues": [],
+      "ready": true
+    },
+    {
+      "priority": "P1",
+      "direction": "成人/旅行床用蚊帐",
+      "parent_asin": "B0GWZHCBK2",
+      "site": "FR",
+      "files": [
+        "D:\\选品\\zaruatu\\raw\\data\\2026.08.12\\keepa-B0GWZHCBK2-20260812.xlsx"
+      ],
+      "months": [
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08"
+      ],
+      "month_count": 4,
+      "minimum_months": 1,
+      "signals": [
+        "date",
+        "price",
+        "rank",
+        "rating",
+        "sales",
+        "seller",
+        "variant"
+      ],
+      "blank_sales_cells": 15,
+      "issues": [],
+      "ready": true
+    },
+    {
+      "priority": "P2",
+      "direction": "XXL微纤维沙滩巾",
+      "parent_asin": "B0D4KPX4ZY",
+      "site": "FR",
+      "files": [],
+      "months": [],
+      "month_count": 0,
+      "minimum_months": 24,
+      "signals": [],
+      "blank_sales_cells": 0,
+      "issues": [
+        "父体未在任何原始文件中出现"
+      ],
+      "ready": false
+    },
+    {
+      "priority": "P2",
+      "direction": "XXL微纤维沙滩巾",
+      "parent_asin": "B0H33N9LLG",
+      "site": "FR",
+      "files": [],
+      "months": [],
+      "month_count": 0,
+      "minimum_months": 1,
+      "signals": [],
+      "blank_sales_cells": 0,
+      "issues": [
+        "父体未在任何原始文件中出现"
+      ],
+      "ready": false
+    },
+    {
+      "priority": "P2",
+      "direction": "XXL微纤维沙滩巾",
+      "parent_asin": "B0GTVD1392",
+      "site": "FR",
+      "files": [
+        "D:\\选品\\zaruatu\\raw\\data\\2026.08.12\\keepa-B0GTVD1392-20260812.xlsx"
+      ],
+      "months": [
+        "2026-06",
+        "2026-07",
+        "2026-08"
+      ],
+      "month_count": 3,
+      "minimum_months": 1,
+      "signals": [
+        "date",
+        "price",
+        "rank",
+        "rating",
+        "sales",
+        "seller",
+        "variant"
+      ],
+      "blank_sales_cells": 16,
+      "issues": [],
+      "ready": true
+    },
+    {
+      "priority": "P3",
+      "direction": "防沙沙滩垫",
+      "parent_asin": "B08TH9L8XW",
+      "site": "FR",
+      "files": [],
+      "months": [],
+      "month_count": 0,
+      "minimum_months": 24,
+      "signals": [],
+      "blank_sales_cells": 0,
+      "issues": [
+        "父体未在任何原始文件中出现"
+      ],
+      "ready": false
+    },
+    {
+      "priority": "P3",
+      "direction": "防沙沙滩垫",
+      "parent_asin": "B0FD9VLVY9",
+      "site": "FR",
+      "files": [],
+      "months": [],
+      "month_count": 0,
+      "minimum_months": 1,
+      "signals": [],
+      "blank_sales_cells": 0,
+      "issues": [
+        "父体未在任何原始文件中出现"
+      ],
+      "ready": false
+    },
+    {
+      "priority": "P3",
+      "direction": "防沙沙滩垫",
+      "parent_asin": "B0F3XK3JNB",
+      "site": "FR",
+      "files": [],
+      "months": [],
+      "month_count": 0,
+      "minimum_months": 1,
+      "signals": [],
+      "blank_sales_cells": 0,
+      "issues": [
+        "父体未在任何原始文件中出现"
+      ],
+      "ready": false
+    }
+  ],
+  "ready_for_history_analysis": false,
+  "blockers": [
+    "父体证据未就绪：6/9"
+  ],
+  "manual_action": "请按blockers修复或重新导出缺失证据后重新运行",
+  "evidence_boundary": "ready仅表示输入足以分析历史，不代表G2、采购或IP通过"
+}

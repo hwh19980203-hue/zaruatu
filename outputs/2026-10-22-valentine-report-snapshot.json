@@ -1,0 +1,645 @@
+{
+  "surface": "report",
+  "title": "2027情人节：先验证桌旗与挂饰，暂缓同质木饰",
+  "buildStatus": "creating",
+  "status": "reviewed",
+  "generatedAt": "2026-10-22",
+  "filters": [],
+  "queries": {
+    "company": {
+      "rows": [
+        {
+          "asin": "B0H11HGTJZ",
+          "store": "Dounai-US",
+          "product": "粉橙桌旗4件",
+          "first_listing_date": "2026-05-08",
+          "units": 164,
+          "sales_usd": 2748.91,
+          "gross_profit_usd": 499.62,
+          "returns": 12,
+          "gross_margin_pct": 18.18,
+          "period_return_to_sales_pct": 7.32
+        },
+        {
+          "asin": "B0H11BB4P9",
+          "store": "Dounai-US",
+          "product": "粉橙桌旗8件",
+          "first_listing_date": "2026-05-08",
+          "units": 68,
+          "sales_usd": 1777.14,
+          "gross_profit_usd": 344.06,
+          "returns": 3,
+          "gross_margin_pct": 19.36,
+          "period_return_to_sales_pct": 4.41
+        },
+        {
+          "asin": "B0FZK6HXJB",
+          "store": "HEISANTEC-US",
+          "product": "粉色木饰12件",
+          "first_listing_date": "2025-11-04",
+          "units": 77,
+          "sales_usd": 783.45,
+          "gross_profit_usd": 126.25,
+          "returns": 13,
+          "gross_margin_pct": 16.11,
+          "period_return_to_sales_pct": 16.88
+        },
+        {
+          "asin": "B0FZK8B12T",
+          "store": "HEISANTEC-US",
+          "product": "红色木饰12件",
+          "first_listing_date": "2025-11-04",
+          "units": 98,
+          "sales_usd": 1036.84,
+          "gross_profit_usd": 135.62,
+          "returns": 14,
+          "gross_margin_pct": 13.08,
+          "period_return_to_sales_pct": 14.29
+        }
+      ],
+      "source": {
+        "label": "赛狐历史导出衍生表",
+        "files": [
+          {
+            "label": "company_all_asin_master_2024_2026.csv"
+          }
+        ],
+        "filters": [
+          "美国站",
+          "2026累计截至8月24日",
+          "四个指定ASIN分别展示，不跨店铺/规格合并"
+        ],
+        "caveats": [
+          "账面毛利定义未审计，不可重复扣广告；期间退货件数/销量不是按订单追踪的退货率。",
+          "桌旗2026年5月8日上架，未经历2026情人节，不是情人节旺季成功验证。"
+        ],
+        "metricDefinitions": [
+          {
+            "label": "账面毛利率",
+            "definition": "各店铺ASIN账面毛利润除以同期销售额。",
+            "componentIds": [
+              "company-comparison"
+            ]
+          }
+        ],
+        "evidenceFlow": [
+          {
+            "kind": "calculation",
+            "title": "独立重算",
+            "detail": "126.25/783.45=16.11%；135.62/1036.84=13.08%；499.62/2748.91=18.18%；344.06/1777.14=19.36%。退货件数/销量分别为16.88%、14.29%、7.32%、4.41%。"
+          }
+        ]
+      }
+    },
+    "candidate_1": {
+      "rows": [
+        {
+          "asin": "B0G2BLK3T1",
+          "product": "爱心纱质桌旗",
+          "rating": "4.6 / 402",
+          "purchase_signal": "近周50+浏览；不是购买量",
+          "planned_price_usd": "13.99–16.99",
+          "disposition": "优先补证",
+          "reason": "供应链适配最强，但仅有浏览徽标，先核实爱心子体季节表现。",
+          "additional": "ASINSIGHT 2026年2月：$11.99、估算5,000件/月；Amazon快照桌旗小类#171。未拆清变体，非我方销量预测。"
+        }
+      ],
+      "source": {
+        "label": "Amazon US商品网页快照＋内部查重",
+        "links": [
+          {
+            "label": "B0G2BLK3T1",
+            "href": "https://www.amazon.com/dp/B0G2BLK3T1"
+          },
+          {
+            "label": "ASINSIGHT历史单品行",
+            "href": "https://www.asinsight.com/report/US/pink-tablecloth"
+          }
+        ],
+        "files": [
+          {
+            "label": "新品开发总表.csv"
+          }
+        ],
+        "filters": [
+          "美国站",
+          "精确参考ASIN；不取混类关键词页总体"
+        ],
+        "caveats": [
+          "研究日2026-10-22；Amazon抓取时间不一，不保证实时；评价可能由变体共享。",
+          "拟售价是待测试方案，不是竞品现价或利润已验证；完整G0未通过，不得据此打样或采购。",
+          "现有桌旗两款账面毛利率18.18%、19.36%，支持研究载体，不代表新款利润。402条可能为父体共享，不能归为爱心款；缺近两季走势和当前售价。"
+        ],
+        "evidenceFlow": [
+          {
+            "kind": "source",
+            "title": "取数方式",
+            "detail": "公开网页检索/读取相应Amazon dp路径及历史报告中的精确ASIN行；未保存原始网页令牌。购买徽标保留周/月原口径，不转算月销量。"
+          },
+          {
+            "kind": "validation",
+            "title": "补充证据及边界",
+            "detail": "ASINSIGHT 2026年2月：$11.99、估算5,000件/月；Amazon快照桌旗小类#171。未拆清变体，非我方销量预测。"
+          }
+        ]
+      }
+    },
+    "candidate_2": {
+      "rows": [
+        {
+          "asin": "B07KXQL955",
+          "product": "预穿绳毛毡爱心挂饰",
+          "rating": "4.5 / 2,434",
+          "purchase_signal": "近月100+购买",
+          "planned_price_usd": "9.99–12.99",
+          "disposition": "优先补证",
+          "reason": "有直接购买信号；6.99美元历史低价否决简单加价同质款。",
+          "additional": "ASINSIGHT 2026年7月：$6.99、估算100件/月；3月：$7.99、估算3,000件/月。来源同一供应商且页面混类，不当作两季趋势。"
+        }
+      ],
+      "source": {
+        "label": "Amazon US商品网页快照＋内部查重",
+        "links": [
+          {
+            "label": "B07KXQL955",
+            "href": "https://www.amazon.com/dp/B07KXQL955"
+          },
+          {
+            "label": "ASINSIGHT历史单品行",
+            "href": "https://www.asinsight.com/report/US/string-of-hearts"
+          }
+        ],
+        "files": [
+          {
+            "label": "新品开发总表.csv"
+          }
+        ],
+        "filters": [
+          "美国站",
+          "精确参考ASIN；不取混类关键词页总体"
+        ],
+        "caveats": [
+          "研究日2026-10-22；Amazon抓取时间不一，不保证实时；评价可能由变体共享。",
+          "拟售价是待测试方案，不是竞品现价或利润已验证；完整G0未通过，不得据此打样或采购。",
+          "直接季节用途与购买徽标支持需求，但历史售价7.99美元形成价格压力；拟售9.99以上必须有可感知差异。"
+        ],
+        "evidenceFlow": [
+          {
+            "kind": "source",
+            "title": "取数方式",
+            "detail": "公开网页检索/读取相应Amazon dp路径及历史报告中的精确ASIN行；未保存原始网页令牌。购买徽标保留周/月原口径，不转算月销量。"
+          },
+          {
+            "kind": "validation",
+            "title": "补充证据及边界",
+            "detail": "ASINSIGHT 2026年7月：$6.99、估算100件/月；3月：$7.99、估算3,000件/月。来源同一供应商且页面混类，不当作两季趋势。"
+          }
+        ]
+      }
+    },
+    "candidate_3": {
+      "rows": [
+        {
+          "asin": "B0C3PRKR1T",
+          "product": "镭射爱心悬挂串饰",
+          "rating": "4.6 / 1,078",
+          "purchase_signal": "近月50+购买",
+          "planned_price_usd": "11.99–14.99",
+          "disposition": "优先补证",
+          "reason": "有直接购买信号，挂饰两载体择优；防缠绕与原创配色是验证方向。",
+          "additional": "ASINSIGHT 2026年7月：$11.99、估算200件/月；Amazon近月50+购买。两来源观察期不同，仅支持需求存在。"
+        }
+      ],
+      "source": {
+        "label": "Amazon US商品网页快照＋内部查重",
+        "links": [
+          {
+            "label": "B0C3PRKR1T",
+            "href": "https://www.amazon.com/dp/B0C3PRKR1T"
+          },
+          {
+            "label": "ASINSIGHT历史单品行",
+            "href": "https://www.asinsight.com/report/US/string-of-hearts"
+          }
+        ],
+        "files": [
+          {
+            "label": "新品开发总表.csv"
+          }
+        ],
+        "filters": [
+          "美国站",
+          "精确参考ASIN；不取混类关键词页总体"
+        ],
+        "caveats": [
+          "研究日2026-10-22；Amazon抓取时间不一，不保证实时；评价可能由变体共享。",
+          "拟售价是待测试方案，不是竞品现价或利润已验证；完整G0未通过，不得据此打样或采购。",
+          "购买徽标与千条评价支持已有需求，不证明2027增速；与毛毡串饰争夺同一布置预算，验证后不必两款都上。"
+        ],
+        "evidenceFlow": [
+          {
+            "kind": "source",
+            "title": "取数方式",
+            "detail": "公开网页检索/读取相应Amazon dp路径及历史报告中的精确ASIN行；未保存原始网页令牌。购买徽标保留周/月原口径，不转算月销量。"
+          },
+          {
+            "kind": "validation",
+            "title": "补充证据及边界",
+            "detail": "ASINSIGHT 2026年7月：$11.99、估算200件/月；Amazon近月50+购买。两来源观察期不同，仅支持需求存在。"
+          }
+        ]
+      }
+    },
+    "candidate_4": {
+      "rows": [
+        {
+          "asin": "B095XDG2G6",
+          "product": "木质桌面爱心摆件升级",
+          "rating": "4.6 / 151（二手页面）",
+          "purchase_signal": "无可核验购买量",
+          "planned_price_usd": "10.99–13.99",
+          "disposition": "暂缓",
+          "reason": "缺一手销售证据，且公司木饰毛利薄、期间退货件数相对销量偏高。",
+          "additional": "未补到可核验的独立销售序列"
+        }
+      ],
+      "source": {
+        "label": "TestMarket二手页面＋内部查重",
+        "links": [
+          {
+            "label": "B095XDG2G6",
+            "href": "https://www.testmarket.io/proview/centerpieces/3-valentines-day-wooden-table-decor-centerpieces-for-tables-happy-valentines-tabletop-centerpiece-valentine-love-home-desktop-decorations-wood-heart-shelf-decoration-hearts-red-desk-mantle/3226"
+          }
+        ],
+        "files": [
+          {
+            "label": "新品开发总表.csv"
+          }
+        ],
+        "filters": [
+          "美国站",
+          "精确参考ASIN；不取混类关键词页总体"
+        ],
+        "caveats": [
+          "研究日2026-10-22；Amazon抓取时间不一，不保证实时；评价可能由变体共享。",
+          "拟售价是待测试方案，不是竞品现价或利润已验证；完整G0未通过，不得据此打样或采购。",
+          "Amazon页面本次无法读取，10.95和151评价仅二手资料；公司相关木饰77/98件且账面毛利偏薄，不能凭题材再进一批。"
+        ],
+        "evidenceFlow": [
+          {
+            "kind": "source",
+            "title": "取数方式",
+            "detail": "公开网页检索/读取相应Amazon dp路径及历史报告中的精确ASIN行；未保存原始网页令牌。购买徽标保留周/月原口径，不转算月销量。"
+          }
+        ]
+      }
+    },
+    "candidate_5": {
+      "rows": [
+        {
+          "asin": "B0CLCG31NY",
+          "product": "情人节门牌/门挂",
+          "rating": "4.6 / 1,002",
+          "purchase_signal": "未取得购买徽标",
+          "planned_price_usd": "12.99–15.99",
+          "disposition": "条件保留",
+          "reason": "缺情人节子体销量与价格；不能用千条共享评价直接立项。",
+          "additional": "未补到可核验的独立销售序列"
+        }
+      ],
+      "source": {
+        "label": "Amazon US商品网页快照＋内部查重",
+        "links": [
+          {
+            "label": "B0CLCG31NY",
+            "href": "https://www.amazon.com/dp/B0CLCG31NY"
+          }
+        ],
+        "files": [
+          {
+            "label": "新品开发总表.csv"
+          }
+        ],
+        "filters": [
+          "美国站",
+          "精确参考ASIN；不取混类关键词页总体"
+        ],
+        "caveats": [
+          "研究日2026-10-22；Amazon抓取时间不一，不保证实时；评价可能由变体共享。",
+          "拟售价是待测试方案，不是竞品现价或利润已验证；完整G0未通过，不得据此打样或采购。",
+          "千条评价可能包含多个主题变体；不能认为是情人节子体的销量。缺当前价格、独立子体销售及雨晒测试。"
+        ],
+        "evidenceFlow": [
+          {
+            "kind": "source",
+            "title": "取数方式",
+            "detail": "公开网页检索/读取相应Amazon dp路径及历史报告中的精确ASIN行；未保存原始网页令牌。购买徽标保留周/月原口径，不转算月销量。"
+          }
+        ]
+      }
+    },
+    "candidate_6": {
+      "rows": [
+        {
+          "asin": "B0G2YKS54S",
+          "product": "折叠纸质爱心蜂窝装饰",
+          "rating": "4.3 / 12",
+          "purchase_signal": "未取得购买徽标",
+          "planned_price_usd": "12.99–15.99",
+          "disposition": "暂缓",
+          "reason": "仅12条评价、无购买徽标，不适合本轮优先投入。",
+          "additional": "未补到可核验的独立销售序列"
+        }
+      ],
+      "source": {
+        "label": "Amazon US商品网页快照＋内部查重",
+        "links": [
+          {
+            "label": "B0G2YKS54S",
+            "href": "https://www.amazon.com/dp/B0G2YKS54S"
+          }
+        ],
+        "files": [
+          {
+            "label": "新品开发总表.csv"
+          }
+        ],
+        "filters": [
+          "美国站",
+          "精确参考ASIN；不取混类关键词页总体"
+        ],
+        "caveats": [
+          "研究日2026-10-22；Amazon抓取时间不一，不保证实时；评价可能由变体共享。",
+          "拟售价是待测试方案，不是竞品现价或利润已验证；完整G0未通过，不得据此打样或采购。",
+          "仅12条评价，无法验证放量；旧镜像4.7分不采用，以可读Amazon4.3分为准。需逐条差评复核和材料报价。"
+        ],
+        "evidenceFlow": [
+          {
+            "kind": "source",
+            "title": "取数方式",
+            "detail": "公开网页检索/读取相应Amazon dp路径及历史报告中的精确ASIN行；未保存原始网页令牌。购买徽标保留周/月原口径，不转算月销量。"
+          }
+        ]
+      }
+    },
+    "candidate_7": {
+      "rows": [
+        {
+          "asin": "B08Z76J9YT",
+          "product": "情侣纪念册/回忆册礼物套装",
+          "rating": "4.6 / 15,365",
+          "purchase_signal": "原文近周1K+购买；非月销量",
+          "planned_price_usd": "13.99–16.99",
+          "disposition": "条件保留",
+          "reason": "从优先补证下调；5.99–7.39美元基础册价格压力大，须证明原创礼包溢价。",
+          "additional": "ASINSIGHT 2026年7月$7.39、估算6,000件/月；MerchantWords无明确测量期页面$5.99、估算5,000+。不能相加或视为已核实月销量，低价竞争更强。"
+        }
+      ],
+      "source": {
+        "label": "Amazon US商品网页快照＋内部查重",
+        "links": [
+          {
+            "label": "B08Z76J9YT",
+            "href": "https://www.amazon.com/dp/B08Z76J9YT"
+          },
+          {
+            "label": "ASINSIGHT历史单品行",
+            "href": "https://www.asinsight.com/report/US/8x8-scrapbook"
+          },
+          {
+            "label": "MerchantWords相册报价与估算",
+            "href": "https://www.merchantwords.com/page1products/us/blank%20craft%20book"
+          }
+        ],
+        "files": [
+          {
+            "label": "新品开发总表.csv"
+          }
+        ],
+        "filters": [
+          "美国站",
+          "精确参考ASIN；不取混类关键词页总体"
+        ],
+        "caveats": [
+          "研究日2026-10-22；Amazon抓取时间不一，不保证实时；评价可能由变体共享。",
+          "拟售价是待测试方案，不是竞品现价或利润已验证；完整G0未通过，不得据此打样或采购。",
+          "评价和购买徽标验证通用相册需求，不是情人节套装需求；低价基础册不能直接证明13.99–16.99溢价，须测试新组合。"
+        ],
+        "evidenceFlow": [
+          {
+            "kind": "source",
+            "title": "取数方式",
+            "detail": "公开网页检索/读取相应Amazon dp路径及历史报告中的精确ASIN行；未保存原始网页令牌。购买徽标保留周/月原口径，不转算月销量。"
+          },
+          {
+            "kind": "validation",
+            "title": "补充证据及边界",
+            "detail": "ASINSIGHT 2026年7月$7.39、估算6,000件/月；MerchantWords无明确测量期页面$5.99、估算5,000+。不能相加或视为已核实月销量，低价竞争更强。"
+          }
+        ]
+      }
+    },
+    "candidate_8": {
+      "rows": [
+        {
+          "asin": "B0FVSJPP2T",
+          "product": "闺蜜/同事感谢钥匙扣卡片套装",
+          "rating": "4.9 / 12",
+          "purchase_signal": "近月50+购买",
+          "planned_price_usd": "14.99–18.99",
+          "disposition": "暂缓",
+          "reason": "近月50+购买但仅12条评价；节日需求和价格仍缺。",
+          "additional": "未补到可核验的独立销售序列"
+        }
+      ],
+      "source": {
+        "label": "Amazon US商品网页快照＋内部查重",
+        "links": [
+          {
+            "label": "B0FVSJPP2T",
+            "href": "https://www.amazon.com/dp/B0FVSJPP2T"
+          }
+        ],
+        "files": [
+          {
+            "label": "新品开发总表.csv"
+          }
+        ],
+        "filters": [
+          "美国站",
+          "精确参考ASIN；不取混类关键词页总体"
+        ],
+        "caveats": [
+          "研究日2026-10-22；Amazon抓取时间不一，不保证实时；评价可能由变体共享。",
+          "拟售价是待测试方案，不是竞品现价或利润已验证；完整G0未通过，不得据此打样或采购。",
+          "有购买徽标但评价仅12条；目前证明感谢礼载体，不证明Galentine需求。须补精准词、每份礼物到手成本和评论场景。"
+        ],
+        "evidenceFlow": [
+          {
+            "kind": "source",
+            "title": "取数方式",
+            "detail": "公开网页检索/读取相应Amazon dp路径及历史报告中的精确ASIN行；未保存原始网页令牌。购买徽标保留周/月原口径，不转算月销量。"
+          }
+        ]
+      }
+    },
+    "candidate_9": {
+      "rows": [
+        {
+          "asin": "B0FZ9MB1FD",
+          "product": "闺蜜化妆包＋心形配件礼包",
+          "rating": "4.3 / 12",
+          "purchase_signal": "未取得购买徽标",
+          "planned_price_usd": "24.99–29.99",
+          "disposition": "原项目复核",
+          "reason": "已存在#1096；16pcs与4+4+4不一致，不重复开发。",
+          "additional": "未补到可核验的独立销售序列"
+        }
+      ],
+      "source": {
+        "label": "Amazon US商品网页快照＋内部查重",
+        "links": [
+          {
+            "label": "B0FZ9MB1FD",
+            "href": "https://www.amazon.com/dp/B0FZ9MB1FD"
+          }
+        ],
+        "files": [
+          {
+            "label": "新品开发总表.csv"
+          }
+        ],
+        "filters": [
+          "美国站",
+          "精确参考ASIN；不取混类关键词页总体"
+        ],
+        "caveats": [
+          "研究日2026-10-22；Amazon抓取时间不一，不保证实时；评价可能由变体共享。",
+          "拟售价是待测试方案，不是竞品现价或利润已验证；完整G0未通过，不得据此打样或采购。",
+          "旧台账写16pcs，但4钥匙扣+4包+4发圈只合计12件，须先修BOM；Amazon仅12评价，不足以支持备大货。当前售价缺失。"
+        ],
+        "evidenceFlow": [
+          {
+            "kind": "source",
+            "title": "取数方式",
+            "detail": "公开网页检索/读取相应Amazon dp路径及历史报告中的精确ASIN行；未保存原始网页令牌。购买徽标保留周/月原口径，不转算月销量。"
+          }
+        ]
+      }
+    },
+    "candidate_10": {
+      "rows": [
+        {
+          "asin": "B0BRR5926L",
+          "product": "空白木心祝福牌/DIY礼物材料包",
+          "rating": "4.7 / 517",
+          "purchase_signal": "未取得购买徽标",
+          "planned_price_usd": "9.99–12.99",
+          "disposition": "条件保留",
+          "reason": "材料参考成立，但需原创规格、版权清理和真正节日需求。",
+          "additional": "未补到可核验的独立销售序列"
+        }
+      ],
+      "source": {
+        "label": "Amazon US商品网页快照＋内部查重",
+        "links": [
+          {
+            "label": "B0BRR5926L",
+            "href": "https://www.amazon.com/dp/B0BRR5926L"
+          }
+        ],
+        "files": [
+          {
+            "label": "新品开发总表.csv"
+          }
+        ],
+        "filters": [
+          "美国站",
+          "精确参考ASIN；不取混类关键词页总体"
+        ],
+        "caveats": [
+          "研究日2026-10-22；Amazon抓取时间不一，不保证实时；评价可能由变体共享。",
+          "拟售价是待测试方案，不是竞品现价或利润已验证；完整G0未通过，不得据此打样或采购。",
+          "通用木心需求不等于情人节成品需求；517评价可能合并多尺寸。第三方4月估算200件/月仅历史参照，不是未来销量。"
+        ],
+        "evidenceFlow": [
+          {
+            "kind": "source",
+            "title": "取数方式",
+            "detail": "公开网页检索/读取相应Amazon dp路径及历史报告中的精确ASIN行；未保存原始网页令牌。购买徽标保留周/月原口径，不转算月销量。"
+          }
+        ]
+      }
+    },
+    "market_checks": {
+      "rows": [
+        {
+          "asin": "B0G2BLK3T1",
+          "period": "2026-02",
+          "price_usd": 11.99,
+          "estimated_monthly_units": 5000,
+          "provider": "ASINSIGHT",
+          "note": "未核实父子体分配，仅历史发现线索"
+        },
+        {
+          "asin": "B07KXQL955",
+          "period": "2026-07",
+          "price_usd": 6.99,
+          "estimated_monthly_units": 100,
+          "provider": "ASINSIGHT",
+          "note": "混类页精确ASIN行，不使用整页容量"
+        },
+        {
+          "asin": "B0C3PRKR1T",
+          "period": "2026-07",
+          "price_usd": 11.99,
+          "estimated_monthly_units": 200,
+          "provider": "ASINSIGHT",
+          "note": "混类页精确ASIN行，不使用整页容量"
+        },
+        {
+          "asin": "B08Z76J9YT",
+          "period": "2026-07",
+          "price_usd": 7.39,
+          "estimated_monthly_units": 6000,
+          "provider": "ASINSIGHT",
+          "note": "通用相册，不是情人节套装"
+        },
+        {
+          "asin": "B08Z76J9YT",
+          "period": "未公开测量期",
+          "price_usd": 5.99,
+          "estimated_monthly_units": 5000,
+          "provider": "MerchantWords",
+          "note": "原值5000+；不与其他估算相加"
+        }
+      ],
+      "source": {
+        "label": "补充市场核验",
+        "links": [
+          {
+            "label": "桌旗历史单品",
+            "href": "https://www.asinsight.com/report/US/pink-tablecloth"
+          },
+          {
+            "label": "挂饰历史单品",
+            "href": "https://www.asinsight.com/report/US/string-of-hearts"
+          },
+          {
+            "label": "相册历史单品",
+            "href": "https://www.asinsight.com/report/US/8x8-scrapbook"
+          },
+          {
+            "label": "MerchantWords相册",
+            "href": "https://www.merchantwords.com/page1products/us/blank%20craft%20book"
+          }
+        ],
+        "caveats": [
+          "第三方估算可能共用底层数据，不当作独立真实订单核验；不同期间不直接比较增长，不预测2027销量。",
+          "string of hearts页面包含活体植物；已剔除植物，只读取对应装饰ASIN行。",
+          "ASINSIGHT部分页面价格区间与商品行不一致，本轮不使用页面汇总、价格带占比及增长率。"
+        ]
+      }
+    }
+  }
+}
